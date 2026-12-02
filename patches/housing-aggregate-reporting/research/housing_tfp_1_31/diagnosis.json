@@ -1,0 +1,1785 @@
+{
+  "createdAt": "2026-12-02T12:37:37.498Z",
+  "engineVersion": "1.31.0",
+  "seeds": [
+    2026,
+    9945,
+    17864
+  ],
+  "periods": 40,
+  "paths": 90,
+  "maxResidual": 1.0793233486939623e-14,
+  "results": [
+    {
+      "country": "AUT",
+      "historicalTFPGrowth": -0.12033325954367013,
+      "opening": {
+        "goods": 85.75985091829054,
+        "capital": 418.84308998774884,
+        "productionHours": 1.8055310186801605,
+        "initialIncome": 60.430566037893115
+      },
+      "metrics": {
+        "2": {
+          "output": 107.9285115295398,
+          "goodsOutput": 91.7942269180767,
+          "technologyTFPLevel": 102.54439591067717,
+          "tfpLevel": 103.27345387782026,
+          "productionHours": 98.55666812525277,
+          "capital": 417.7674119210931,
+          "utilization": 94.12411043297851,
+          "employment": 95.406813568766,
+          "housePriceIndex": 99.53075247991748,
+          "housingStock": 151.44915224383786,
+          "populationIndex": 101.17435928732846,
+          "humanCapitalIndex": 99.99999999999996
+        },
+        "10": {
+          "output": 119.32339297659207,
+          "goodsOutput": 101.62237239532647,
+          "technologyTFPLevel": 114.55733352613797,
+          "tfpLevel": 114.10322099217687,
+          "productionHours": 97.85823014844436,
+          "capital": 432.5824033481414,
+          "utilization": 94.3273928663441,
+          "employment": 94.19624228649198,
+          "housePriceIndex": 105.04641911377266,
+          "housingStock": 175.9402222295007,
+          "populationIndex": 105.16995739518522,
+          "humanCapitalIndex": 100
+        },
+        "40": {
+          "output": 158.3145441095391,
+          "goodsOutput": 136.29874209095303,
+          "technologyTFPLevel": 160.7359698020314,
+          "tfpLevel": 149.08466587804045,
+          "productionHours": 91.95786993550632,
+          "capital": 504.04683010480517,
+          "utilization": 79.82771789454765,
+          "employment": 95.19313555340408,
+          "housePriceIndex": 150.3496604348013,
+          "housingStock": 211.33680041536283,
+          "populationIndex": 112.0856003999084,
+          "humanCapitalIndex": 101.75049923916626
+        }
+      },
+      "correlationsBySeed": [
+        0.10256485859547704,
+        -0.07278358010718311,
+        0.00701498716091559
+      ]
+    },
+    {
+      "country": "BEL",
+      "historicalTFPGrowth": -0.05440746488530879,
+      "opening": {
+        "goods": 86.15895769553782,
+        "capital": 458.1724469298297,
+        "productionHours": 1.8475047827788529,
+        "initialIncome": 59.407442630387294
+      },
+      "metrics": {
+        "2": {
+          "output": 103.07174547424658,
+          "goodsOutput": 88.07181219793502,
+          "technologyTFPLevel": 102.58846563262445,
+          "tfpLevel": 101.74146562694918,
+          "productionHours": 93.93108797027003,
+          "capital": 452.2722015411431,
+          "utilization": 84.05307965023378,
+          "employment": 94.66000698752214,
+          "housePriceIndex": 99.2651785228122,
+          "housingStock": 134.61670178645699,
+          "populationIndex": 101.25546250323822,
+          "humanCapitalIndex": 99.99999999999994
+        },
+        "10": {
+          "output": 115.11632978248944,
+          "goodsOutput": 98.90792967877425,
+          "technologyTFPLevel": 114.13244690629219,
+          "tfpLevel": 114.38122699988801,
+          "productionHours": 93.55214462456837,
+          "capital": 447.2351168677793,
+          "utilization": 90.37309868098899,
+          "employment": 91.91982107649602,
+          "housePriceIndex": 103.35747222061806,
+          "housingStock": 158.84481878219816,
+          "populationIndex": 105.78945606391962,
+          "humanCapitalIndex": 99.99999999999993
+        },
+        "40": {
+          "output": 163.04861372614295,
+          "goodsOutput": 142.29399428726978,
+          "technologyTFPLevel": 158.12029897277458,
+          "tfpLevel": 153.303007748836,
+          "productionHours": 96.87810398792155,
+          "capital": 518.218995509081,
+          "utilization": 81.59115542443595,
+          "employment": 95.31531150133135,
+          "housePriceIndex": 116.79268381670515,
+          "housingStock": 202.45211053636757,
+          "populationIndex": 117.35646682676963,
+          "humanCapitalIndex": 101.39750109357762
+        }
+      },
+      "correlationsBySeed": [
+        -0.09341124916825685,
+        -0.06742283794274839,
+        0.0576268003966952
+      ]
+    },
+    {
+      "country": "BGR",
+      "historicalTFPGrowth": 0.7626143009483499,
+      "opening": {
+        "goods": 86.09448141301462,
+        "capital": 130.97065434225937,
+        "productionHours": 0.7285619803649452,
+        "initialIncome": 60
+      },
+      "metrics": {
+        "2": {
+          "output": 97.11831394859749,
+          "goodsOutput": 82.99360880625241,
+          "technologyTFPLevel": 102.26983897808057,
+          "tfpLevel": 95.47599519340811,
+          "productionHours": 91.4153741131906,
+          "capital": 145.66204685930487,
+          "utilization": 72.50946271644294,
+          "employment": 93.4718039859547,
+          "housePriceIndex": 100.09348014800929,
+          "housingStock": 148.25827474616634,
+          "populationIndex": 99.91974876322882,
+          "humanCapitalIndex": 99.99999999999999
+        },
+        "10": {
+          "output": 97.2705576627443,
+          "goodsOutput": 83.44454293355395,
+          "technologyTFPLevel": 112.28502362545154,
+          "tfpLevel": 91.240893214647,
+          "productionHours": 81.83863429022975,
+          "capital": 175.2727645875063,
+          "utilization": 56.677143645662504,
+          "employment": 87.20611966294764,
+          "housePriceIndex": 112.0438217477443,
+          "housingStock": 150.45314581583884,
+          "populationIndex": 99.17152723397686,
+          "humanCapitalIndex": 99.99999999999996
+        },
+        "40": {
+          "output": 116.59069299209301,
+          "goodsOutput": 102.82227185566222,
+          "technologyTFPLevel": 151.91640549286882,
+          "tfpLevel": 117.61841001605103,
+          "productionHours": 74.01424949909102,
+          "capital": 180.04723385697804,
+          "utilization": 64.98268178838954,
+          "employment": 91.64982161496957,
+          "housePriceIndex": 242.24975552849295,
+          "housingStock": 131.99738032245594,
+          "populationIndex": 90.59256093010829,
+          "humanCapitalIndex": 102.65270457036486
+        }
+      },
+      "correlationsBySeed": [
+        -0.011572898347660078,
+        0.013943611138905961,
+        -0.22272280917595158
+      ]
+    },
+    {
+      "country": "HRV",
+      "historicalTFPGrowth": 0.2081649596405999,
+      "opening": {
+        "goods": 82.5133623685461,
+        "capital": 422.40556861441473,
+        "productionHours": 0.5146885730273038,
+        "initialIncome": 58.4215509942335
+      },
+      "metrics": {
+        "2": {
+          "output": 101.97529788691523,
+          "goodsOutput": 83.0478818243558,
+          "technologyTFPLevel": 102.83721044385462,
+          "tfpLevel": 100.06011056061477,
+          "productionHours": 94.21150640946921,
+          "capital": 421.37843230481957,
+          "utilization": 78.66301219055259,
+          "employment": 94.05313358801844,
+          "housePriceIndex": 99.69491290877752,
+          "housingStock": 101.66617641061704,
+          "populationIndex": 100.55970632903359,
+          "humanCapitalIndex": 99.99999999999994
+        },
+        "10": {
+          "output": 114.12320273425416,
+          "goodsOutput": 93.68408341884775,
+          "technologyTFPLevel": 115.06469668886616,
+          "tfpLevel": 113.07821209552648,
+          "productionHours": 93.25956661219283,
+          "capital": 429.0950467834535,
+          "utilization": 82.00496444414372,
+          "employment": 93.32955171038498,
+          "housePriceIndex": 109.73751157716343,
+          "housingStock": 110.55099591105477,
+          "populationIndex": 102.21142957076498,
+          "humanCapitalIndex": 100
+        },
+        "40": {
+          "output": 151.49296610248317,
+          "goodsOutput": 127.31309769844223,
+          "technologyTFPLevel": 160.86706023257813,
+          "tfpLevel": 151.97686333756852,
+          "productionHours": 88.39572394595513,
+          "capital": 484.11633616129103,
+          "utilization": 75.79825609618581,
+          "employment": 94.97867977769918,
+          "housePriceIndex": 234.11856870446854,
+          "housingStock": 116.68954301248814,
+          "populationIndex": 102.89411264432654,
+          "humanCapitalIndex": 102.7329395702749
+        }
+      },
+      "correlationsBySeed": [
+        0.13291117129889135,
+        0.019378591232262432,
+        -0.013542981341737058
+      ]
+    },
+    {
+      "country": "CYP",
+      "historicalTFPGrowth": 1.293543000793651,
+      "opening": {
+        "goods": 83.90154511820721,
+        "capital": 548.5288809001802,
+        "productionHours": 0.21370871329631566,
+        "initialIncome": 59.18061325778489
+      },
+      "metrics": {
+        "2": {
+          "output": 96.38974682759154,
+          "goodsOutput": 81.25616358710168,
+          "technologyTFPLevel": 102.39788896750974,
+          "tfpLevel": 98.53285300045229,
+          "productionHours": 91.80655833320596,
+          "capital": 536.2388179148865,
+          "utilization": 61.608013115616195,
+          "employment": 90.46156906779017,
+          "housePriceIndex": 98.7396126186429,
+          "housingStock": 139.21585590313342,
+          "populationIndex": 103.66345403315871,
+          "humanCapitalIndex": 99.99999999999997
+        },
+        "10": {
+          "output": 110.27763921425608,
+          "goodsOutput": 92.77424978971189,
+          "technologyTFPLevel": 114.1890523648863,
+          "tfpLevel": 117.60383303165553,
+          "productionHours": 91.64994344637469,
+          "capital": 491.102368357463,
+          "utilization": 73.06434030049866,
+          "employment": 79.7261714879214,
+          "housePriceIndex": 95.11537760638463,
+          "housingStock": 187.9632353680281,
+          "populationIndex": 119.15769520381214,
+          "humanCapitalIndex": 99.99999999999994
+        },
+        "40": {
+          "output": 242.2035009071507,
+          "goodsOutput": 211.05966501557666,
+          "technologyTFPLevel": 164.40064069937873,
+          "tfpLevel": 182.33807658496275,
+          "productionHours": 144.18612467723491,
+          "capital": 679.6545246840546,
+          "utilization": 97.21491372483923,
+          "employment": 94.94160441768756,
+          "housePriceIndex": 54.15053785653845,
+          "housingStock": 342.30685107925416,
+          "populationIndex": 188.36127596028982,
+          "humanCapitalIndex": 101.29428117229948
+        }
+      },
+      "correlationsBySeed": [
+        -0.01560666063537519,
+        0.09455984347859324,
+        -0.020413496711058916
+      ]
+    },
+    {
+      "country": "CZE",
+      "historicalTFPGrowth": 0.9296067940102182,
+      "opening": {
+        "goods": 83.59541282208588,
+        "capital": 462.257544733335,
+        "productionHours": 1.3653479533251809,
+        "initialIncome": 59.48622230523371
+      },
+      "metrics": {
+        "2": {
+          "output": 102.38751133800152,
+          "goodsOutput": 84.77978553961289,
+          "technologyTFPLevel": 103.6362235331515,
+          "tfpLevel": 101.88505256967129,
+          "productionHours": 96.26954981244253,
+          "capital": 452.212074289367,
+          "utilization": 95.54754282511301,
+          "employment": 95.65597874155279,
+          "housePriceIndex": 98.00962782624858,
+          "housingStock": 133.66590842400794,
+          "populationIndex": 101.34520845743108,
+          "humanCapitalIndex": 99.99999999999996
+        },
+        "10": {
+          "output": 117.75740321780945,
+          "goodsOutput": 98.31651205777592,
+          "technologyTFPLevel": 116.08667818693603,
+          "tfpLevel": 118.94291952757534,
+          "productionHours": 98.59893423867244,
+          "capital": 442.0626849006017,
+          "utilization": 98.55858416440313,
+          "employment": 94.472846197173,
+          "housePriceIndex": 112.61848911832845,
+          "housingStock": 159.2956517004868,
+          "populationIndex": 106.55957895099897,
+          "humanCapitalIndex": 99.99999999999997
+        },
+        "40": {
+          "output": 171.14451567539174,
+          "goodsOutput": 146.13548962231903,
+          "technologyTFPLevel": 167.30979807490547,
+          "tfpLevel": 165.0355150439585,
+          "productionHours": 98.76764606331422,
+          "capital": 509.7822074224572,
+          "utilization": 97.664730833517,
+          "employment": 95.17033133627876,
+          "housePriceIndex": 214.59340902907775,
+          "housingStock": 196.68567628996934,
+          "populationIndex": 117.91087684390399,
+          "humanCapitalIndex": 102.20402210207652
+        }
+      },
+      "correlationsBySeed": [
+        -0.07289362934169841,
+        0.05418822304605829,
+        -0.11375197015632862
+      ]
+    },
+    {
+      "country": "DNK",
+      "historicalTFPGrowth": 0.4164750637813075,
+      "opening": {
+        "goods": 83.3002122537563,
+        "capital": 391.87975698691514,
+        "productionHours": 1.8718025570282972,
+        "initialIncome": 49.199611559454844
+      },
+      "metrics": {
+        "2": {
+          "output": 108.79853275843057,
+          "goodsOutput": 88.69597973588311,
+          "technologyTFPLevel": 102.3049810489479,
+          "tfpLevel": 102.83017140806763,
+          "productionHours": 98.20856310930266,
+          "capital": 392.49941065459825,
+          "utilization": 93.43623713879948,
+          "employment": 96.24338052925863,
+          "housePriceIndex": 100.23046897269074,
+          "housingStock": 116.39584342953668,
+          "populationIndex": 100.95637055977608,
+          "humanCapitalIndex": 100.00000000000001
+        },
+        "10": {
+          "output": 122.57368591591309,
+          "goodsOutput": 100.93172037125696,
+          "technologyTFPLevel": 114.72375248747693,
+          "tfpLevel": 114.60335348793265,
+          "productionHours": 99.29243206557972,
+          "capital": 409.6229517918498,
+          "utilization": 91.3215079418717,
+          "employment": 96.14046751350764,
+          "housePriceIndex": 104.94730700445534,
+          "housingStock": 134.39600648807775,
+          "populationIndex": 104.35325257803859,
+          "humanCapitalIndex": 100.00000000000004
+        },
+        "40": {
+          "output": 166.12934790131442,
+          "goodsOutput": 138.4733270093968,
+          "technologyTFPLevel": 157.16805158610362,
+          "tfpLevel": 146.4494196426928,
+          "productionHours": 98.2598400870048,
+          "capital": 499.87775743801876,
+          "utilization": 74.51834323787008,
+          "employment": 96.37496284865529,
+          "housePriceIndex": 167.4923431376002,
+          "housingStock": 161.03730506264708,
+          "populationIndex": 111.90377054751755,
+          "humanCapitalIndex": 101.39175521541006
+        }
+      },
+      "correlationsBySeed": [
+        0.3092866556010817,
+        0.00781175913007814,
+        0.0369745991627638
+      ]
+    },
+    {
+      "country": "EST",
+      "historicalTFPGrowth": 0.39929289105322674,
+      "opening": {
+        "goods": 84.02515225930306,
+        "capital": 478.09309795273526,
+        "productionHours": 0.9947004367779773,
+        "initialIncome": 56.95806110923295
+      },
+      "metrics": {
+        "2": {
+          "output": 105.157168803936,
+          "goodsOutput": 88.03043169140768,
+          "technologyTFPLevel": 103.33674819204927,
+          "tfpLevel": 101.82670331930905,
+          "productionHours": 96.28283278096622,
+          "capital": 474.4386742821079,
+          "utilization": 70.47559656910568,
+          "employment": 91.48221970915964,
+          "housePriceIndex": 98.9279499684547,
+          "housingStock": 96.16437115557207,
+          "populationIndex": 101.28113049560245,
+          "humanCapitalIndex": 99.99999999999993
+        },
+        "10": {
+          "output": 130.93005792072117,
+          "goodsOutput": 110.38306022049113,
+          "technologyTFPLevel": 118.52817937162709,
+          "tfpLevel": 121.10213208902752,
+          "productionHours": 104.91842691731743,
+          "capital": 486.36617098394913,
+          "utilization": 77.670869731604,
+          "employment": 89.92197784697862,
+          "housePriceIndex": 101.73941346113693,
+          "housingStock": 116.59341491138619,
+          "populationIndex": 106.05950282063351,
+          "humanCapitalIndex": 99.99999999999991
+        },
+        "40": {
+          "output": 210.95290922317523,
+          "goodsOutput": 182.6274238905814,
+          "technologyTFPLevel": 171.63630991171516,
+          "tfpLevel": 168.90701927891016,
+          "productionHours": 114.2956291716562,
+          "capital": 656.704103544864,
+          "utilization": 64.33458143668923,
+          "employment": 95.1209998008929,
+          "housePriceIndex": 149.34897244698735,
+          "housingStock": 149.7191793259563,
+          "populationIndex": 117.12649072507111,
+          "humanCapitalIndex": 102.99445598329125
+        }
+      },
+      "correlationsBySeed": [
+        -0.0705657282336255,
+        -0.036222925930230764,
+        0.05834533688428515
+      ]
+    },
+    {
+      "country": "FIN",
+      "historicalTFPGrowth": -0.4692768673137615,
+      "opening": {
+        "goods": 81.36988638589982,
+        "capital": 479.29115483939796,
+        "productionHours": 1.7845491901433315,
+        "initialIncome": 57.76119676609163
+      },
+      "metrics": {
+        "2": {
+          "output": 108.41975817668597,
+          "goodsOutput": 87.92483544390883,
+          "technologyTFPLevel": 102.99532824043172,
+          "tfpLevel": 104.07872514842191,
+          "productionHours": 96.91156257101449,
+          "capital": 478.59092066448676,
+          "utilization": 85.59027282387305,
+          "employment": 93.13761581381759,
+          "housePriceIndex": 99.76694255785027,
+          "housingStock": 157.88749090115462,
+          "populationIndex": 101.43085918357409,
+          "humanCapitalIndex": 100.00000000000006
+        },
+        "10": {
+          "output": 127.31994203874478,
+          "goodsOutput": 104.52759366863923,
+          "technologyTFPLevel": 114.36106731447228,
+          "tfpLevel": 117.74844898002686,
+          "productionHours": 102.33441161163448,
+          "capital": 496.4223298173719,
+          "utilization": 87.4617722576242,
+          "employment": 91.99245282768607,
+          "housePriceIndex": 107.66486359855554,
+          "housingStock": 182.20561484272358,
+          "populationIndex": 106.932837571298,
+          "humanCapitalIndex": 99.99999999999997
+        },
+        "40": {
+          "output": 181.49154769905954,
+          "goodsOutput": 151.19607865922774,
+          "technologyTFPLevel": 162.5873045818911,
+          "tfpLevel": 154.90553280068548,
+          "productionHours": 104.77174989284268,
+          "capital": 618.4160679861509,
+          "utilization": 71.24057706682038,
+          "employment": 92.06643613588508,
+          "housePriceIndex": 173.93770759075434,
+          "housingStock": 230.7067567133094,
+          "populationIndex": 124.30228982340545,
+          "humanCapitalIndex": 102.295534398217
+        }
+      },
+      "correlationsBySeed": [
+        0.2646848398728591,
+        -0.0012666096312542155,
+        0.03411773368817483
+      ]
+    },
+    {
+      "country": "FRA",
+      "historicalTFPGrowth": -0.519720076934238,
+      "opening": {
+        "goods": 83.98719182064788,
+        "capital": 432.28757090077687,
+        "productionHours": 1.2601710397957417,
+        "initialIncome": 65.3773992648244
+      },
+      "metrics": {
+        "2": {
+          "output": 103.87299820515581,
+          "goodsOutput": 86.4679472736082,
+          "technologyTFPLevel": 102.46194358465641,
+          "tfpLevel": 101.43121946819714,
+          "productionHours": 93.45885006483356,
+          "capital": 429.8892830605954,
+          "utilization": 94.58637157636038,
+          "employment": 92.90866612508103,
+          "housePriceIndex": 99.61054213810858,
+          "housingStock": 172.78112271132085,
+          "populationIndex": 100.67175931168633,
+          "humanCapitalIndex": 99.99999999999996
+        },
+        "10": {
+          "output": 115.22571511908842,
+          "goodsOutput": 96.69360250427448,
+          "technologyTFPLevel": 112.11702157457451,
+          "tfpLevel": 112.60902921464427,
+          "productionHours": 93.5217221167053,
+          "capital": 433.0249697793116,
+          "utilization": 95.62767411607993,
+          "employment": 92.47076419903443,
+          "housePriceIndex": 106.54893896463243,
+          "housingStock": 193.4191397927204,
+          "populationIndex": 102.85353756957481,
+          "humanCapitalIndex": 100.00000000000009
+        },
+        "40": {
+          "output": 146.66376906656788,
+          "goodsOutput": 125.42505223129264,
+          "technologyTFPLevel": 150.7435300770029,
+          "tfpLevel": 143.53651525215162,
+          "productionHours": 90.6254511635698,
+          "capital": 489.8101225078727,
+          "utilization": 86.32267550546926,
+          "employment": 94.42200514232323,
+          "housePriceIndex": 153.16048231511544,
+          "housingStock": 223.18458152491826,
+          "populationIndex": 105.75644978540312,
+          "humanCapitalIndex": 101.58428976428789
+        }
+      },
+      "correlationsBySeed": [
+        -0.073342477274987,
+        0.029645063814581023,
+        -0.015601379064457698
+      ]
+    },
+    {
+      "country": "DEU",
+      "historicalTFPGrowth": 0.3273192898487709,
+      "opening": {
+        "goods": 85.78979534979074,
+        "capital": 243.2731362913407,
+        "productionHours": 2.0613713300166037,
+        "initialIncome": 64.46012037800857
+      },
+      "metrics": {
+        "2": {
+          "output": 106.91662610131546,
+          "goodsOutput": 91.07639604590275,
+          "technologyTFPLevel": 102.47552380332831,
+          "tfpLevel": 101.91236999431838,
+          "productionHours": 99.87298666619846,
+          "capital": 252.95140640582926,
+          "utilization": 97.41106764607818,
+          "employment": 97.2237104192424,
+          "housePriceIndex": 99.6778388291124,
+          "housingStock": 175.08927737282502,
+          "populationIndex": 100.80192305205918,
+          "humanCapitalIndex": 100.00000000000001
+        },
+        "10": {
+          "output": 117.67428863378409,
+          "goodsOutput": 100.8321153299763,
+          "technologyTFPLevel": 113.88867901965376,
+          "tfpLevel": 107.86939895522056,
+          "productionHours": 99.05657597730348,
+          "capital": 293.2475007316684,
+          "utilization": 89.28481835111401,
+          "employment": 97.23236958014968,
+          "housePriceIndex": 107.42825502189575,
+          "housingStock": 195.56729005171755,
+          "populationIndex": 103.29367934559471,
+          "humanCapitalIndex": 99.99999999999997
+        },
+        "40": {
+          "output": 153.89525334770914,
+          "goodsOutput": 134.2523390863469,
+          "technologyTFPLevel": 155.16947630954522,
+          "tfpLevel": 133.9290908475205,
+          "productionHours": 95.72362454291212,
+          "capital": 372.7379584961599,
+          "utilization": 72.0997212520163,
+          "employment": 97.82316040389126,
+          "housePriceIndex": 189.9912648963563,
+          "housingStock": 215.48966229652524,
+          "populationIndex": 106.58490040513854,
+          "humanCapitalIndex": 101.70478854346543
+        }
+      },
+      "correlationsBySeed": [
+        0.19084304573756694,
+        0.008339531986063776,
+        -0.035402978293177526
+      ]
+    },
+    {
+      "country": "GRC",
+      "historicalTFPGrowth": 0.5101389277533785,
+      "opening": {
+        "goods": 80.35839074018482,
+        "capital": 630.2179543383749,
+        "productionHours": 0.623656837625222,
+        "initialIncome": 67.640936205192
+      },
+      "metrics": {
+        "2": {
+          "output": 96.53836326408678,
+          "goodsOutput": 77.25276602376849,
+          "technologyTFPLevel": 103.1076949705154,
+          "tfpLevel": 97.9839514807365,
+          "productionHours": 86.04242199457629,
+          "capital": 616.0149633370099,
+          "utilization": 74.42166456070575,
+          "employment": 88.2766905097613,
+          "housePriceIndex": 99.85597059214126,
+          "housingStock": 119.60533333498029,
+          "populationIndex": 99.48394408784809,
+          "humanCapitalIndex": 100.00000000000011
+        },
+        "10": {
+          "output": 97.64969351615504,
+          "goodsOutput": 78.76563772841844,
+          "technologyTFPLevel": 116.47106278345794,
+          "tfpLevel": 111.93386164480701,
+          "productionHours": 76.45605228166637,
+          "capital": 552.9995620310665,
+          "utilization": 72.89974598105478,
+          "employment": 79.27984783920542,
+          "housePriceIndex": 109.70220652427965,
+          "housingStock": 121.87562009383053,
+          "populationIndex": 96.80416939625327,
+          "humanCapitalIndex": 100.00000000000007
+        },
+        "40": {
+          "output": 123.25953789084744,
+          "goodsOutput": 104.2254919316238,
+          "technologyTFPLevel": 176.40317993420163,
+          "tfpLevel": 172.080800494594,
+          "productionHours": 64.42931290473932,
+          "capital": 493.00840253617946,
+          "utilization": 76.10466693598329,
+          "employment": 91.16130102869508,
+          "housePriceIndex": 101.45361740106391,
+          "housingStock": 128.49451329108473,
+          "populationIndex": 78.91525628219402,
+          "humanCapitalIndex": 102.40873451587665
+        }
+      },
+      "correlationsBySeed": [
+        0.29931159351361053,
+        -0.0019068485128786172,
+        -0.279808556946001
+      ]
+    },
+    {
+      "country": "HUN",
+      "historicalTFPGrowth": 0.7240482123016756,
+      "opening": {
+        "goods": 84.03960570648928,
+        "capital": 486.0700795402859,
+        "productionHours": 0.9844162318015213,
+        "initialIncome": 61.58352717313895
+      },
+      "metrics": {
+        "2": {
+          "output": 103.28460124156923,
+          "goodsOutput": 85.79242096055577,
+          "technologyTFPLevel": 102.99395910050741,
+          "tfpLevel": 101.10397772650134,
+          "productionHours": 96.79926868411097,
+          "capital": 483.1044306377714,
+          "utilization": 81.0762857879046,
+          "employment": 94.38419272966205,
+          "housePriceIndex": 98.51364443224328,
+          "housingStock": 112.73275275702889,
+          "populationIndex": 99.67683422996504,
+          "humanCapitalIndex": 99.99999999999997
+        },
+        "10": {
+          "output": 111.212531644465,
+          "goodsOutput": 92.33868615057176,
+          "technologyTFPLevel": 116.34097472954674,
+          "tfpLevel": 112.29880602526578,
+          "productionHours": 89.99958313725844,
+          "capital": 492.12428019934964,
+          "utilization": 83.68869586142358,
+          "employment": 90.34808070535883,
+          "housePriceIndex": 126.42504595402278,
+          "housingStock": 128.67967773668607,
+          "populationIndex": 98.16186411496763,
+          "humanCapitalIndex": 99.99999999999994
+        },
+        "40": {
+          "output": 130.96455950600222,
+          "goodsOutput": 111.44829338092121,
+          "technologyTFPLevel": 167.07799690525445,
+          "tfpLevel": 153.5148107117924,
+          "productionHours": 73.50952836093721,
+          "capital": 477.3918845510208,
+          "utilization": 84.2443096537279,
+          "employment": 96.34635220103944,
+          "housePriceIndex": 379.2808657877042,
+          "housingStock": 127.002251604935,
+          "populationIndex": 85.00828477459194,
+          "humanCapitalIndex": 103.11330380366267
+        }
+      },
+      "correlationsBySeed": [
+        -0.06751115716990413,
+        0.025048178768981792,
+        -0.06343964842823684
+      ]
+    },
+    {
+      "country": "IRL",
+      "historicalTFPGrowth": 2.1506770945017184,
+      "opening": {
+        "goods": 91.21409711033574,
+        "capital": 208.9813974259949,
+        "productionHours": 2.4934787377579197,
+        "initialIncome": 31.325737981482824
+      },
+      "metrics": {
+        "2": {
+          "output": 100.65668507420314,
+          "goodsOutput": 91.71409381383579,
+          "technologyTFPLevel": 102.92286220052604,
+          "tfpLevel": 98.58264253885369,
+          "productionHours": 93.88415944414147,
+          "capital": 217.205963921149,
+          "utilization": 76.07006387342803,
+          "employment": 91.10430175669316,
+          "housePriceIndex": 100.21068423704705,
+          "housingStock": 136.34073805900647,
+          "populationIndex": 103.05827432396785,
+          "humanCapitalIndex": 99.99999999999999
+        },
+        "10": {
+          "output": 121.31914042119818,
+          "goodsOutput": 110.3810517134599,
+          "technologyTFPLevel": 113.52491601762983,
+          "tfpLevel": 108.39083075527196,
+          "productionHours": 97.79949938398256,
+          "capital": 243.3221749537029,
+          "utilization": 75.211122605042,
+          "employment": 80.32022856993254,
+          "housePriceIndex": 115.15754490195663,
+          "housingStock": 151.95926362676366,
+          "populationIndex": 115.68988606929896,
+          "humanCapitalIndex": 99.99999999999999
+        },
+        "40": {
+          "output": 247.33593754139036,
+          "goodsOutput": 227.4538987347537,
+          "technologyTFPLevel": 149.03771679283665,
+          "tfpLevel": 129.53155972644592,
+          "productionHours": 151.11755512199855,
+          "capital": 446.3737601980378,
+          "utilization": 70.56872696825445,
+          "employment": 96.32273518068187,
+          "housePriceIndex": 218.1818627398871,
+          "housingStock": 227.42984683178577,
+          "populationIndex": 165.54645332487098,
+          "humanCapitalIndex": 105.58278739440452
+        }
+      },
+      "correlationsBySeed": [
+        -0.033682443797429504,
+        0.029211810432532844,
+        0.1183156124309199
+      ]
+    },
+    {
+      "country": "ITA",
+      "historicalTFPGrowth": -0.36683860180978245,
+      "opening": {
+        "goods": 85.13874870930695,
+        "capital": 525.0015998643235,
+        "productionHours": 0.9159912344960648,
+        "initialIncome": 64.69209820256306
+      },
+      "metrics": {
+        "2": {
+          "output": 102.79069477876035,
+          "goodsOutput": 87.2963259826856,
+          "technologyTFPLevel": 102.9049648730817,
+          "tfpLevel": 102.11444735240131,
+          "productionHours": 93.02950974524616,
+          "capital": 513.0854903109058,
+          "utilization": 83.88656522872844,
+          "employment": 94.46727666285523,
+          "housePriceIndex": 98.82632448201645,
+          "housingStock": 155.51738124878122,
+          "populationIndex": 99.8976978660088,
+          "humanCapitalIndex": 99.99999999999996
+        },
+        "10": {
+          "output": 104.42166179144877,
+          "goodsOutput": 88.69311117497953,
+          "technologyTFPLevel": 113.72838438541604,
+          "tfpLevel": 113.56987319053471,
+          "productionHours": 83.40387407950945,
+          "capital": 479.28640406266936,
+          "utilization": 85.83942345829652,
+          "employment": 89.66279480852295,
+          "housePriceIndex": 98.44208240087879,
+          "housingStock": 184.1243367065185,
+          "populationIndex": 98.69894620559114,
+          "humanCapitalIndex": 100.00000000000007
+        },
+        "40": {
+          "output": 115.09473434736265,
+          "goodsOutput": 99.39515406199627,
+          "technologyTFPLevel": 155.906496211128,
+          "tfpLevel": 152.50347224557385,
+          "productionHours": 67.59911427766343,
+          "capital": 410.5054195831802,
+          "utilization": 82.72607003492108,
+          "employment": 95.08120686058756,
+          "housePriceIndex": 121.45875522640841,
+          "housingStock": 187.58577013626967,
+          "populationIndex": 85.26857885821217,
+          "humanCapitalIndex": 101.81848746991528
+        }
+      },
+      "correlationsBySeed": [
+        -0.3517396213925591,
+        0.10780856835950067,
+        -0.07782936645219646
+      ]
+    },
+    {
+      "country": "LVA",
+      "historicalTFPGrowth": 1.5287716913605864,
+      "opening": {
+        "goods": 85.82351553042854,
+        "capital": 715.2774650452211,
+        "productionHours": 0.23894908487739527,
+        "initialIncome": 56.12173811713266
+      },
+      "metrics": {
+        "2": {
+          "output": 92.2106063925121,
+          "goodsOutput": 78.90138149035252,
+          "technologyTFPLevel": 102.86204393554985,
+          "tfpLevel": 96.87605376541447,
+          "productionHours": 85.91097941501874,
+          "capital": 708.5915526753989,
+          "utilization": 68.36052667296791,
+          "employment": 88.82699536937112,
+          "housePriceIndex": 99.247185977593,
+          "housingStock": 74.80092508174752,
+          "populationIndex": 98.22598033139462,
+          "humanCapitalIndex": 99.9999999999999
+        },
+        "10": {
+          "output": 96.83605920349852,
+          "goodsOutput": 82.97878880539068,
+          "technologyTFPLevel": 116.48183506457231,
+          "tfpLevel": 110.72504887101138,
+          "productionHours": 77.85069196853526,
+          "capital": 667.8846559650847,
+          "utilization": 70.07943562325515,
+          "employment": 85.0006948566939,
+          "housePriceIndex": 106.31381963814451,
+          "housingStock": 77.49552462212822,
+          "populationIndex": 90.65387289055339,
+          "humanCapitalIndex": 100.00000000000007
+        },
+        "40": {
+          "output": 98.36716461887386,
+          "goodsOutput": 87.22686723205423,
+          "technologyTFPLevel": 163.39903618398063,
+          "tfpLevel": 153.49111640808442,
+          "productionHours": 55.19670582835829,
+          "capital": 561.07656611903,
+          "utilization": 86.3865489671422,
+          "employment": 94.55205336468936,
+          "housePriceIndex": 252.89745306753534,
+          "housingStock": 62.88144041692901,
+          "populationIndex": 61.60765933493344,
+          "humanCapitalIndex": 105.49514658578708
+        }
+      },
+      "correlationsBySeed": [
+        0.20159558121241303,
+        0.048744299289538086,
+        -0.17668962400359994
+      ]
+    },
+    {
+      "country": "LTU",
+      "historicalTFPGrowth": 0.5523656215416395,
+      "opening": {
+        "goods": 87.32400525516681,
+        "capital": 369.50617440013224,
+        "productionHours": 0.3875917780183312,
+        "initialIncome": 56.58019454902646
+      },
+      "metrics": {
+        "2": {
+          "output": 98.26002793277084,
+          "goodsOutput": 85.63958062490566,
+          "technologyTFPLevel": 102.68517745567391,
+          "tfpLevel": 98.35518366810852,
+          "productionHours": 90.8438185176361,
+          "capital": 371.6711428413358,
+          "utilization": 67.45436783066916,
+          "employment": 88.90878318390327,
+          "housePriceIndex": 99.51568118270129,
+          "housingStock": 75.37774699630666,
+          "populationIndex": 101.99200613608078,
+          "humanCapitalIndex": 100.00000000000004
+        },
+        "10": {
+          "output": 93.47598236460477,
+          "goodsOutput": 80.1019703199354,
+          "technologyTFPLevel": 114.17591256547794,
+          "tfpLevel": 104.17372252322194,
+          "productionHours": 74.89847239898201,
+          "capital": 362.4023743260001,
+          "utilization": 60.84048700698669,
+          "employment": 67.37024518413169,
+          "housePriceIndex": 109.64579016092895,
+          "housingStock": 84.56372189169602,
+          "populationIndex": 109.45660188772331,
+          "humanCapitalIndex": 100
+        },
+        "40": {
+          "output": 131.26484601766202,
+          "goodsOutput": 113.1518228091483,
+          "technologyTFPLevel": 150.75535235422134,
+          "tfpLevel": 137.193452526257,
+          "productionHours": 75.94339611748076,
+          "capital": 368.3670474063022,
+          "utilization": 56.92183296356431,
+          "employment": 60.83679374012239,
+          "housePriceIndex": 385.6424367027868,
+          "housingStock": 94.31913501814714,
+          "populationIndex": 132.44457611452404,
+          "humanCapitalIndex": 100.81201717383792
+        }
+      },
+      "correlationsBySeed": [
+        -0.014762364224943838,
+        -0.20555316671905513,
+        -0.4937237639108485
+      ]
+    },
+    {
+      "country": "LUX",
+      "historicalTFPGrowth": -0.7612978531337689,
+      "opening": {
+        "goods": 90.63269920307413,
+        "capital": 429.23788170767455,
+        "productionHours": 0.637490706831936,
+        "initialIncome": 37.75535678404199
+      },
+      "metrics": {
+        "2": {
+          "output": 107.66766024934505,
+          "goodsOutput": 96.41863461886949,
+          "technologyTFPLevel": 102.23006165613376,
+          "tfpLevel": 104.0987599727571,
+          "productionHours": 100.40688379065716,
+          "capital": 415.35569924301217,
+          "utilization": 80.91992211782805,
+          "employment": 94.56362384260596,
+          "housePriceIndex": 98.85162107016576,
+          "housingStock": 69.22605261429041,
+          "populationIndex": 103.41854580779277,
+          "humanCapitalIndex": 100.00000000000006
+        },
+        "10": {
+          "output": 127.87350585124452,
+          "goodsOutput": 114.63160335358256,
+          "technologyTFPLevel": 111.36625459684649,
+          "tfpLevel": 123.7058892068374,
+          "productionHours": 107.8969135560406,
+          "capital": 391.1774327913506,
+          "utilization": 97.79765211967276,
+          "employment": 92.34770105549275,
+          "housePriceIndex": 101.40988092974206,
+          "housingStock": 88.34755088832644,
+          "populationIndex": 117.57426736743282,
+          "humanCapitalIndex": 99.99999999999999
+        },
+        "40": {
+          "output": 181.11982524783642,
+          "goodsOutput": 158.97171379379265,
+          "technologyTFPLevel": 141.27060416610314,
+          "tfpLevel": 153.4455477578762,
+          "productionHours": 132.84460256696133,
+          "capital": 391.5873103455813,
+          "utilization": 99.99999999999918,
+          "employment": 95.12086773533754,
+          "housePriceIndex": 121.3612285495446,
+          "housingStock": 139.7224910875361,
+          "populationIndex": 173.9011990868713,
+          "humanCapitalIndex": 102.7696111057073
+        }
+      },
+      "correlationsBySeed": [
+        0.03860167251706471,
+        -0.07127376451917938,
+        0.2763686559111237
+      ]
+    },
+    {
+      "country": "MLT",
+      "historicalTFPGrowth": 1.0382300346079232,
+      "opening": {
+        "goods": 88.45784039164526,
+        "capital": 270.4679723107006,
+        "productionHours": 0.5453290516970875,
+        "initialIncome": 53.484424681441105
+      },
+      "metrics": {
+        "2": {
+          "output": 105.47161186208331,
+          "goodsOutput": 93.30198705585232,
+          "technologyTFPLevel": 102.20812180278074,
+          "tfpLevel": 102.51364213390046,
+          "productionHours": 102.78132575075567,
+          "capital": 265.03022381373836,
+          "utilization": 73.5879037731726,
+          "employment": 91.12526164202421,
+          "housePriceIndex": 99.61182439499734,
+          "housingStock": 63.24930464398253,
+          "populationIndex": 108.04506749621673,
+          "humanCapitalIndex": 100.00000000000004
+        },
+        "10": {
+          "output": 158.63060124252183,
+          "goodsOutput": 139.8797922340879,
+          "technologyTFPLevel": 112.64673457226483,
+          "tfpLevel": 131.94879705041595,
+          "productionHours": 137.21187293026063,
+          "capital": 282.9885172059699,
+          "utilization": 96.82349553538901,
+          "employment": 85.94992130028848,
+          "housePriceIndex": 104.17538954308839,
+          "housingStock": 92.29776558040147,
+          "populationIndex": 147.05114505152056,
+          "humanCapitalIndex": 100.00000000000009
+        },
+        "40": {
+          "output": 519.7572613082906,
+          "goodsOutput": 461.3489258567339,
+          "technologyTFPLevel": 151.09201297521804,
+          "tfpLevel": 165.41014740005633,
+          "productionHours": 338.2874078245758,
+          "capital": 820.8774233789659,
+          "utilization": 95.34816740389735,
+          "employment": 94.02577024914771,
+          "housePriceIndex": 122.57760306417995,
+          "housingStock": 275.3858999516633,
+          "populationIndex": 439.8367907012273,
+          "humanCapitalIndex": 102.14750316465381
+        }
+      },
+      "correlationsBySeed": [
+        -0.03884390911601843,
+        0.06156534875872067,
+        0.10356096484338877
+      ]
+    },
+    {
+      "country": "NLD",
+      "historicalTFPGrowth": 0.027299822621440484,
+      "opening": {
+        "goods": 86.8243833752648,
+        "capital": 347.788257039345,
+        "productionHours": 1.647112998118013,
+        "initialIncome": 50.27306065041285
+      },
+      "metrics": {
+        "2": {
+          "output": 105.1931321502846,
+          "goodsOutput": 90.38416099639907,
+          "technologyTFPLevel": 102.26535227749854,
+          "tfpLevel": 102.13953139456477,
+          "productionHours": 97.98672517581733,
+          "capital": 346.61810885777714,
+          "utilization": 90.73842101653749,
+          "employment": 97.42190331233526,
+          "housePriceIndex": 99.05613410024733,
+          "housingStock": 111.07910801732537,
+          "populationIndex": 101.4698758549523,
+          "humanCapitalIndex": 100.00000000000004
+        },
+        "10": {
+          "output": 117.99575709172419,
+          "goodsOutput": 101.8152023774408,
+          "technologyTFPLevel": 111.3734289861573,
+          "tfpLevel": 112.35563003024751,
+          "productionHours": 100.65819269183824,
+          "capital": 357.30816117920335,
+          "utilization": 94.5641144322132,
+          "employment": 97.13446149554473,
+          "housePriceIndex": 100.76582697477082,
+          "housingStock": 136.50104906532627,
+          "populationIndex": 106.8970503241096,
+          "humanCapitalIndex": 99.99999999999996
+        },
+        "40": {
+          "output": 171.15538622405936,
+          "goodsOutput": 149.45647473889565,
+          "technologyTFPLevel": 153.44761399641038,
+          "tfpLevel": 146.1917847894573,
+          "productionHours": 105.66677422071727,
+          "capital": 441.8148644680898,
+          "utilization": 87.67482018437452,
+          "employment": 97.33583782012559,
+          "housePriceIndex": 114.56211028170348,
+          "housingStock": 175.56417566370047,
+          "populationIndex": 122.73264649725925,
+          "humanCapitalIndex": 102.17902833748857
+        }
+      },
+      "correlationsBySeed": [
+        0.1474272172622778,
+        -0.0583537897062056,
+        -0.13870263667720042
+      ]
+    },
+    {
+      "country": "POL",
+      "historicalTFPGrowth": 0.8388716516061434,
+      "opening": {
+        "goods": 89.37590985450159,
+        "capital": 225.03574511465922,
+        "productionHours": 0.8896758130734325,
+        "initialIncome": 59.91807500601451
+      },
+      "metrics": {
+        "2": {
+          "output": 95.39530214975436,
+          "goodsOutput": 84.91051653303053,
+          "technologyTFPLevel": 102.43221568726936,
+          "tfpLevel": 96.61886743243238,
+          "productionHours": 91.67110700623665,
+          "capital": 229.4700441955358,
+          "utilization": 75.65040386708073,
+          "employment": 93.58412008234856,
+          "housePriceIndex": 96.8478001620978,
+          "housingStock": 31.820357284658783,
+          "populationIndex": 99.25355314549715,
+          "humanCapitalIndex": 99.99999999999996
+        },
+        "10": {
+          "output": 97.31395496975813,
+          "goodsOutput": 86.61446151975277,
+          "technologyTFPLevel": 113.68983269123501,
+          "tfpLevel": 102.74222109207506,
+          "productionHours": 82.80141981822703,
+          "capital": 236.9676713327046,
+          "utilization": 74.21746533590597,
+          "employment": 89.19256168086294,
+          "housePriceIndex": 101.77304365853934,
+          "housingStock": 37.20286600955182,
+          "populationIndex": 95.6230742284292,
+          "humanCapitalIndex": 99.99999999999999
+        },
+        "40": {
+          "output": 91.51087519672154,
+          "goodsOutput": 81.81603098737703,
+          "technologyTFPLevel": 141.65656374540384,
+          "tfpLevel": 127.0790027976768,
+          "productionHours": 59.05574796747184,
+          "capital": 194.9104032542883,
+          "utilization": 99.2009183557391,
+          "employment": 97.00490162107616,
+          "housePriceIndex": 358.7187049260804,
+          "housingStock": 30.91139067702383,
+          "populationIndex": 75.09631126206693,
+          "humanCapitalIndex": 105.94599515062566
+        }
+      },
+      "correlationsBySeed": [
+        -0.025496075912617648,
+        0.1210337983087302,
+        0.06844165053100594
+      ]
+    },
+    {
+      "country": "PRT",
+      "historicalTFPGrowth": 0.09116049311821417,
+      "opening": {
+        "goods": 83.94491360557518,
+        "capital": 599.4561850607623,
+        "productionHours": 0.8914598287209939,
+        "initialIncome": 67.68975034824892
+      },
+      "metrics": {
+        "2": {
+          "output": 103.96179301292281,
+          "goodsOutput": 86.83884604402847,
+          "technologyTFPLevel": 104.12951077244215,
+          "tfpLevel": 102.00397712251132,
+          "productionHours": 94.4322843327709,
+          "capital": 590.2175597518931,
+          "utilization": 89.06389189306958,
+          "employment": 89.35081593768258,
+          "housePriceIndex": 100.56114564514942,
+          "housingStock": 140.34298214166083,
+          "populationIndex": 105.08684216560857,
+          "humanCapitalIndex": 100
+        },
+        "10": {
+          "output": 128.35008953779456,
+          "goodsOutput": 107.62732379780752,
+          "technologyTFPLevel": 117.49080581621934,
+          "tfpLevel": 121.03025763683635,
+          "productionHours": 103.65679395585828,
+          "capital": 578.2122921398812,
+          "utilization": 99.62419801880145,
+          "employment": 79.59917722029998,
+          "housePriceIndex": 115.77160661208742,
+          "housingStock": 167.58983538329235,
+          "populationIndex": 127.94552428049225,
+          "humanCapitalIndex": 100
+        },
+        "40": {
+          "output": 140.3054823462112,
+          "goodsOutput": 111.21464225100972,
+          "technologyTFPLevel": 169.29089593872823,
+          "tfpLevel": 151.94348589090728,
+          "productionHours": 67.4003625103979,
+          "capital": 404.9856659758928,
+          "utilization": 99.9999983220131,
+          "employment": 28.951687182231357,
+          "housePriceIndex": 197.72228894559854,
+          "housingStock": 230.34494877946898,
+          "populationIndex": 254.1014918774549,
+          "humanCapitalIndex": 99.47896301596957
+        }
+      },
+      "correlationsBySeed": [
+        -0.08596111813484386,
+        0.02277379431510083,
+        0.16646316612544762
+      ]
+    },
+    {
+      "country": "ROU",
+      "historicalTFPGrowth": 1.7186500003627536,
+      "opening": {
+        "goods": 86.95775738273792,
+        "capital": 322.98246560352254,
+        "productionHours": 0.2956166057923896,
+        "initialIncome": 56.83066714058265
+      },
+      "metrics": {
+        "2": {
+          "output": 89.17026795406967,
+          "goodsOutput": 76.98314002261881,
+          "technologyTFPLevel": 102.3656338002918,
+          "tfpLevel": 93.48536747563278,
+          "productionHours": 83.88664291716022,
+          "capital": 322.82741242440335,
+          "utilization": 62.515390271580536,
+          "employment": 88.21596663030736,
+          "housePriceIndex": 95.30796066179974,
+          "housingStock": 39.585983296068726,
+          "populationIndex": 100.1126599347969,
+          "humanCapitalIndex": 100.00000000000003
+        },
+        "10": {
+          "output": 74.79832959296974,
+          "goodsOutput": 63.08433367059078,
+          "technologyTFPLevel": 112.14247065679406,
+          "tfpLevel": 95.26733443744949,
+          "productionHours": 61.447543642174004,
+          "capital": 285.0390812402143,
+          "utilization": 53.125206330495175,
+          "employment": 63.542654539666266,
+          "housePriceIndex": 95.22142848802345,
+          "housingStock": 48.30553589918967,
+          "populationIndex": 100.2156892905635,
+          "humanCapitalIndex": 99.99999999999997
+        },
+        "40": {
+          "output": 116.23193673110568,
+          "goodsOutput": 98.51590763188662,
+          "technologyTFPLevel": 145.13345894488452,
+          "tfpLevel": 139.83289697448686,
+          "productionHours": 71.99888487627194,
+          "capital": 292.4224697254976,
+          "utilization": 66.97964641109583,
+          "employment": 88.72916025733966,
+          "housePriceIndex": 512.4487624373397,
+          "housingStock": 44.88256243555657,
+          "populationIndex": 91.51035231429994,
+          "humanCapitalIndex": 103.45832996067803
+        }
+      },
+      "correlationsBySeed": [
+        -0.2099444956052506,
+        0.027660195881007512,
+        -0.3694958793797831
+      ]
+    },
+    {
+      "country": "SVK",
+      "historicalTFPGrowth": 0.8935589035411029,
+      "opening": {
+        "goods": 83.95766035217984,
+        "capital": 368.61989559330164,
+        "productionHours": 0.5681622010490839,
+        "initialIncome": 61.64210316028252
+      },
+      "metrics": {
+        "2": {
+          "output": 99.84362493932451,
+          "goodsOutput": 83.98548507573852,
+          "technologyTFPLevel": 103.16744397655935,
+          "tfpLevel": 100.08743650088992,
+          "productionHours": 93.79180843348198,
+          "capital": 364.38477221593,
+          "utilization": 84.55193067179722,
+          "employment": 89.1428103231582,
+          "housePriceIndex": 99.57797126880524,
+          "housingStock": 129.04822006137908,
+          "populationIndex": 99.82811969909521,
+          "humanCapitalIndex": 99.99999999999999
+        },
+        "10": {
+          "output": 93.57167765327205,
+          "goodsOutput": 77.7829876931716,
+          "technologyTFPLevel": 116.73846119223745,
+          "tfpLevel": 107.54429106907595,
+          "productionHours": 75.82224740444482,
+          "capital": 336.26559550209925,
+          "utilization": 79.04977642604139,
+          "employment": 75.49820549252235,
+          "housePriceIndex": 109.19592692193565,
+          "housingStock": 135.79743438345398,
+          "populationIndex": 98.4101681447776,
+          "humanCapitalIndex": 99.99999999999999
+        },
+        "40": {
+          "output": 108.80647574234992,
+          "goodsOutput": 92.42634337370828,
+          "technologyTFPLevel": 164.27236284269657,
+          "tfpLevel": 159.71212876908157,
+          "productionHours": 57.29047821201899,
+          "capital": 265.36210360706735,
+          "utilization": 95.37228093020163,
+          "employment": 79.22395740921968,
+          "housePriceIndex": 320.52849201186405,
+          "housingStock": 117.51633758076721,
+          "populationIndex": 84.17439950646353,
+          "humanCapitalIndex": 102.54624708518904
+        }
+      },
+      "correlationsBySeed": [
+        -0.05128011474505538,
+        -0.05755082412904416,
+        0.017781186841302907
+      ]
+    },
+    {
+      "country": "SVN",
+      "historicalTFPGrowth": 1.30735429406581,
+      "opening": {
+        "goods": 87.23967225982989,
+        "capital": 563.3940779646404,
+        "productionHours": 1.3065362420774627,
+        "initialIncome": 60.0322213887013
+      },
+      "metrics": {
+        "2": {
+          "output": 105.67832096447351,
+          "goodsOutput": 91.5954272699004,
+          "technologyTFPLevel": 103.38513495166097,
+          "tfpLevel": 102.4719442593458,
+          "productionHours": 99.60593631264088,
+          "capital": 548.5974127480706,
+          "utilization": 89.51599151639736,
+          "employment": 96.33160535596419,
+          "housePriceIndex": 99.79817072074381,
+          "housingStock": 88.7665017215733,
+          "populationIndex": 100.64367308823398,
+          "humanCapitalIndex": 99.99999999999994
+        },
+        "10": {
+          "output": 117.09243426346825,
+          "goodsOutput": 101.62404445015184,
+          "technologyTFPLevel": 116.4415084284056,
+          "tfpLevel": 118.70967212343368,
+          "productionHours": 96.27795652677815,
+          "capital": 516.383265951584,
+          "utilization": 96.21446176317315,
+          "employment": 94.54819116776815,
+          "housePriceIndex": 108.72089594344084,
+          "housingStock": 97.59295222047233,
+          "populationIndex": 102.53888388405825,
+          "humanCapitalIndex": 100.00000000000004
+        },
+        "40": {
+          "output": 152.0360098456614,
+          "goodsOutput": 133.82593083641154,
+          "technologyTFPLevel": 164.71634628233147,
+          "tfpLevel": 171.3441226094408,
+          "productionHours": 86.9827743774139,
+          "capital": 504.0316017182792,
+          "utilization": 99.94320075882526,
+          "employment": 97.37475159229109,
+          "housePriceIndex": 238.03617092904074,
+          "housingStock": 101.52637788125499,
+          "populationIndex": 100.96122420758623,
+          "humanCapitalIndex": 103.59937233963461
+        }
+      },
+      "correlationsBySeed": [
+        0.00028357333023476143,
+        0.07112402634157085,
+        -0.06735707890647577
+      ]
+    },
+    {
+      "country": "ESP",
+      "historicalTFPGrowth": 0.05894846062945991,
+      "opening": {
+        "goods": 85.80239460966745,
+        "capital": 507.7221679848807,
+        "productionHours": 0.7124834220768627,
+        "initialIncome": 62.692068380386786
+      },
+      "metrics": {
+        "2": {
+          "output": 107.72554441866913,
+          "goodsOutput": 92.02306642728765,
+          "technologyTFPLevel": 103.15626032378083,
+          "tfpLevel": 103.58901064788434,
+          "productionHours": 92.77167604278581,
+          "capital": 498.0719509611301,
+          "utilization": 86.84023581400201,
+          "employment": 88.81124710384414,
+          "housePriceIndex": 99.24293525342317,
+          "housingStock": 116.40299505587923,
+          "populationIndex": 102.2204631154055,
+          "humanCapitalIndex": 100.00000000000006
+        },
+        "10": {
+          "output": 123.24686651012036,
+          "goodsOutput": 105.57946994980195,
+          "technologyTFPLevel": 112.8622982757646,
+          "tfpLevel": 119.35876469137379,
+          "productionHours": 95.1892400613501,
+          "capital": 484.3796466652943,
+          "utilization": 97.25970087045192,
+          "employment": 85.622238568766,
+          "housePriceIndex": 103.08288835405352,
+          "housingStock": 142.91644762380685,
+          "populationIndex": 110.87607823680824,
+          "humanCapitalIndex": 100.00000000000003
+        },
+        "40": {
+          "output": 180.05170759133892,
+          "goodsOutput": 156.26659544905968,
+          "technologyTFPLevel": 150.0542348762805,
+          "tfpLevel": 158.03839849695112,
+          "productionHours": 106.37420229864028,
+          "capital": 541.9590531090158,
+          "utilization": 99.90576294770862,
+          "employment": 91.39007814582773,
+          "housePriceIndex": 164.6659682086607,
+          "housingStock": 182.96916558599605,
+          "populationIndex": 135.85366723211283,
+          "humanCapitalIndex": 102.10407714029243
+        }
+      },
+      "correlationsBySeed": [
+        0.05500681890484114,
+        0.059121187737653284,
+        -0.15545053886994784
+      ]
+    },
+    {
+      "country": "SWE",
+      "historicalTFPGrowth": 0.12415387109283582,
+      "opening": {
+        "goods": 84.39792431123489,
+        "capital": 421.3590404471655,
+        "productionHours": 1.8837590827188107,
+        "initialIncome": 50.32635943860047
+      },
+      "metrics": {
+        "2": {
+          "output": 108.65826921245392,
+          "goodsOutput": 89.57217811603647,
+          "technologyTFPLevel": 103.1810277629537,
+          "tfpLevel": 102.68664293731223,
+          "productionHours": 95.04851982304032,
+          "capital": 422.83863418858385,
+          "utilization": 96.3388702262093,
+          "employment": 93.65510141797299,
+          "housePriceIndex": 98.83709367989351,
+          "housingStock": 72.63164490925928,
+          "populationIndex": 100.5652454402158,
+          "humanCapitalIndex": 99.99999999999996
+        },
+        "10": {
+          "output": 122.52897147737775,
+          "goodsOutput": 101.68587184613676,
+          "technologyTFPLevel": 115.11330936410695,
+          "tfpLevel": 113.72260608142484,
+          "productionHours": 96.12019688607545,
+          "capital": 446.09052797923573,
+          "utilization": 96.13259887102912,
+          "employment": 93.19132678180041,
+          "housePriceIndex": 103.16209098830218,
+          "housingStock": 84.43555960669812,
+          "populationIndex": 102.4348856924641,
+          "humanCapitalIndex": 100.00000000000001
+        },
+        "40": {
+          "output": 155.92034810944915,
+          "goodsOutput": 131.09502882907978,
+          "technologyTFPLevel": 158.24713291596962,
+          "tfpLevel": 145.3284852994172,
+          "productionHours": 89.55043101575237,
+          "capital": 537.8425447137445,
+          "utilization": 78.76482330185648,
+          "employment": 94.78321684639542,
+          "housePriceIndex": 162.91355800486315,
+          "housingStock": 98.61644230839903,
+          "populationIndex": 103.22904665830346,
+          "humanCapitalIndex": 101.88591710181373
+        }
+      },
+      "correlationsBySeed": [
+        0.13348774272167052,
+        0.0026978238995063377,
+        0.17857959102715118
+      ]
+    },
+    {
+      "country": "EU27",
+      "historicalTFPGrowth": 0.18917360159187796,
+      "opening": {
+        "goods": 85.69161980731664,
+        "capital": 383.8817071394455,
+        "productionHours": 1.4609180806684152,
+        "initialIncome": 60.712253483807714
+      },
+      "metrics": {
+        "2": {
+          "output": 103.89286816184928,
+          "goodsOutput": 88.35326905703045,
+          "technologyTFPLevel": 102.5371271444869,
+          "tfpLevel": 101.67901287545625,
+          "productionHours": 94.67426218013864,
+          "capital": 383.42116828404437,
+          "utilization": 88.20673517007174,
+          "employment": 93.97762785205074,
+          "housePriceIndex": 98.86385298407787,
+          "housingStock": 139.64769446052955,
+          "populationIndex": 100.78474758236963,
+          "humanCapitalIndex": 100.00000000000004
+        },
+        "10": {
+          "output": 114.94339928353152,
+          "goodsOutput": 98.34079871855053,
+          "technologyTFPLevel": 112.1810931715731,
+          "tfpLevel": 111.48430767002456,
+          "productionHours": 93.95167643446226,
+          "capital": 392.70508555517205,
+          "utilization": 89.60233994984671,
+          "employment": 92.9907789080878,
+          "housePriceIndex": 104.17969564912639,
+          "housingStock": 160.7838252400158,
+          "populationIndex": 103.34172121541961,
+          "humanCapitalIndex": 99.99999999999999
+        },
+        "40": {
+          "output": 142.47545888729428,
+          "goodsOutput": 123.58658107149837,
+          "technologyTFPLevel": 152.34355770886896,
+          "tfpLevel": 142.01101227277348,
+          "productionHours": 87.14128850189405,
+          "capital": 433.9399734807465,
+          "utilization": 80.32811482437583,
+          "employment": 94.12095400310017,
+          "housePriceIndex": 157.0372607842258,
+          "housingStock": 181.79930434597756,
+          "populationIndex": 105.20432890125227,
+          "humanCapitalIndex": 102.3586191196811
+        }
+      },
+      "correlationsBySeed": [
+        -0.03143579792357058,
+        0.06261743157891753,
+        -0.06626423037381822
+      ]
+    },
+    {
+      "country": "USA",
+      "historicalTFPGrowth": 0.5293373322443617,
+      "opening": {
+        "goods": 87.02954544612615,
+        "capital": 226.51893414184082,
+        "productionHours": 2.902866735104304,
+        "initialIncome": 65.07830154985902
+      },
+      "metrics": {
+        "2": {
+          "output": 101.59191928175684,
+          "goodsOutput": 88.28359880213016,
+          "technologyTFPLevel": 103.5061834987848,
+          "tfpLevel": 100.14127665621672,
+          "productionHours": 93.69548187906575,
+          "capital": 237.53919720940357,
+          "utilization": 81.91938420478678,
+          "employment": 94.50469828943014,
+          "housePriceIndex": 101.23649781900713,
+          "housingStock": 102.07871052634968,
+          "populationIndex": 100.8901417640931,
+          "humanCapitalIndex": 100.00000000000004
+        },
+        "10": {
+          "output": 102.00682554662845,
+          "goodsOutput": 88.32500226239674,
+          "technologyTFPLevel": 114.94084795725999,
+          "tfpLevel": 103.1245882862668,
+          "productionHours": 83.14706935849264,
+          "capital": 266.1631624336068,
+          "utilization": 63.756650630682515,
+          "employment": 82.00647901803141,
+          "housePriceIndex": 111.6418862203676,
+          "housingStock": 116.21233272172543,
+          "populationIndex": 103.8738456552789,
+          "humanCapitalIndex": 100.00000000000007
+        },
+        "40": {
+          "output": 140.61966771046428,
+          "goodsOutput": 125.01040797487656,
+          "technologyTFPLevel": 157.91921964346045,
+          "tfpLevel": 135.9245909845286,
+          "productionHours": 84.77987778655049,
+          "capital": 303.8307791701148,
+          "utilization": 55.80585896119942,
+          "employment": 84.81734725834613,
+          "housePriceIndex": 261.56262481425404,
+          "housingStock": 126.27893966365541,
+          "populationIndex": 110.04968965301768,
+          "humanCapitalIndex": 102.39792020957539
+        }
+      },
+      "correlationsBySeed": [
+        -0.16890972446489827,
+        -0.06764349286221277,
+        -0.05826243607574131
+      ]
+    },
+    {
+      "country": "CHN",
+      "historicalTFPGrowth": 2.2525394774737473,
+      "opening": {
+        "goods": 90.21332775386178,
+        "capital": 391.0738098011105,
+        "productionHours": 2.088685100206096,
+        "initialIncome": 43.856280717954085
+      },
+      "metrics": {
+        "2": {
+          "output": 106.77048132781431,
+          "goodsOutput": 94.82402896827244,
+          "technologyTFPLevel": 105.8126931231445,
+          "tfpLevel": 102.12995727667985,
+          "productionHours": 95.62977029710349,
+          "capital": 410.7210316165242,
+          "utilization": 87.44877415621484,
+          "employment": 94.47368133905834,
+          "housePriceIndex": 99.6628919979675,
+          "housingStock": 173.44483534128597,
+          "populationIndex": 99.68541352118508,
+          "humanCapitalIndex": 100
+        },
+        "10": {
+          "output": 122.62824190040602,
+          "goodsOutput": 109.73155002046931,
+          "technologyTFPLevel": 125.94226887172914,
+          "tfpLevel": 111.79249586829384,
+          "productionHours": 92.74824188482977,
+          "capital": 485.7756753332421,
+          "utilization": 75.4586978772682,
+          "employment": 93.72835746304648,
+          "housePriceIndex": 91.65321868625949,
+          "housingStock": 205.99702167655755,
+          "populationIndex": 97.52719210934399,
+          "humanCapitalIndex": 99.99999999999991
+        },
+        "40": {
+          "output": 151.78358579109462,
+          "goodsOutput": 139.24089495560938,
+          "technologyTFPLevel": 213.40399774071574,
+          "tfpLevel": 163.0919914673761,
+          "productionHours": 63.426769362737595,
+          "capital": 560.8604528583477,
+          "utilization": 58.246440539568496,
+          "employment": 94.39387861112289,
+          "housePriceIndex": 81.19172820165626,
+          "housingStock": 211.27435279443364,
+          "populationIndex": 76.48253494003905,
+          "humanCapitalIndex": 106.4003957698406
+        }
+      },
+      "correlationsBySeed": [
+        0.3636472202617324,
+        0.053167002062766054,
+        0.019285863626451186
+      ]
+    }
+  ],
+  "scope": "Conditional model diagnosis, not an empirical forecast-accuracy test. Annual growth correlations use one time series per seed and are descriptive."
+}

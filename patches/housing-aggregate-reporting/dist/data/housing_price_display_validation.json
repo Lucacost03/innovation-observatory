@@ -1,0 +1,44 @@
+{
+  "status": "PASS",
+  "createdAt": "2026-12-02T12:51:30.963688+00:00",
+  "modelVersion": "1.31.0",
+  "essentials": 41,
+  "newSections": 0,
+  "housingModelChanged": false,
+  "baselineDiagnostic": {
+    "paths": 90,
+    "presets": 30,
+    "maxResidual": 1.0793233486939623e-14
+  },
+  "incomeTrial": {
+    "paths": 180,
+    "maxResidual": 1.5782612640889444e-14,
+    "scores": {
+      "baseline": {
+        "RMSE": 13.688536654509118,
+        "MAE": 11.079879970051913,
+        "seedErrors": 174
+      },
+      "incomeTrial": {
+        "RMSE": 14.438939846680718,
+        "MAE": 11.636214845890038,
+        "seedErrors": 174
+      }
+    },
+    "decision": "REJECTED: both HPI RMSE and MAE worsened. Original housing-price equation retained. Unit income elasticity was a trial assumption, not an estimated coefficient."
+  },
+  "limitations": [
+    "Nominal HPI is a model index, not an observed current market price.",
+    "Demand uses population relative to dwelling structures and mortgage rates. Income/credit constrain actual orders, but the price target lacks a separately validated affordability elasticity.",
+    "Model covers dwelling structures, excludes land. Official national HPI definitions differ and include land where covered.",
+    "Revised2024/25 comparisons are retrospective diagnostics, not untouched forecast validation. EU27 is excluded from the29-country pooled score to avoid overlap.",
+    "The model begins at its common2023 snapshot; index100 is a normalization, not an observed price level."
+  ],
+  "controlledPriceSigns": {
+    "presets": 30,
+    "checks": 90,
+    "status": "PASS",
+    "revaluationCreatesDeposits": false,
+    "revaluationAddsGDP": false
+  }
+}

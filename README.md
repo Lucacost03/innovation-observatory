@@ -2,7 +2,7 @@
 
 Interactive agent-based economic simulator, engine 1.31.0, published at [Innovation Observatory](https://lucacost03.github.io/innovation-observatory/).
 
-The preserved `source/innovation_observatory_source.zip` is the verified engine 1.30.0 base (SHA256 `7f27eb8de94e035c53c63732bbe6e34a49b20f8be400265276242ddfcc0f4b68`). It remains unchanged. Reviewed source overlays are applied in order from `patches/engine-1.30.1/` and `patches/engine-1.31.0/`, followed by `patches/website-final-wording/`, using original project-relative paths.
+The preserved `source/innovation_observatory_source.zip` is the verified engine 1.30.0 base (SHA256 `7f27eb8de94e035c53c63732bbe6e34a49b20f8be400265276242ddfcc0f4b68`). It remains unchanged. Reviewed source overlays are applied in order from `patches/engine-1.30.1/` and `patches/engine-1.31.0/`, followed by `patches/website-final-wording/` and `patches/housing-aggregate-reporting/`, using original project-relative paths.
 
 GitHub Actions verifies the base, retains the 1.30 and 1.30.1 engines and inputs, reproduces the historical retirement study, tests the current tax corrections, and builds the complete current source download. Deployments do not require the original host. The website ZIP includes code, frozen baselines, source observations, methods, executed comparisons and tests.
 
@@ -25,3 +25,7 @@ The Run simulation controls follow the section 02 experiment setup and compariso
 Household inequality now highlights the existing recorded net-wealth Gini, including dwelling values less mortgages, with its linked trend inspector. Financial-asset distributions remain distinct and survey net-wealth references are contextual. The Only you badge and results-divider subtitle are removed. This display update does not change the model or its empirical inputs.
 
 Essentials retains all 37 previously selected controls and now also includes Wage response to productivity, Technology heterogeneity, Foreign adoption speed and Market selection. Domestic diffusion, absorptive capacity, foreign contact and exit selection were already included. Both editor layouts group controls by category, using the same category order for Essentials and All parameters. Model parameters, defaults, source data and manual simulation startup are unchanged.
+
+The domestic TFP card, headline effect and graph actions now report whole-model real GDP relative to total beginning-period physical capital (including dwellings and dormant productive capital) and all paid hours. Firm-technology and goods-only residuals remain in raw replay data but are hidden from domestic productivity charts. The prior 1.31 economic engine is independently frozen before this reporting overlay; all previous numeric fields reproduce exactly across 90 matched40-year cases. The new log-growth identity also reconciles. This changes reporting, not economic equations or claimed forecasting validity.
+
+House price index is directly accessible in the existing Prices and inflation panel. Its existing scarcity and mortgage-rate rule is retained after an additional income-demand trial worsened the retrospective HPI check. Official Eurostat/BIS observations, rejected trial paths, source hashes and limitations are retained. The website has the same sections and41Essential controls, with manual startup preserved.

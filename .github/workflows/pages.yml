@@ -42,6 +42,10 @@ jobs:
           test ! -e restored/innovation_observatory/dist/site-text-editor.mjs
           test ! -e restored/innovation_observatory/dist/site-text-editor.css
           test ! -e restored/innovation_observatory/dist/site-text-model.mjs
+      - name: Preserve prior economic paths and apply aggregate reporting
+        run: |
+          python3 patches/housing-aggregate-reporting/scripts/freeze_engine131.py restored/innovation_observatory
+          cp -a patches/housing-aggregate-reporting/. restored/innovation_observatory/
       - name: Reproduce the retained retirement study
         working-directory: restored/innovation_observatory
         run: |
@@ -51,6 +55,7 @@ jobs:
         working-directory: restored/innovation_observatory
         run: |
           node tests/versioned-runtime.mjs
+          node tests/aggregate-productivity.mjs
           node tests/payroll-tax.mjs
           node tests/revision131.mjs
           node tests/retirement-pensions.mjs
