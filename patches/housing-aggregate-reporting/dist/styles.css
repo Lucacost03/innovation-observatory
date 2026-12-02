@@ -284,3 +284,22 @@
 
 /* Current aggregate-productivity definition and growth-accounting context. */
 #tfp-benchmark-note,#tfp-level-note,.tfp-outcome>p{font-size:14px;line-height:1.7}
+
+/* Searchable examples stay within the existing experiment setup. */
+.experiment-catalogue{margin:18px 0 12px}
+.catalogue-toolbar{display:grid;grid-template-columns:minmax(170px,.8fr) minmax(210px,1.3fr) auto;gap:12px;align-items:end}
+.catalogue-toolbar label{display:grid;gap:6px;color:var(--ink);font-size:14px;font-weight:600}
+.catalogue-toolbar select,.catalogue-toolbar input{width:100%;min-width:0;height:42px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--paper,#fff);color:var(--ink);font:inherit;font-size:14px}
+.catalogue-toolbar select{appearance:none;padding-right:34px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='m1 1 5 5 5-5' fill='none' stroke='%23405b4c' stroke-width='1.5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center}
+.catalogue-toolbar input:focus-visible,.catalogue-toolbar select:focus-visible,.effect-group summary:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+.catalogue-custom{min-height:42px;font-size:14px}
+.catalogue-caption{font-size:13px;line-height:1.55;color:var(--muted);margin:12px 0 7px}
+.catalogue-count{font-size:12px;color:var(--muted);margin:0 0 10px}
+.effect-group{border-top:1px solid var(--line)}
+.effect-group:last-child{border-bottom:1px solid var(--line)}
+.effect-group summary{cursor:pointer;padding:12px 2px;font-size:14px;font-weight:600;line-height:1.5}
+.effect-group summary span{display:inline-block;margin-left:10px;padding:0 7px;background:var(--wash,#f0f3ef);color:var(--muted);border-radius:10px;font-size:12px;font-weight:400}
+.effect-options{display:flex;flex-wrap:wrap;gap:8px;padding:0 0 14px}
+.effect-options .preset-pill{color:#405b4c;font-size:14px;line-height:1.4;padding:8px 12px;min-height:36px;text-align:left}
+@media(max-width:1100px){.catalogue-toolbar{grid-template-columns:repeat(2,minmax(0,1fr))}.catalogue-custom{grid-column:1/-1;justify-self:start}}
+@media(max-width:680px){.catalogue-toolbar{grid-template-columns:1fr}.catalogue-custom{justify-self:start}.effect-options{gap:7px}.effect-options .preset-pill{max-width:100%}}

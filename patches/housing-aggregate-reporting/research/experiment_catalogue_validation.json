@@ -1,0 +1,2039 @@
+{
+  "status": "PASS",
+  "createdAt": "2026-12-02T14:13:45.202Z",
+  "newExamples": 36,
+  "countryPresets": 30,
+  "validatedSchedules": 1080,
+  "simulatedPaths": 296,
+  "changedCases": 287,
+  "checkedSteps": 5760,
+  "maxRelativeResidual": 8.249772231535857e-15,
+  "maxSavingResidual": 3.730349362740526e-13,
+  "maxForeignResidual": 2.1554980023097414e-13,
+  "nonbindingCases": [
+    {
+      "country": "ITA",
+      "seed": 2026,
+      "example": "tighterBusinessLending"
+    }
+  ],
+  "scope": "Preset configuration, saved-setting replay, timing and accounting verification. Existing equations and empirical inputs are unchanged. These illustrative interventions are not empirical effect estimates or forecast validation.",
+  "cases": [
+    {
+      "country": "ITA",
+      "seed": 2026,
+      "example": "researchEfficiency",
+      "finalRealGDPEffect": 0.3268012126282249,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "ITA",
+      "seed": 2026,
+      "example": "innovationGains",
+      "finalRealGDPEffect": 0.3798564986172037,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "ITA",
+      "seed": 2026,
+      "example": "domesticImitation",
+      "finalRealGDPEffect": 2.1992671943750652,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "ITA",
+      "seed": 2026,
+      "example": "foreignAdoptionSpeed",
+      "finalRealGDPEffect": 2.231321047456847,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "ITA",
+      "seed": 2026,
+      "example": "learningDelay",
+      "finalRealGDPEffect": 0.2640683637820995,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "ITA",
+      "seed": 2026,
+      "example": "researchRetrenchment",
+      "finalRealGDPEffect": -0.043740018393545466,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "ITA",
+      "seed": 2026,
+      "example": "strongerCompetition",
+      "finalRealGDPEffect": 0.8036019123658145,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "ITA",
+      "seed": 2026,
+      "example": "publicResearchBoost",
+      "finalRealGDPEffect": 0.06907964903948294,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "ITA",
+      "seed": 2026,
+      "example": "immigration",
+      "finalRealGDPEffect": 9.692028104335337,
+      "finalPopulationEffect": 9.274196414764235
+    },
+    {
+      "country": "ITA",
+      "seed": 2026,
+      "example": "emigration",
+      "finalRealGDPEffect": -10.607367853620698,
+      "finalPopulationEffect": -8.547338741288835
+    },
+    {
+      "country": "ITA",
+      "seed": 2026,
+      "example": "birthRecovery",
+      "finalRealGDPEffect": 0.43504066756852033,
+      "finalPopulationEffect": 2.4878222672478634
+    },
+    {
+      "country": "ITA",
+      "seed": 2026,
+      "example": "lowerFertility",
+      "finalRealGDPEffect": -0.43094431716848014,
+      "finalPopulationEffect": -2.4356256971960755
+    },
+    {
+      "country": "ITA",
+      "seed": 2026,
+      "example": "longerLife",
+      "finalRealGDPEffect": 1.2698276554933052,
+      "finalPopulationEffect": 3.1039271289234005
+    },
+    {
+      "country": "ITA",
+      "seed": 2026,
+      "example": "mortalityShock",
+      "finalRealGDPEffect": -0.5372983517907826,
+      "finalPopulationEffect": -1.0334234694068134
+    },
+    {
+      "country": "ITA",
+      "seed": 2026,
+      "example": "youngerMigration",
+      "finalRealGDPEffect": 11.036648371382473,
+      "finalPopulationEffect": 9.52345709408764
+    },
+    {
+      "country": "ITA",
+      "seed": 2026,
+      "example": "skilledMigration",
+      "finalRealGDPEffect": 12.727955530245904,
+      "finalPopulationEffect": 9.274196414764235
+    },
+    {
+      "country": "ITA",
+      "seed": 2026,
+      "example": "educationFunding",
+      "finalRealGDPEffect": 0.06400198502403143,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "ITA",
+      "seed": 2026,
+      "example": "wageTransmission",
+      "finalRealGDPEffect": 0.20925081245373178,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "ITA",
+      "seed": 2026,
+      "example": "slowerHiring",
+      "finalRealGDPEffect": -6.570153287319879,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "ITA",
+      "seed": 2026,
+      "example": "ventureFunding",
+      "finalRealGDPEffect": 1.3417009729533858,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "ITA",
+      "seed": 2026,
+      "example": "equityFinance",
+      "finalRealGDPEffect": 0.32828279574779184,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "ITA",
+      "seed": 2026,
+      "example": "tighterBusinessLending",
+      "finalRealGDPEffect": 0,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "ITA",
+      "seed": 2026,
+      "example": "investmentPush",
+      "finalRealGDPEffect": -0.008820459325875607,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "ITA",
+      "seed": 2026,
+      "example": "newHousingSupply",
+      "finalRealGDPEffect": -0.6333392415022288,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "ITA",
+      "seed": 2026,
+      "example": "housingDemand",
+      "finalRealGDPEffect": -0.011458018345622545,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "ITA",
+      "seed": 2026,
+      "example": "mortgageLimits",
+      "finalRealGDPEffect": -0.11176010295527172,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "ITA",
+      "seed": 2026,
+      "example": "workerTaxCut",
+      "finalRealGDPEffect": 0.26049651981265853,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "ITA",
+      "seed": 2026,
+      "example": "businessTaxCut",
+      "finalRealGDPEffect": 0.1335850530287841,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "ITA",
+      "seed": 2026,
+      "example": "vatRise",
+      "finalRealGDPEffect": -0.4525187896654792,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "ITA",
+      "seed": 2026,
+      "example": "exportDownturn",
+      "finalRealGDPEffect": 0.0006615346695548752,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "ITA",
+      "seed": 2026,
+      "example": "importPriceShock",
+      "finalRealGDPEffect": 0.08801589683131716,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "ITA",
+      "seed": 2026,
+      "example": "publicSpendingRise",
+      "finalRealGDPEffect": -0.02376844227239827,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "ITA",
+      "seed": 2026,
+      "example": "rateRise",
+      "finalRealGDPEffect": 0.09217534073311384,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "ITA",
+      "seed": 2026,
+      "example": "rateCut",
+      "finalRealGDPEffect": -0.03179515307814018,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "ITA",
+      "seed": 2026,
+      "example": "supplyDisruption",
+      "finalRealGDPEffect": 0.04386947489538606,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "ITA",
+      "seed": 2026,
+      "example": "supplyRecovery",
+      "finalRealGDPEffect": 0.012826599780435544,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "ITA",
+      "seed": 9945,
+      "example": "researchEfficiency",
+      "finalRealGDPEffect": 1.0919133846508444,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "ITA",
+      "seed": 9945,
+      "example": "innovationGains",
+      "finalRealGDPEffect": 0.3880170208869771,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "ITA",
+      "seed": 9945,
+      "example": "domesticImitation",
+      "finalRealGDPEffect": 2.4121105104227603,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "ITA",
+      "seed": 9945,
+      "example": "foreignAdoptionSpeed",
+      "finalRealGDPEffect": 3.007101692277536,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "ITA",
+      "seed": 9945,
+      "example": "learningDelay",
+      "finalRealGDPEffect": 0.27471099290419243,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "ITA",
+      "seed": 9945,
+      "example": "researchRetrenchment",
+      "finalRealGDPEffect": -0.2894034749513663,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "ITA",
+      "seed": 9945,
+      "example": "strongerCompetition",
+      "finalRealGDPEffect": 0.5242060742264965,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "ITA",
+      "seed": 9945,
+      "example": "publicResearchBoost",
+      "finalRealGDPEffect": 0.016129871069003876,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "ITA",
+      "seed": 9945,
+      "example": "immigration",
+      "finalRealGDPEffect": 11.586237322723768,
+      "finalPopulationEffect": 9.274196414764235
+    },
+    {
+      "country": "ITA",
+      "seed": 9945,
+      "example": "emigration",
+      "finalRealGDPEffect": -10.658628703337737,
+      "finalPopulationEffect": -8.547338741288835
+    },
+    {
+      "country": "ITA",
+      "seed": 9945,
+      "example": "birthRecovery",
+      "finalRealGDPEffect": 0.4328065851493257,
+      "finalPopulationEffect": 2.4878222672478634
+    },
+    {
+      "country": "ITA",
+      "seed": 9945,
+      "example": "lowerFertility",
+      "finalRealGDPEffect": -0.43038386014921937,
+      "finalPopulationEffect": -2.4356256971960755
+    },
+    {
+      "country": "ITA",
+      "seed": 9945,
+      "example": "longerLife",
+      "finalRealGDPEffect": 1.1667201898752255,
+      "finalPopulationEffect": 3.1039271289234005
+    },
+    {
+      "country": "ITA",
+      "seed": 9945,
+      "example": "mortalityShock",
+      "finalRealGDPEffect": -0.459341218149556,
+      "finalPopulationEffect": -1.0334234694068134
+    },
+    {
+      "country": "ITA",
+      "seed": 9945,
+      "example": "youngerMigration",
+      "finalRealGDPEffect": 13.382791608465316,
+      "finalPopulationEffect": 9.52345709408764
+    },
+    {
+      "country": "ITA",
+      "seed": 9945,
+      "example": "skilledMigration",
+      "finalRealGDPEffect": 15.53704970311951,
+      "finalPopulationEffect": 9.274196414764235
+    },
+    {
+      "country": "ITA",
+      "seed": 9945,
+      "example": "educationFunding",
+      "finalRealGDPEffect": 0.06787803703589557,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "ITA",
+      "seed": 9945,
+      "example": "wageTransmission",
+      "finalRealGDPEffect": 0.10149955214744377,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "ITA",
+      "seed": 9945,
+      "example": "slowerHiring",
+      "finalRealGDPEffect": -1.4148825969306889,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "ITA",
+      "seed": 9945,
+      "example": "ventureFunding",
+      "finalRealGDPEffect": 0.03884341751605458,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "ITA",
+      "seed": 9945,
+      "example": "equityFinance",
+      "finalRealGDPEffect": -0.032581055028679806,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "ITA",
+      "seed": 9945,
+      "example": "tighterBusinessLending",
+      "finalRealGDPEffect": -0.000028784563543826636,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "ITA",
+      "seed": 9945,
+      "example": "investmentPush",
+      "finalRealGDPEffect": -0.13981246595367036,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "ITA",
+      "seed": 9945,
+      "example": "newHousingSupply",
+      "finalRealGDPEffect": 0.055870975885463636,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "ITA",
+      "seed": 9945,
+      "example": "housingDemand",
+      "finalRealGDPEffect": -0.005361852652230326,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "ITA",
+      "seed": 9945,
+      "example": "mortgageLimits",
+      "finalRealGDPEffect": -0.008685414420883664,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "ITA",
+      "seed": 9945,
+      "example": "workerTaxCut",
+      "finalRealGDPEffect": 0.11688166392118671,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "ITA",
+      "seed": 9945,
+      "example": "businessTaxCut",
+      "finalRealGDPEffect": 0.033879471836550934,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "ITA",
+      "seed": 9945,
+      "example": "vatRise",
+      "finalRealGDPEffect": -0.11798570819170351,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "ITA",
+      "seed": 9945,
+      "example": "exportDownturn",
+      "finalRealGDPEffect": 0.0022696857149062666,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "ITA",
+      "seed": 9945,
+      "example": "importPriceShock",
+      "finalRealGDPEffect": 0.22065470210894667,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "ITA",
+      "seed": 9945,
+      "example": "publicSpendingRise",
+      "finalRealGDPEffect": -0.19673154607290355,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "ITA",
+      "seed": 9945,
+      "example": "rateRise",
+      "finalRealGDPEffect": 0.023153834692357655,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "ITA",
+      "seed": 9945,
+      "example": "rateCut",
+      "finalRealGDPEffect": -0.27973266016605436,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "ITA",
+      "seed": 9945,
+      "example": "supplyDisruption",
+      "finalRealGDPEffect": 0.044885478124445655,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "ITA",
+      "seed": 9945,
+      "example": "supplyRecovery",
+      "finalRealGDPEffect": 0.004584576070909563,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "EU27",
+      "seed": 2026,
+      "example": "researchEfficiency",
+      "finalRealGDPEffect": 0.41509295737038876,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "EU27",
+      "seed": 2026,
+      "example": "innovationGains",
+      "finalRealGDPEffect": 0.9989236066473284,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "EU27",
+      "seed": 2026,
+      "example": "domesticImitation",
+      "finalRealGDPEffect": 2.1519155837675275,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "EU27",
+      "seed": 2026,
+      "example": "foreignAdoptionSpeed",
+      "finalRealGDPEffect": 1.5404927776653032,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "EU27",
+      "seed": 2026,
+      "example": "learningDelay",
+      "finalRealGDPEffect": 0.2568334628011426,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "EU27",
+      "seed": 2026,
+      "example": "researchRetrenchment",
+      "finalRealGDPEffect": -0.4070812180131722,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "EU27",
+      "seed": 2026,
+      "example": "strongerCompetition",
+      "finalRealGDPEffect": 0.9636446232069495,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "EU27",
+      "seed": 2026,
+      "example": "publicResearchBoost",
+      "finalRealGDPEffect": 0.01927011170537174,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "EU27",
+      "seed": 2026,
+      "example": "immigration",
+      "finalRealGDPEffect": 10.96147682228601,
+      "finalPopulationEffect": 9.151690820699798
+    },
+    {
+      "country": "EU27",
+      "seed": 2026,
+      "example": "emigration",
+      "finalRealGDPEffect": -10.232218843773488,
+      "finalPopulationEffect": -8.440026177946535
+    },
+    {
+      "country": "EU27",
+      "seed": 2026,
+      "example": "birthRecovery",
+      "finalRealGDPEffect": 0.5888455250650182,
+      "finalPopulationEffect": 3.1133502370454647
+    },
+    {
+      "country": "EU27",
+      "seed": 2026,
+      "example": "lowerFertility",
+      "finalRealGDPEffect": -0.5855440876047835,
+      "finalPopulationEffect": -3.0311488758718697
+    },
+    {
+      "country": "EU27",
+      "seed": 2026,
+      "example": "longerLife",
+      "finalRealGDPEffect": 1.1893276017871157,
+      "finalPopulationEffect": 2.8103139821642253
+    },
+    {
+      "country": "EU27",
+      "seed": 2026,
+      "example": "mortalityShock",
+      "finalRealGDPEffect": -0.3838631534636261,
+      "finalPopulationEffect": -0.9840839321766603
+    },
+    {
+      "country": "EU27",
+      "seed": 2026,
+      "example": "youngerMigration",
+      "finalRealGDPEffect": 12.96878599466391,
+      "finalPopulationEffect": 9.413933158070819
+    },
+    {
+      "country": "EU27",
+      "seed": 2026,
+      "example": "skilledMigration",
+      "finalRealGDPEffect": 15.748384061258779,
+      "finalPopulationEffect": 9.151690820699798
+    },
+    {
+      "country": "EU27",
+      "seed": 2026,
+      "example": "educationFunding",
+      "finalRealGDPEffect": 0.09321256622920604,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "EU27",
+      "seed": 2026,
+      "example": "wageTransmission",
+      "finalRealGDPEffect": 0.14390821439704826,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "EU27",
+      "seed": 2026,
+      "example": "slowerHiring",
+      "finalRealGDPEffect": -0.001306058692696066,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "EU27",
+      "seed": 2026,
+      "example": "ventureFunding",
+      "finalRealGDPEffect": -0.2500792308677613,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "EU27",
+      "seed": 2026,
+      "example": "equityFinance",
+      "finalRealGDPEffect": 0.10577059538601219,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "EU27",
+      "seed": 2026,
+      "example": "tighterBusinessLending",
+      "finalRealGDPEffect": -0.000021502467861811425,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "EU27",
+      "seed": 2026,
+      "example": "investmentPush",
+      "finalRealGDPEffect": -0.18364471629159773,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "EU27",
+      "seed": 2026,
+      "example": "newHousingSupply",
+      "finalRealGDPEffect": 0.1847732283360326,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "EU27",
+      "seed": 2026,
+      "example": "housingDemand",
+      "finalRealGDPEffect": -0.005925385667848726,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "EU27",
+      "seed": 2026,
+      "example": "mortgageLimits",
+      "finalRealGDPEffect": -0.0011949898657492852,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "EU27",
+      "seed": 2026,
+      "example": "workerTaxCut",
+      "finalRealGDPEffect": -0.05364660389858278,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "EU27",
+      "seed": 2026,
+      "example": "businessTaxCut",
+      "finalRealGDPEffect": 0.038534936263423525,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "EU27",
+      "seed": 2026,
+      "example": "vatRise",
+      "finalRealGDPEffect": 0.006695380741605916,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "EU27",
+      "seed": 2026,
+      "example": "exportDownturn",
+      "finalRealGDPEffect": 0.0034352128795989145,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "EU27",
+      "seed": 2026,
+      "example": "importPriceShock",
+      "finalRealGDPEffect": -0.0638490912139078,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "EU27",
+      "seed": 2026,
+      "example": "publicSpendingRise",
+      "finalRealGDPEffect": -0.2132630623374543,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "EU27",
+      "seed": 2026,
+      "example": "rateRise",
+      "finalRealGDPEffect": 0.02604033609880929,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "EU27",
+      "seed": 2026,
+      "example": "rateCut",
+      "finalRealGDPEffect": -0.0182223756456934,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "EU27",
+      "seed": 2026,
+      "example": "supplyDisruption",
+      "finalRealGDPEffect": -0.08354355956879944,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "EU27",
+      "seed": 2026,
+      "example": "supplyRecovery",
+      "finalRealGDPEffect": 0.015324067827737764,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "EU27",
+      "seed": 9945,
+      "example": "researchEfficiency",
+      "finalRealGDPEffect": 0.12480120032960507,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "EU27",
+      "seed": 9945,
+      "example": "innovationGains",
+      "finalRealGDPEffect": 0.8613266347821558,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "EU27",
+      "seed": 9945,
+      "example": "domesticImitation",
+      "finalRealGDPEffect": 2.0494632736305585,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "EU27",
+      "seed": 9945,
+      "example": "foreignAdoptionSpeed",
+      "finalRealGDPEffect": 1.8728143481813175,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "EU27",
+      "seed": 9945,
+      "example": "learningDelay",
+      "finalRealGDPEffect": 0.20774832824210776,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "EU27",
+      "seed": 9945,
+      "example": "researchRetrenchment",
+      "finalRealGDPEffect": -0.29784045207953413,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "EU27",
+      "seed": 9945,
+      "example": "strongerCompetition",
+      "finalRealGDPEffect": 0.274266526355027,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "EU27",
+      "seed": 9945,
+      "example": "publicResearchBoost",
+      "finalRealGDPEffect": 0.020419349226785677,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "EU27",
+      "seed": 9945,
+      "example": "immigration",
+      "finalRealGDPEffect": 10.816436771799886,
+      "finalPopulationEffect": 9.151690820699798
+    },
+    {
+      "country": "EU27",
+      "seed": 9945,
+      "example": "emigration",
+      "finalRealGDPEffect": -10.698082621347405,
+      "finalPopulationEffect": -8.440026177946535
+    },
+    {
+      "country": "EU27",
+      "seed": 9945,
+      "example": "birthRecovery",
+      "finalRealGDPEffect": 0.5968792497330622,
+      "finalPopulationEffect": 3.1133502370454647
+    },
+    {
+      "country": "EU27",
+      "seed": 9945,
+      "example": "lowerFertility",
+      "finalRealGDPEffect": -0.5921167209170242,
+      "finalPopulationEffect": -3.0311488758718697
+    },
+    {
+      "country": "EU27",
+      "seed": 9945,
+      "example": "longerLife",
+      "finalRealGDPEffect": 1.193946387084588,
+      "finalPopulationEffect": 2.8103139821642253
+    },
+    {
+      "country": "EU27",
+      "seed": 9945,
+      "example": "mortalityShock",
+      "finalRealGDPEffect": -1.005567625272008,
+      "finalPopulationEffect": -0.9840839321766603
+    },
+    {
+      "country": "EU27",
+      "seed": 9945,
+      "example": "youngerMigration",
+      "finalRealGDPEffect": 12.850151363826168,
+      "finalPopulationEffect": 9.413933158070819
+    },
+    {
+      "country": "EU27",
+      "seed": 9945,
+      "example": "skilledMigration",
+      "finalRealGDPEffect": 15.515072765151338,
+      "finalPopulationEffect": 9.151690820699798
+    },
+    {
+      "country": "EU27",
+      "seed": 9945,
+      "example": "educationFunding",
+      "finalRealGDPEffect": 0.09229530295229438,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "EU27",
+      "seed": 9945,
+      "example": "wageTransmission",
+      "finalRealGDPEffect": 0.1312747679150128,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "EU27",
+      "seed": 9945,
+      "example": "slowerHiring",
+      "finalRealGDPEffect": 0.02067690232152586,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "EU27",
+      "seed": 9945,
+      "example": "ventureFunding",
+      "finalRealGDPEffect": -0.6805135704660126,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "EU27",
+      "seed": 9945,
+      "example": "equityFinance",
+      "finalRealGDPEffect": 0.11280295832478693,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "EU27",
+      "seed": 9945,
+      "example": "tighterBusinessLending",
+      "finalRealGDPEffect": 0.0029840229291533404,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "EU27",
+      "seed": 9945,
+      "example": "investmentPush",
+      "finalRealGDPEffect": -0.3009830342870057,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "EU27",
+      "seed": 9945,
+      "example": "newHousingSupply",
+      "finalRealGDPEffect": -0.2955746228811118,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "EU27",
+      "seed": 9945,
+      "example": "housingDemand",
+      "finalRealGDPEffect": -0.004965854964555927,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "EU27",
+      "seed": 9945,
+      "example": "mortgageLimits",
+      "finalRealGDPEffect": 0.07350881666419173,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "EU27",
+      "seed": 9945,
+      "example": "workerTaxCut",
+      "finalRealGDPEffect": -0.6557160884631652,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "EU27",
+      "seed": 9945,
+      "example": "businessTaxCut",
+      "finalRealGDPEffect": 0.03844737892670924,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "EU27",
+      "seed": 9945,
+      "example": "vatRise",
+      "finalRealGDPEffect": -0.01946005525601535,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "EU27",
+      "seed": 9945,
+      "example": "exportDownturn",
+      "finalRealGDPEffect": 0.0038721507960248758,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "EU27",
+      "seed": 9945,
+      "example": "importPriceShock",
+      "finalRealGDPEffect": -0.5875592072272284,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "EU27",
+      "seed": 9945,
+      "example": "publicSpendingRise",
+      "finalRealGDPEffect": -1.0497183695574064,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "EU27",
+      "seed": 9945,
+      "example": "rateRise",
+      "finalRealGDPEffect": 0.032459999297573816,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "EU27",
+      "seed": 9945,
+      "example": "rateCut",
+      "finalRealGDPEffect": -0.15137591151093144,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "EU27",
+      "seed": 9945,
+      "example": "supplyDisruption",
+      "finalRealGDPEffect": -0.1463892930549826,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "EU27",
+      "seed": 9945,
+      "example": "supplyRecovery",
+      "finalRealGDPEffect": 0.017745866834295576,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "USA",
+      "seed": 2026,
+      "example": "researchEfficiency",
+      "finalRealGDPEffect": -0.2269152901727467,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "USA",
+      "seed": 2026,
+      "example": "innovationGains",
+      "finalRealGDPEffect": -0.13257219274604992,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "USA",
+      "seed": 2026,
+      "example": "domesticImitation",
+      "finalRealGDPEffect": -0.18749349706156382,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "USA",
+      "seed": 2026,
+      "example": "foreignAdoptionSpeed",
+      "finalRealGDPEffect": 0.0556591638692705,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "USA",
+      "seed": 2026,
+      "example": "learningDelay",
+      "finalRealGDPEffect": 0.13038720219094024,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "USA",
+      "seed": 2026,
+      "example": "researchRetrenchment",
+      "finalRealGDPEffect": -0.5424749825981512,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "USA",
+      "seed": 2026,
+      "example": "strongerCompetition",
+      "finalRealGDPEffect": 0.3436682863526386,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "USA",
+      "seed": 2026,
+      "example": "publicResearchBoost",
+      "finalRealGDPEffect": 0.8824090426269304,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "USA",
+      "seed": 2026,
+      "example": "immigration",
+      "finalRealGDPEffect": 3.6398028281491523,
+      "finalPopulationEffect": 9.092163966761667
+    },
+    {
+      "country": "USA",
+      "seed": 2026,
+      "example": "emigration",
+      "finalRealGDPEffect": -3.9691551012903337,
+      "finalPopulationEffect": -8.38729040631927
+    },
+    {
+      "country": "USA",
+      "seed": 2026,
+      "example": "birthRecovery",
+      "finalRealGDPEffect": 0.80008452842395,
+      "finalPopulationEffect": 4.046118787708286
+    },
+    {
+      "country": "USA",
+      "seed": 2026,
+      "example": "lowerFertility",
+      "finalRealGDPEffect": -0.9170473565967008,
+      "finalPopulationEffect": -3.9068323772683766
+    },
+    {
+      "country": "USA",
+      "seed": 2026,
+      "example": "longerLife",
+      "finalRealGDPEffect": 1.3507384297708924,
+      "finalPopulationEffect": 2.343676876912726
+    },
+    {
+      "country": "USA",
+      "seed": 2026,
+      "example": "mortalityShock",
+      "finalRealGDPEffect": -1.1468451543161784,
+      "finalPopulationEffect": -0.8247125012218359
+    },
+    {
+      "country": "USA",
+      "seed": 2026,
+      "example": "youngerMigration",
+      "finalRealGDPEffect": 3.326408212651244,
+      "finalPopulationEffect": 9.246696088488005
+    },
+    {
+      "country": "USA",
+      "seed": 2026,
+      "example": "skilledMigration",
+      "finalRealGDPEffect": 3.6726731527946477,
+      "finalPopulationEffect": 9.092163966761667
+    },
+    {
+      "country": "USA",
+      "seed": 2026,
+      "example": "educationFunding",
+      "finalRealGDPEffect": 0.013448698310258855,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "USA",
+      "seed": 2026,
+      "example": "wageTransmission",
+      "finalRealGDPEffect": 5.989430656175521,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "USA",
+      "seed": 2026,
+      "example": "slowerHiring",
+      "finalRealGDPEffect": -0.9299614597835348,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "USA",
+      "seed": 2026,
+      "example": "ventureFunding",
+      "finalRealGDPEffect": -1.927274710750826,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "USA",
+      "seed": 2026,
+      "example": "equityFinance",
+      "finalRealGDPEffect": -0.9503274961208952,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "USA",
+      "seed": 2026,
+      "example": "tighterBusinessLending",
+      "finalRealGDPEffect": -0.034123951067788205,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "USA",
+      "seed": 2026,
+      "example": "investmentPush",
+      "finalRealGDPEffect": 8.61592397504678,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "USA",
+      "seed": 2026,
+      "example": "newHousingSupply",
+      "finalRealGDPEffect": -4.1249196724526875,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "USA",
+      "seed": 2026,
+      "example": "housingDemand",
+      "finalRealGDPEffect": -1.6942181706081638,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "USA",
+      "seed": 2026,
+      "example": "mortgageLimits",
+      "finalRealGDPEffect": 0.06186922182136456,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "USA",
+      "seed": 2026,
+      "example": "workerTaxCut",
+      "finalRealGDPEffect": 11.991011202872004,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "USA",
+      "seed": 2026,
+      "example": "businessTaxCut",
+      "finalRealGDPEffect": 1.396204387458777,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "USA",
+      "seed": 2026,
+      "example": "vatRise",
+      "finalRealGDPEffect": -4.107582847524305,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "USA",
+      "seed": 2026,
+      "example": "exportDownturn",
+      "finalRealGDPEffect": -0.07571999519530026,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "USA",
+      "seed": 2026,
+      "example": "importPriceShock",
+      "finalRealGDPEffect": 0.1078582793494709,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "USA",
+      "seed": 2026,
+      "example": "publicSpendingRise",
+      "finalRealGDPEffect": 24.75158927086465,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "USA",
+      "seed": 2026,
+      "example": "rateRise",
+      "finalRealGDPEffect": 1.309997672235852,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "USA",
+      "seed": 2026,
+      "example": "rateCut",
+      "finalRealGDPEffect": -1.2460646627421301,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "USA",
+      "seed": 2026,
+      "example": "supplyDisruption",
+      "finalRealGDPEffect": 3.3543092199568303,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "USA",
+      "seed": 2026,
+      "example": "supplyRecovery",
+      "finalRealGDPEffect": -0.8704485607936907,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "USA",
+      "seed": 9945,
+      "example": "researchEfficiency",
+      "finalRealGDPEffect": 0.23777408262002364,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "USA",
+      "seed": 9945,
+      "example": "innovationGains",
+      "finalRealGDPEffect": -0.5660361748558218,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "USA",
+      "seed": 9945,
+      "example": "domesticImitation",
+      "finalRealGDPEffect": -0.9558721550982252,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "USA",
+      "seed": 9945,
+      "example": "foreignAdoptionSpeed",
+      "finalRealGDPEffect": -0.18467291327131097,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "USA",
+      "seed": 9945,
+      "example": "learningDelay",
+      "finalRealGDPEffect": -0.1147081285645446,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "USA",
+      "seed": 9945,
+      "example": "researchRetrenchment",
+      "finalRealGDPEffect": -0.8093205744438947,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "USA",
+      "seed": 9945,
+      "example": "strongerCompetition",
+      "finalRealGDPEffect": 0.36246448328336456,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "USA",
+      "seed": 9945,
+      "example": "publicResearchBoost",
+      "finalRealGDPEffect": 1.0994769484287126,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "USA",
+      "seed": 9945,
+      "example": "immigration",
+      "finalRealGDPEffect": 3.4729500044825556,
+      "finalPopulationEffect": 9.092163966761667
+    },
+    {
+      "country": "USA",
+      "seed": 9945,
+      "example": "emigration",
+      "finalRealGDPEffect": -3.2200391173425436,
+      "finalPopulationEffect": -8.38729040631927
+    },
+    {
+      "country": "USA",
+      "seed": 9945,
+      "example": "birthRecovery",
+      "finalRealGDPEffect": 0.8102181497473548,
+      "finalPopulationEffect": 4.046118787708286
+    },
+    {
+      "country": "USA",
+      "seed": 9945,
+      "example": "lowerFertility",
+      "finalRealGDPEffect": -0.9354629791297309,
+      "finalPopulationEffect": -3.9068323772683766
+    },
+    {
+      "country": "USA",
+      "seed": 9945,
+      "example": "longerLife",
+      "finalRealGDPEffect": 2.331195486147619,
+      "finalPopulationEffect": 2.343676876912726
+    },
+    {
+      "country": "USA",
+      "seed": 9945,
+      "example": "mortalityShock",
+      "finalRealGDPEffect": -1.2027562601854447,
+      "finalPopulationEffect": -0.8247125012218359
+    },
+    {
+      "country": "USA",
+      "seed": 9945,
+      "example": "youngerMigration",
+      "finalRealGDPEffect": 3.140856982402762,
+      "finalPopulationEffect": 9.246696088488005
+    },
+    {
+      "country": "USA",
+      "seed": 9945,
+      "example": "skilledMigration",
+      "finalRealGDPEffect": 3.1005067348048865,
+      "finalPopulationEffect": 9.092163966761667
+    },
+    {
+      "country": "USA",
+      "seed": 9945,
+      "example": "educationFunding",
+      "finalRealGDPEffect": 0.006196281736325915,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "USA",
+      "seed": 9945,
+      "example": "wageTransmission",
+      "finalRealGDPEffect": 5.267094061104705,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "USA",
+      "seed": 9945,
+      "example": "slowerHiring",
+      "finalRealGDPEffect": -1.0241829038535322,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "USA",
+      "seed": 9945,
+      "example": "ventureFunding",
+      "finalRealGDPEffect": -1.615454720932863,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "USA",
+      "seed": 9945,
+      "example": "equityFinance",
+      "finalRealGDPEffect": 0.08359071572008325,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "USA",
+      "seed": 9945,
+      "example": "tighterBusinessLending",
+      "finalRealGDPEffect": -0.7386779417089429,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "USA",
+      "seed": 9945,
+      "example": "investmentPush",
+      "finalRealGDPEffect": 10.584735513992971,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "USA",
+      "seed": 9945,
+      "example": "newHousingSupply",
+      "finalRealGDPEffect": -5.303278102319242,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "USA",
+      "seed": 9945,
+      "example": "housingDemand",
+      "finalRealGDPEffect": -0.6923498667012917,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "USA",
+      "seed": 9945,
+      "example": "mortgageLimits",
+      "finalRealGDPEffect": -0.1440391245014494,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "USA",
+      "seed": 9945,
+      "example": "workerTaxCut",
+      "finalRealGDPEffect": 12.254935956457725,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "USA",
+      "seed": 9945,
+      "example": "businessTaxCut",
+      "finalRealGDPEffect": 1.2998109345993214,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "USA",
+      "seed": 9945,
+      "example": "vatRise",
+      "finalRealGDPEffect": -3.80501327440238,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "USA",
+      "seed": 9945,
+      "example": "exportDownturn",
+      "finalRealGDPEffect": 0.008771970485477176,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "USA",
+      "seed": 9945,
+      "example": "importPriceShock",
+      "finalRealGDPEffect": 0.8957556897291719,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "USA",
+      "seed": 9945,
+      "example": "publicSpendingRise",
+      "finalRealGDPEffect": 20.67972797729649,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "USA",
+      "seed": 9945,
+      "example": "rateRise",
+      "finalRealGDPEffect": 0.7422537418200426,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "USA",
+      "seed": 9945,
+      "example": "rateCut",
+      "finalRealGDPEffect": -1.4715484022493563,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "USA",
+      "seed": 9945,
+      "example": "supplyDisruption",
+      "finalRealGDPEffect": 3.508425090219358,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "USA",
+      "seed": 9945,
+      "example": "supplyRecovery",
+      "finalRealGDPEffect": -0.6129344349919408,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "CHN",
+      "seed": 2026,
+      "example": "researchEfficiency",
+      "finalRealGDPEffect": 0.9549292751406258,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "CHN",
+      "seed": 2026,
+      "example": "innovationGains",
+      "finalRealGDPEffect": 1.0175715106714112,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "CHN",
+      "seed": 2026,
+      "example": "domesticImitation",
+      "finalRealGDPEffect": 4.400902411781571,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "CHN",
+      "seed": 2026,
+      "example": "foreignAdoptionSpeed",
+      "finalRealGDPEffect": 6.697604524806144,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "CHN",
+      "seed": 2026,
+      "example": "learningDelay",
+      "finalRealGDPEffect": 0.5270797493803325,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "CHN",
+      "seed": 2026,
+      "example": "researchRetrenchment",
+      "finalRealGDPEffect": 0.2617515884606014,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "CHN",
+      "seed": 2026,
+      "example": "strongerCompetition",
+      "finalRealGDPEffect": 1.0453455536704626,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "CHN",
+      "seed": 2026,
+      "example": "publicResearchBoost",
+      "finalRealGDPEffect": 0.016581788246128326,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "CHN",
+      "seed": 2026,
+      "example": "immigration",
+      "finalRealGDPEffect": 10.533770048126856,
+      "finalPopulationEffect": 9.194668581483167
+    },
+    {
+      "country": "CHN",
+      "seed": 2026,
+      "example": "emigration",
+      "finalRealGDPEffect": -9.526000816857739,
+      "finalPopulationEffect": -8.475087239245871
+    },
+    {
+      "country": "CHN",
+      "seed": 2026,
+      "example": "birthRecovery",
+      "finalRealGDPEffect": 0.3054698508046183,
+      "finalPopulationEffect": 2.4259179658515206
+    },
+    {
+      "country": "CHN",
+      "seed": 2026,
+      "example": "lowerFertility",
+      "finalRealGDPEffect": -0.31007400361724446,
+      "finalPopulationEffect": -2.3756075772750296
+    },
+    {
+      "country": "CHN",
+      "seed": 2026,
+      "example": "longerLife",
+      "finalRealGDPEffect": 1.2126431446280783,
+      "finalPopulationEffect": 2.408469714991046
+    },
+    {
+      "country": "CHN",
+      "seed": 2026,
+      "example": "mortalityShock",
+      "finalRealGDPEffect": -0.35941352559982764,
+      "finalPopulationEffect": -0.6813428579131142
+    },
+    {
+      "country": "CHN",
+      "seed": 2026,
+      "example": "youngerMigration",
+      "finalRealGDPEffect": 11.245513731014412,
+      "finalPopulationEffect": 9.28653075635073
+    },
+    {
+      "country": "CHN",
+      "seed": 2026,
+      "example": "skilledMigration",
+      "finalRealGDPEffect": 12.797637775806002,
+      "finalPopulationEffect": 9.194668581483167
+    },
+    {
+      "country": "CHN",
+      "seed": 2026,
+      "example": "educationFunding",
+      "finalRealGDPEffect": 0.09985776092740206,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "CHN",
+      "seed": 2026,
+      "example": "wageTransmission",
+      "finalRealGDPEffect": 0.4360092602334831,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "CHN",
+      "seed": 2026,
+      "example": "slowerHiring",
+      "finalRealGDPEffect": -0.04305256627944454,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "CHN",
+      "seed": 2026,
+      "example": "ventureFunding",
+      "finalRealGDPEffect": 0.09206193653583661,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "CHN",
+      "seed": 2026,
+      "example": "equityFinance",
+      "finalRealGDPEffect": 0.44494222994915233,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "CHN",
+      "seed": 2026,
+      "example": "tighterBusinessLending",
+      "finalRealGDPEffect": 0.00005207383475536176,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "CHN",
+      "seed": 2026,
+      "example": "investmentPush",
+      "finalRealGDPEffect": -0.026035373750943336,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "CHN",
+      "seed": 2026,
+      "example": "newHousingSupply",
+      "finalRealGDPEffect": 0.22781008415810877,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "CHN",
+      "seed": 2026,
+      "example": "housingDemand",
+      "finalRealGDPEffect": 0.12162870218799249,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "CHN",
+      "seed": 2026,
+      "example": "mortgageLimits",
+      "finalRealGDPEffect": -0.00005953151358539799,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "CHN",
+      "seed": 2026,
+      "example": "workerTaxCut",
+      "finalRealGDPEffect": 0.14128814275775614,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "CHN",
+      "seed": 2026,
+      "example": "businessTaxCut",
+      "finalRealGDPEffect": 0.03611046655818129,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "CHN",
+      "seed": 2026,
+      "example": "vatRise",
+      "finalRealGDPEffect": -0.041503782486917995,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "CHN",
+      "seed": 2026,
+      "example": "exportDownturn",
+      "finalRealGDPEffect": 0.1228029931907848,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "CHN",
+      "seed": 2026,
+      "example": "importPriceShock",
+      "finalRealGDPEffect": 0.32733930333659345,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "CHN",
+      "seed": 2026,
+      "example": "publicSpendingRise",
+      "finalRealGDPEffect": -0.1309329949167548,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "CHN",
+      "seed": 2026,
+      "example": "rateRise",
+      "finalRealGDPEffect": 0.08309465858509224,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "CHN",
+      "seed": 2026,
+      "example": "rateCut",
+      "finalRealGDPEffect": -0.0018295957949776565,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "CHN",
+      "seed": 2026,
+      "example": "supplyDisruption",
+      "finalRealGDPEffect": 0.0013805071160000182,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "CHN",
+      "seed": 2026,
+      "example": "supplyRecovery",
+      "finalRealGDPEffect": 0.19369918387512897,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "CHN",
+      "seed": 9945,
+      "example": "researchEfficiency",
+      "finalRealGDPEffect": 1.1282392890357595,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "CHN",
+      "seed": 9945,
+      "example": "innovationGains",
+      "finalRealGDPEffect": 1.5727747803979453,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "CHN",
+      "seed": 9945,
+      "example": "domesticImitation",
+      "finalRealGDPEffect": 4.298837924566268,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "CHN",
+      "seed": 9945,
+      "example": "foreignAdoptionSpeed",
+      "finalRealGDPEffect": 8.236413611224314,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "CHN",
+      "seed": 9945,
+      "example": "learningDelay",
+      "finalRealGDPEffect": 0.4468201124586235,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "CHN",
+      "seed": 9945,
+      "example": "researchRetrenchment",
+      "finalRealGDPEffect": -2.4722808856919354,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "CHN",
+      "seed": 9945,
+      "example": "strongerCompetition",
+      "finalRealGDPEffect": 0.8481823541154565,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "CHN",
+      "seed": 9945,
+      "example": "publicResearchBoost",
+      "finalRealGDPEffect": 0.011625903396050852,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "CHN",
+      "seed": 9945,
+      "example": "immigration",
+      "finalRealGDPEffect": 10.402769945665135,
+      "finalPopulationEffect": 9.194668581483167
+    },
+    {
+      "country": "CHN",
+      "seed": 9945,
+      "example": "emigration",
+      "finalRealGDPEffect": -9.175712656204372,
+      "finalPopulationEffect": -8.475087239245871
+    },
+    {
+      "country": "CHN",
+      "seed": 9945,
+      "example": "birthRecovery",
+      "finalRealGDPEffect": 0.2956732322787259,
+      "finalPopulationEffect": 2.4259179658515206
+    },
+    {
+      "country": "CHN",
+      "seed": 9945,
+      "example": "lowerFertility",
+      "finalRealGDPEffect": -0.3067607973879283,
+      "finalPopulationEffect": -2.3756075772750296
+    },
+    {
+      "country": "CHN",
+      "seed": 9945,
+      "example": "longerLife",
+      "finalRealGDPEffect": 1.2043954251943267,
+      "finalPopulationEffect": 2.408469714991046
+    },
+    {
+      "country": "CHN",
+      "seed": 9945,
+      "example": "mortalityShock",
+      "finalRealGDPEffect": -0.35979285990987986,
+      "finalPopulationEffect": -0.6813428579131142
+    },
+    {
+      "country": "CHN",
+      "seed": 9945,
+      "example": "youngerMigration",
+      "finalRealGDPEffect": 11.12253193932371,
+      "finalPopulationEffect": 9.28653075635073
+    },
+    {
+      "country": "CHN",
+      "seed": 9945,
+      "example": "skilledMigration",
+      "finalRealGDPEffect": 12.56429784634101,
+      "finalPopulationEffect": 9.194668581483167
+    },
+    {
+      "country": "CHN",
+      "seed": 9945,
+      "example": "educationFunding",
+      "finalRealGDPEffect": 0.09539891504499742,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "CHN",
+      "seed": 9945,
+      "example": "wageTransmission",
+      "finalRealGDPEffect": 0.3143848349603351,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "CHN",
+      "seed": 9945,
+      "example": "slowerHiring",
+      "finalRealGDPEffect": -0.17934192185055098,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "CHN",
+      "seed": 9945,
+      "example": "ventureFunding",
+      "finalRealGDPEffect": -0.05384177842413518,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "CHN",
+      "seed": 9945,
+      "example": "equityFinance",
+      "finalRealGDPEffect": 0.03754945493346096,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "CHN",
+      "seed": 9945,
+      "example": "tighterBusinessLending",
+      "finalRealGDPEffect": 0.00009303584258546493,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "CHN",
+      "seed": 9945,
+      "example": "investmentPush",
+      "finalRealGDPEffect": -0.08809387803649926,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "CHN",
+      "seed": 9945,
+      "example": "newHousingSupply",
+      "finalRealGDPEffect": 0.45109858334762,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "CHN",
+      "seed": 9945,
+      "example": "housingDemand",
+      "finalRealGDPEffect": -0.0017347481323315428,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "CHN",
+      "seed": 9945,
+      "example": "mortgageLimits",
+      "finalRealGDPEffect": -0.003811394660824252,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "CHN",
+      "seed": 9945,
+      "example": "workerTaxCut",
+      "finalRealGDPEffect": 0.1335748657819158,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "CHN",
+      "seed": 9945,
+      "example": "businessTaxCut",
+      "finalRealGDPEffect": 0.06953324093534885,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "CHN",
+      "seed": 9945,
+      "example": "vatRise",
+      "finalRealGDPEffect": -0.08551045324162176,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "CHN",
+      "seed": 9945,
+      "example": "exportDownturn",
+      "finalRealGDPEffect": 0.003241023047584335,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "CHN",
+      "seed": 9945,
+      "example": "importPriceShock",
+      "finalRealGDPEffect": 2.619691828063919,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "CHN",
+      "seed": 9945,
+      "example": "publicSpendingRise",
+      "finalRealGDPEffect": -0.07424369972027778,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "CHN",
+      "seed": 9945,
+      "example": "rateRise",
+      "finalRealGDPEffect": 0.4330614328519333,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "CHN",
+      "seed": 9945,
+      "example": "rateCut",
+      "finalRealGDPEffect": -0.0031111587746379676,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "CHN",
+      "seed": 9945,
+      "example": "supplyDisruption",
+      "finalRealGDPEffect": 0.3162255799921576,
+      "finalPopulationEffect": 0
+    },
+    {
+      "country": "CHN",
+      "seed": 9945,
+      "example": "supplyRecovery",
+      "finalRealGDPEffect": 0.018249692493110814,
+      "finalPopulationEffect": 0
+    }
+  ]
+}

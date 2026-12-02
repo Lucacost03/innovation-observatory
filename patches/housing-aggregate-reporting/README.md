@@ -6,6 +6,14 @@ Private, browser-local research simulator of innovation, firm turnover, foreign 
 
 Innovation Observatory is independent of Econometrics Lab. The shared launcher and cross-site navigation were removed after the model and browser checks. Existing access settings are preserved.
 
+## Expanded experiment examples
+
+Section 02 now contains 57 filled examples plus Custom experiment, grouped into seven searchable categories. The 36 additional examples cover R&D success and gains, imitation and foreign adoption, migration volumes/ages/skills, births and mortality, education funding, wage transmission, hiring, investment, venture/equity finance, housing and mortgages, taxes, trade, interest rates and supply shocks. These are editable scenario assumptions, not estimated policy effects. Selecting an example replaces the current effects and does not run the model.
+
+Every new example starts in model year 4. Temporary paths return to the underlying setting after year 6; named shocks display their duration and remaining effect in the existing planner. Required population, education, housing or financial-market mechanisms are enabled in initial setup if necessary and identified in the description. The reference stays pinned. Existing examples, the 41 Essential parameters, model equations and empirical inputs are retained; no website section is added.
+
+Run `npm run test:experiments` for all 30 presets' schedules and JSON replay plus common-seed simulations in Italy, EU27, USA and China. The report in `research/experiment_catalogue_validation.json` checks timing and accounting; it does not establish forecast or causal accuracy.
+
 ## Current payroll-tax counterparty correction — 1.31
 
 Worker-tax reconciliation now returns preliminary withholding to its actual wage recipients. Extra requests use the same wage recipients, respect own cash and remaining gross payroll, and disclose uncollected revenue rather than shifting it onto unrelated asset holders. EU business-income-tax controls also now affect the fiscal bridge where a zero legacy reference had disabled them; zero settings remove represented receipts. This changes payment and control logic; it adds no new tax coefficient and leaves opening empirical data and aggregate tax targets unchanged.
