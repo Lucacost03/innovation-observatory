@@ -1,0 +1,823 @@
+{
+  "status": "PASS",
+  "createdAt": "2026-12-02T16:31:11.599Z",
+  "pairedCases": 90,
+  "simulatedPaths": 90,
+  "steps": 3600,
+  "maxGrowthResidual": 7.477352070850429e-14,
+  "maxSectorResidual": 1.0365390492939519e-14,
+  "essentials": 41,
+  "outcomes": [
+    {
+      "country": "AUT",
+      "seed": 2026,
+      "gdp": 146.61629927875825,
+      "aggregateTFP": 136.502035429276,
+      "capitalIndex": 122.94025104866625,
+      "hoursIndex": 98.45293827541573,
+      "housePrice": 152.15551880372885
+    },
+    {
+      "country": "AUT",
+      "seed": 9945,
+      "gdp": 147.28268839689872,
+      "aggregateTFP": 137.50613565198066,
+      "capitalIndex": 121.70138806364488,
+      "hoursIndex": 98.64355371473064,
+      "housePrice": 159.58552678387196
+    },
+    {
+      "country": "AUT",
+      "seed": 17864,
+      "gdp": 147.4632613707019,
+      "aggregateTFP": 136.51665185763866,
+      "capitalIndex": 122.44999472321402,
+      "hoursIndex": 99.62893114899256,
+      "housePrice": 153.60818103799843
+    },
+    {
+      "country": "BEL",
+      "seed": 2026,
+      "gdp": 154.4334322269096,
+      "aggregateTFP": 139.89029777411767,
+      "capitalIndex": 119.18462048371141,
+      "hoursIndex": 104.58361347065933,
+      "housePrice": 121.96028561055836
+    },
+    {
+      "country": "BEL",
+      "seed": 9945,
+      "gdp": 152.99540002614964,
+      "aggregateTFP": 139.2324349255863,
+      "capitalIndex": 117.66346876215492,
+      "hoursIndex": 104.70408511060731,
+      "housePrice": 122.9981707523248
+    },
+    {
+      "country": "BEL",
+      "seed": 17864,
+      "gdp": 153.89081605128632,
+      "aggregateTFP": 140.2776087006801,
+      "capitalIndex": 119.25793496184028,
+      "hoursIndex": 103.42330589503804,
+      "housePrice": 119.46001817288412
+    },
+    {
+      "country": "BGR",
+      "seed": 2026,
+      "gdp": 116.37621033453259,
+      "aggregateTFP": 122.35148814315845,
+      "capitalIndex": 116.68375315264687,
+      "hoursIndex": 78.55499274428651,
+      "housePrice": 245.24574740803916
+    },
+    {
+      "country": "BGR",
+      "seed": 9945,
+      "gdp": 110.57787025501143,
+      "aggregateTFP": 121.72190811194967,
+      "capitalIndex": 108.25013575777781,
+      "hoursIndex": 77.09700961769215,
+      "housePrice": 265.1345877638275
+    },
+    {
+      "country": "BGR",
+      "seed": 17864,
+      "gdp": 112.1648004504473,
+      "aggregateTFP": 121.12060946042307,
+      "capitalIndex": 111.311577364313,
+      "hoursIndex": 77.95518208914028,
+      "housePrice": 244.08578166767066
+    },
+    {
+      "country": "HRV",
+      "seed": 2026,
+      "gdp": 144.8861031255654,
+      "aggregateTFP": 142.5021317944506,
+      "capitalIndex": 114.34261699710648,
+      "hoursIndex": 94.3960972122358,
+      "housePrice": 240.30251375464923
+    },
+    {
+      "country": "HRV",
+      "seed": 9945,
+      "gdp": 144.98303158653377,
+      "aggregateTFP": 143.0880389501954,
+      "capitalIndex": 110.92034654749288,
+      "hoursIndex": 95.68951495873294,
+      "housePrice": 247.5926939979145
+    },
+    {
+      "country": "HRV",
+      "seed": 17864,
+      "gdp": 144.10782791577964,
+      "aggregateTFP": 140.6612565499015,
+      "capitalIndex": 113.55614333162256,
+      "hoursIndex": 95.99504366204754,
+      "housePrice": 236.83609786125857
+    },
+    {
+      "country": "CYP",
+      "seed": 2026,
+      "gdp": 236.59161318896744,
+      "aggregateTFP": 156.98707102731166,
+      "capitalIndex": 146.9472064378269,
+      "hoursIndex": 154.03287034644507,
+      "housePrice": 56.34455346781979
+    },
+    {
+      "country": "CYP",
+      "seed": 9945,
+      "gdp": 231.30423501401296,
+      "aggregateTFP": 154.21431846225022,
+      "capitalIndex": 145.9429662983705,
+      "hoursIndex": 153.57322599439667,
+      "housePrice": 55.183511761118176
+    },
+    {
+      "country": "CYP",
+      "seed": 17864,
+      "gdp": 236.88315752980174,
+      "aggregateTFP": 156.48969498010052,
+      "capitalIndex": 147.82724187983962,
+      "hoursIndex": 154.50372706564758,
+      "housePrice": 52.60736478776583
+    },
+    {
+      "country": "CZE",
+      "seed": 2026,
+      "gdp": 163.2588594509366,
+      "aggregateTFP": 149.53604192655422,
+      "capitalIndex": 116.30602396184575,
+      "hoursIndex": 102.77678638206436,
+      "housePrice": 218.6647828076837
+    },
+    {
+      "country": "CZE",
+      "seed": 9945,
+      "gdp": 162.70426588439918,
+      "aggregateTFP": 150.02450325467922,
+      "capitalIndex": 114.67059799696571,
+      "hoursIndex": 102.82778052872774,
+      "housePrice": 223.17211754211704
+    },
+    {
+      "country": "CZE",
+      "seed": 17864,
+      "gdp": 164.2104479803816,
+      "aggregateTFP": 148.52609951929122,
+      "capitalIndex": 116.47271658264843,
+      "hoursIndex": 105.19361979901196,
+      "housePrice": 216.81888626382545
+    },
+    {
+      "country": "DNK",
+      "seed": 2026,
+      "gdp": 159.6460711318091,
+      "aggregateTFP": 138.6188964352619,
+      "capitalIndex": 130.38824828625994,
+      "hoursIndex": 106.06630767046254,
+      "housePrice": 171.78188927121155
+    },
+    {
+      "country": "DNK",
+      "seed": 9945,
+      "gdp": 156.7575970701578,
+      "aggregateTFP": 137.90387980525938,
+      "capitalIndex": 127.273470822683,
+      "hoursIndex": 105.460353313563,
+      "housePrice": 168.93290412778305
+    },
+    {
+      "country": "DNK",
+      "seed": 17864,
+      "gdp": 154.89905643368917,
+      "aggregateTFP": 134.99801170157903,
+      "capitalIndex": 129.47314925519277,
+      "hoursIndex": 105.90615738302277,
+      "housePrice": 167.60855565846825
+    },
+    {
+      "country": "EST",
+      "seed": 2026,
+      "gdp": 209.5096848213941,
+      "aggregateTFP": 162.04828916607238,
+      "capitalIndex": 138.26787607355826,
+      "hoursIndex": 123.78165363365174,
+      "housePrice": 146.04944659312233
+    },
+    {
+      "country": "EST",
+      "seed": 9945,
+      "gdp": 197.96213874210918,
+      "aggregateTFP": 153.47142734474474,
+      "capitalIndex": 137.5555001363641,
+      "hoursIndex": 123.72399109927376,
+      "housePrice": 156.45653561796237
+    },
+    {
+      "country": "EST",
+      "seed": 17864,
+      "gdp": 204.09879712245854,
+      "aggregateTFP": 155.43568443611923,
+      "capitalIndex": 143.79997027430184,
+      "hoursIndex": 123.79547648265975,
+      "housePrice": 149.00209501754472
+    },
+    {
+      "country": "FIN",
+      "seed": 2026,
+      "gdp": 179.4576253493794,
+      "aggregateTFP": 143.15569104530076,
+      "capitalIndex": 134.46140361082186,
+      "hoursIndex": 119.22476469226476,
+      "housePrice": 170.18720178302402
+    },
+    {
+      "country": "FIN",
+      "seed": 9945,
+      "gdp": 180.12974520623825,
+      "aggregateTFP": 142.21180375477306,
+      "capitalIndex": 134.78051012502434,
+      "hoursIndex": 121.15576181945674,
+      "housePrice": 172.11344957465974
+    },
+    {
+      "country": "FIN",
+      "seed": 17864,
+      "gdp": 182.4151948928729,
+      "aggregateTFP": 143.70205530981488,
+      "capitalIndex": 135.1269817168396,
+      "hoursIndex": 121.387227458185,
+      "housePrice": 168.72494220674272
+    },
+    {
+      "country": "FRA",
+      "seed": 2026,
+      "gdp": 142.19199705122261,
+      "aggregateTFP": 136.093137208878,
+      "capitalIndex": 116.25128084820295,
+      "hoursIndex": 98.15816801899237,
+      "housePrice": 157.0738056429497
+    },
+    {
+      "country": "FRA",
+      "seed": 9945,
+      "gdp": 136.35891388046738,
+      "aggregateTFP": 132.1183003476562,
+      "capitalIndex": 111.93664140107505,
+      "hoursIndex": 98.42466536794244,
+      "housePrice": 168.33391775573904
+    },
+    {
+      "country": "FRA",
+      "seed": 17864,
+      "gdp": 140.77615225537662,
+      "aggregateTFP": 133.6358228359781,
+      "capitalIndex": 116.06153727175678,
+      "hoursIndex": 99.53937241657543,
+      "housePrice": 156.60476725564888
+    },
+    {
+      "country": "DEU",
+      "seed": 2026,
+      "gdp": 148.0310439091074,
+      "aggregateTFP": 130.25760309205714,
+      "capitalIndex": 141.18629941470002,
+      "hoursIndex": 100.44449319536683,
+      "housePrice": 189.48871585687303
+    },
+    {
+      "country": "DEU",
+      "seed": 9945,
+      "gdp": 143.96781259362336,
+      "aggregateTFP": 127.78780171639883,
+      "capitalIndex": 137.89832327745145,
+      "hoursIndex": 100.4218083979517,
+      "housePrice": 198.68739521396972
+    },
+    {
+      "country": "DEU",
+      "seed": 17864,
+      "gdp": 145.08961562853324,
+      "aggregateTFP": 127.69419246608597,
+      "capitalIndex": 139.72103227278762,
+      "hoursIndex": 101.01165256294725,
+      "housePrice": 192.9760029145052
+    },
+    {
+      "country": "GRC",
+      "seed": 2026,
+      "gdp": 118.27031450605017,
+      "aggregateTFP": 154.10218110932672,
+      "capitalIndex": 83.38045771410115,
+      "hoursIndex": 71.5181739940417,
+      "housePrice": 103.14050707008187
+    },
+    {
+      "country": "GRC",
+      "seed": 9945,
+      "gdp": 118.17331803825734,
+      "aggregateTFP": 153.6353890638311,
+      "capitalIndex": 81.72581934160587,
+      "hoursIndex": 73.04795570702045,
+      "housePrice": 103.57993066105556
+    },
+    {
+      "country": "GRC",
+      "seed": 17864,
+      "gdp": 117.96798732744867,
+      "aggregateTFP": 152.26788109375224,
+      "capitalIndex": 81.99409497745074,
+      "hoursIndex": 73.82220527723017,
+      "housePrice": 100.87202882738862
+    },
+    {
+      "country": "HUN",
+      "seed": 2026,
+      "gdp": 121.2171461942132,
+      "aggregateTFP": 140.40857088467993,
+      "capitalIndex": 98.02857678896083,
+      "hoursIndex": 77.35934266095909,
+      "housePrice": 408.79550772642295
+    },
+    {
+      "country": "HUN",
+      "seed": 9945,
+      "gdp": 124.1957582271869,
+      "aggregateTFP": 143.45804002052094,
+      "capitalIndex": 98.59228667034407,
+      "hoursIndex": 77.37840505885447,
+      "housePrice": 408.878800212683
+    },
+    {
+      "country": "HUN",
+      "seed": 17864,
+      "gdp": 124.37836450252412,
+      "aggregateTFP": 142.576566153492,
+      "capitalIndex": 99.98485780227657,
+      "hoursIndex": 77.5419500063857,
+      "housePrice": 382.30775659699805
+    },
+    {
+      "country": "IRL",
+      "seed": 2026,
+      "gdp": 246.61476173627204,
+      "aggregateTFP": 133.50160412183945,
+      "capitalIndex": 195.25204027981792,
+      "hoursIndex": 163.1994737698258,
+      "housePrice": 217.5465142922403
+    },
+    {
+      "country": "IRL",
+      "seed": 9945,
+      "gdp": 233.27550401672016,
+      "aggregateTFP": 129.79354701912013,
+      "capitalIndex": 187.7245678145036,
+      "hoursIndex": 163.05616847326303,
+      "housePrice": 219.41367636316284
+    },
+    {
+      "country": "IRL",
+      "seed": 17864,
+      "gdp": 238.37139163797113,
+      "aggregateTFP": 132.8524938116138,
+      "capitalIndex": 188.06417486259411,
+      "hoursIndex": 161.5154207498377,
+      "housePrice": 228.6155790525886
+    },
+    {
+      "country": "ITA",
+      "seed": 2026,
+      "gdp": 107.09034578599437,
+      "aggregateTFP": 134.10295933238586,
+      "capitalIndex": 88.10227261420285,
+      "hoursIndex": 72.70755515019049,
+      "housePrice": 126.24717675478507
+    },
+    {
+      "country": "ITA",
+      "seed": 9945,
+      "gdp": 109.2216717874721,
+      "aggregateTFP": 135.48125469549328,
+      "capitalIndex": 87.40440416144628,
+      "hoursIndex": 74.63180692449177,
+      "housePrice": 128.39080001929148
+    },
+    {
+      "country": "ITA",
+      "seed": 17864,
+      "gdp": 107.21552639445875,
+      "aggregateTFP": 132.25117750406088,
+      "capitalIndex": 88.51326687907961,
+      "hoursIndex": 74.54948410620128,
+      "housePrice": 123.55431239541097
+    },
+    {
+      "country": "LVA",
+      "seed": 2026,
+      "gdp": 103.19219415819987,
+      "aggregateTFP": 155.56691136804514,
+      "capitalIndex": 79.621770257513,
+      "hoursIndex": 59.37299821203142,
+      "housePrice": 239.81916853644645
+    },
+    {
+      "country": "LVA",
+      "seed": 9945,
+      "gdp": 93.50625548777288,
+      "aggregateTFP": 141.827052946478,
+      "capitalIndex": 78.10441642295652,
+      "hoursIndex": 59.4848174901318,
+      "housePrice": 264.48761005355334
+    },
+    {
+      "country": "LVA",
+      "seed": 17864,
+      "gdp": 95.7542248820956,
+      "aggregateTFP": 145.17866722680387,
+      "capitalIndex": 78.61064669609861,
+      "hoursIndex": 59.29004593434188,
+      "housePrice": 253.17606916068104
+    },
+    {
+      "country": "LTU",
+      "seed": 2026,
+      "gdp": 125.22150394322225,
+      "aggregateTFP": 138.52855398222835,
+      "capitalIndex": 101.71580548548121,
+      "hoursIndex": 82.71887622226647,
+      "housePrice": 382.3429836508937
+    },
+    {
+      "country": "LTU",
+      "seed": 9945,
+      "gdp": 128.88412089233356,
+      "aggregateTFP": 130.8982429480893,
+      "capitalIndex": 109.97951509208386,
+      "hoursIndex": 90.60219574024788,
+      "housePrice": 379.3907058782035
+    },
+    {
+      "country": "LTU",
+      "seed": 17864,
+      "gdp": 109.31859965874189,
+      "aggregateTFP": 130.38418143886932,
+      "capitalIndex": 99.18716405854197,
+      "hoursIndex": 73.89062249411886,
+      "housePrice": 385.03772502531064
+    },
+    {
+      "country": "LUX",
+      "seed": 2026,
+      "gdp": 155.15515210893284,
+      "aggregateTFP": 131.18573683422147,
+      "capitalIndex": 100.41763407113187,
+      "hoursIndex": 139.45207185103285,
+      "housePrice": 111.29468652184535
+    },
+    {
+      "country": "LUX",
+      "seed": 9945,
+      "gdp": 158.44864151097246,
+      "aggregateTFP": 133.22762464667403,
+      "capitalIndex": 100.23057547720424,
+      "hoursIndex": 141.2816063054785,
+      "housePrice": 127.36984006404822
+    },
+    {
+      "country": "LUX",
+      "seed": 17864,
+      "gdp": 165.65583495918645,
+      "aggregateTFP": 137.15049325898673,
+      "capitalIndex": 103.41717625675966,
+      "hoursIndex": 141.21388071349776,
+      "housePrice": 141.2141556327016
+    },
+    {
+      "country": "MLT",
+      "seed": 2026,
+      "gdp": 514.1260158443388,
+      "aggregateTFP": 154.07463702784815,
+      "capitalIndex": 320.54941978574055,
+      "hoursIndex": 349.8301999287032,
+      "housePrice": 122.55482393613293
+    },
+    {
+      "country": "MLT",
+      "seed": 9945,
+      "gdp": 488.7891767251862,
+      "aggregateTFP": 150.83170840784422,
+      "capitalIndex": 301.49136284521654,
+      "hoursIndex": 352.78571937315377,
+      "housePrice": 125.2303502195392
+    },
+    {
+      "country": "MLT",
+      "seed": 17864,
+      "gdp": 508.1510352916586,
+      "aggregateTFP": 151.57976504388859,
+      "capitalIndex": 320.28498653929114,
+      "hoursIndex": 353.7204408800634,
+      "housePrice": 124.248027126007
+    },
+    {
+      "country": "NLD",
+      "seed": 2026,
+      "gdp": 164.4854602490462,
+      "aggregateTFP": 136.012486351169,
+      "capitalIndex": 134.0783085544151,
+      "hoursIndex": 111.46756646367565,
+      "housePrice": 116.57485822243297
+    },
+    {
+      "country": "NLD",
+      "seed": 9945,
+      "gdp": 161.04515782335707,
+      "aggregateTFP": 134.4377116241574,
+      "capitalIndex": 131.1580601601998,
+      "hoursIndex": 111.51289238026338,
+      "housePrice": 117.92100132788154
+    },
+    {
+      "country": "NLD",
+      "seed": 17864,
+      "gdp": 160.7959176166381,
+      "aggregateTFP": 132.96636229595768,
+      "capitalIndex": 133.24789928496668,
+      "hoursIndex": 112.00884963252979,
+      "housePrice": 116.68081640235172
+    },
+    {
+      "country": "POL",
+      "seed": 2026,
+      "gdp": 88.15084474948647,
+      "aggregateTFP": 123.74389848479508,
+      "capitalIndex": 86.12318327709298,
+      "hoursIndex": 60.91369074041784,
+      "housePrice": 379.91793272059317
+    },
+    {
+      "country": "POL",
+      "seed": 9945,
+      "gdp": 84.18665200668647,
+      "aggregateTFP": 120.3950744872421,
+      "capitalIndex": 81.94029251692072,
+      "hoursIndex": 61.351904039947755,
+      "housePrice": 397.47185070846774
+    },
+    {
+      "country": "POL",
+      "seed": 17864,
+      "gdp": 89.56610453093997,
+      "aggregateTFP": 122.98017650290946,
+      "capitalIndex": 88.72736536903793,
+      "hoursIndex": 61.88315978180251,
+      "housePrice": 359.56118786037626
+    },
+    {
+      "country": "PRT",
+      "seed": 2026,
+      "gdp": 127.18640172358663,
+      "aggregateTFP": 156.57482778181458,
+      "capitalIndex": 89.86631410210943,
+      "hoursIndex": 76.29765738728209,
+      "housePrice": 208.93860273866372
+    },
+    {
+      "country": "PRT",
+      "seed": 9945,
+      "gdp": 45.47924692410788,
+      "aggregateTFP": 109.4998127257293,
+      "capitalIndex": 73.13518874652785,
+      "hoursIndex": 29.24370182350089,
+      "housePrice": 442.36495596056926
+    },
+    {
+      "country": "PRT",
+      "seed": 17864,
+      "gdp": 144.472420907487,
+      "aggregateTFP": 141.46581339070804,
+      "capitalIndex": 98.74080918076368,
+      "hoursIndex": 104.28197899389387,
+      "housePrice": 133.67153680821755
+    },
+    {
+      "country": "ROU",
+      "seed": 2026,
+      "gdp": 112.1207885697356,
+      "aggregateTFP": 132.01520434700836,
+      "capitalIndex": 93.48440201898572,
+      "hoursIndex": 77.14476426046372,
+      "housePrice": 538.0134030596598
+    },
+    {
+      "country": "ROU",
+      "seed": 9945,
+      "gdp": 110.06620362375594,
+      "aggregateTFP": 134.80461448864963,
+      "capitalIndex": 87.57872405551805,
+      "hoursIndex": 76.1100999059767,
+      "housePrice": 563.3210950825408
+    },
+    {
+      "country": "ROU",
+      "seed": 17864,
+      "gdp": 112.7951481207001,
+      "aggregateTFP": 132.56703610241377,
+      "capitalIndex": 94.19587189537415,
+      "hoursIndex": 76.84124222740402,
+      "housePrice": 496.3187848285811
+    },
+    {
+      "country": "SVK",
+      "seed": 2026,
+      "gdp": 100.91751922453155,
+      "aggregateTFP": 147.82545447490165,
+      "capitalIndex": 78.06647782162993,
+      "hoursIndex": 60.6632924260237,
+      "housePrice": 320.15017603902965
+    },
+    {
+      "country": "SVK",
+      "seed": 9945,
+      "gdp": 96.56722504174161,
+      "aggregateTFP": 146.25803563699935,
+      "capitalIndex": 72.38332078320892,
+      "hoursIndex": 60.89053376004726,
+      "housePrice": 327.5868607403235
+    },
+    {
+      "country": "SVK",
+      "seed": 17864,
+      "gdp": 107.00678021286073,
+      "aggregateTFP": 148.27808072439532,
+      "capitalIndex": 76.64697755660013,
+      "hoursIndex": 68.43806991035494,
+      "housePrice": 322.9932722658154
+    },
+    {
+      "country": "SVN",
+      "seed": 2026,
+      "gdp": 147.88085540685915,
+      "aggregateTFP": 161.85366546118755,
+      "capitalIndex": 90.94534038654885,
+      "hoursIndex": 91.6127044185669,
+      "housePrice": 242.8442171205119
+    },
+    {
+      "country": "SVN",
+      "seed": 9945,
+      "gdp": 144.5499626919416,
+      "aggregateTFP": 160.86225255900604,
+      "capitalIndex": 88.34752993720703,
+      "hoursIndex": 90.74905411466196,
+      "housePrice": 246.560679074733
+    },
+    {
+      "country": "SVN",
+      "seed": 17864,
+      "gdp": 149.3931342946927,
+      "aggregateTFP": 162.82323526080808,
+      "capitalIndex": 91.98217552763815,
+      "hoursIndex": 91.61821055572021,
+      "housePrice": 239.23171467896657
+    },
+    {
+      "country": "ESP",
+      "seed": 2026,
+      "gdp": 168.92930978472552,
+      "aggregateTFP": 145.1954134391754,
+      "capitalIndex": 112.82014741330568,
+      "hoursIndex": 118.81431559350727,
+      "housePrice": 168.47274271915848
+    },
+    {
+      "country": "ESP",
+      "seed": 9945,
+      "gdp": 169.25191064443732,
+      "aggregateTFP": 143.41875632338514,
+      "capitalIndex": 111.81338965865467,
+      "hoursIndex": 122.43680535087422,
+      "housePrice": 173.1785599695505
+    },
+    {
+      "country": "ESP",
+      "seed": 17864,
+      "gdp": 172.11233894858267,
+      "aggregateTFP": 144.239252692412,
+      "capitalIndex": 114.77533175682372,
+      "hoursIndex": 122.53001715551036,
+      "housePrice": 166.95750290257112
+    },
+    {
+      "country": "SWE",
+      "seed": 2026,
+      "gdp": 150.75158885936338,
+      "aggregateTFP": 141.73559400970342,
+      "capitalIndex": 121.01645744971853,
+      "hoursIndex": 97.94082258536977,
+      "housePrice": 172.98796111432543
+    },
+    {
+      "country": "SWE",
+      "seed": 9945,
+      "gdp": 146.70974202634793,
+      "aggregateTFP": 139.6138086717337,
+      "capitalIndex": 115.71397836969403,
+      "hoursIndex": 98.80708853390989,
+      "housePrice": 196.18593226945376
+    },
+    {
+      "country": "SWE",
+      "seed": 17864,
+      "gdp": 149.28921014658886,
+      "aggregateTFP": 136.57450308051347,
+      "capitalIndex": 127.0869586132409,
+      "hoursIndex": 99.27638638319385,
+      "housePrice": 172.84112414457508
+    },
+    {
+      "country": "EU27",
+      "seed": 2026,
+      "gdp": 141.72544256852768,
+      "aggregateTFP": 135.80125486007796,
+      "capitalIndex": 117.87155984617986,
+      "hoursIndex": 95.4997229486532,
+      "housePrice": 158.2071661629482
+    },
+    {
+      "country": "EU27",
+      "seed": 9945,
+      "gdp": 133.79466117821755,
+      "aggregateTFP": 131.30854040407854,
+      "capitalIndex": 114.17196515851842,
+      "hoursIndex": 93.78213560001129,
+      "housePrice": 167.68706069881517
+    },
+    {
+      "country": "EU27",
+      "seed": 17864,
+      "gdp": 138.0191890852308,
+      "aggregateTFP": 132.4146138854708,
+      "capitalIndex": 116.85230044686362,
+      "hoursIndex": 95.89974056115284,
+      "housePrice": 159.6096022163767
+    },
+    {
+      "country": "USA",
+      "seed": 2026,
+      "gdp": 143.67425095855216,
+      "aggregateTFP": 127.41476141039853,
+      "capitalIndex": 136.1532102542217,
+      "hoursIndex": 97.71689053210889,
+      "housePrice": 257.4879643115737
+    },
+    {
+      "country": "USA",
+      "seed": 9945,
+      "gdp": 143.1182177713337,
+      "aggregateTFP": 126.70706839697048,
+      "capitalIndex": 132.30291725789522,
+      "hoursIndex": 100.16742808275902,
+      "housePrice": 260.90527892086607
+    },
+    {
+      "country": "USA",
+      "seed": 17864,
+      "gdp": 139.32708018300667,
+      "aggregateTFP": 128.31692298705383,
+      "capitalIndex": 131.51233862166544,
+      "hoursIndex": 93.87272482805206,
+      "housePrice": 243.9566074739626
+    },
+    {
+      "country": "CHN",
+      "seed": 2026,
+      "gdp": 147.78990928717892,
+      "aggregateTFP": 158.67382611682908,
+      "capitalIndex": 139.66296022915233,
+      "hoursIndex": 67.85166400574039,
+      "housePrice": 85.76458114188905
+    },
+    {
+      "country": "CHN",
+      "seed": 9945,
+      "gdp": 145.26086217111356,
+      "aggregateTFP": 156.39897027365652,
+      "capitalIndex": 137.53632183719614,
+      "hoursIndex": 68.32645201849594,
+      "housePrice": 82.64734182354778
+    },
+    {
+      "country": "CHN",
+      "seed": 17864,
+      "gdp": 141.31132349643593,
+      "aggregateTFP": 152.112323330443,
+      "capitalIndex": 134.96493265111513,
+      "hoursIndex": 69.37012802870275,
+      "housePrice": 89.68863818690033
+    }
+  ],
+  "scope": "Current whole-model TFP satisfies independently reconstructed timing, input coverage and growth identities. The shared-frontier correction intentionally changes later economic paths; historical parity evidence remains in the retained 1.31 report. This is not forecast validation."
+}

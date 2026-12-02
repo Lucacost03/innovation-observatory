@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "modelVersion": "1.32.0",
+  "paths": 180,
+  "checkedScenarioSteps": 3600,
+  "maxResidual": 1.0365390492939519e-14,
+  "priorReleaseSettingsPreserved": true,
+  "openingObservationsPreserved": true,
+  "scope": "All 30 presets and three common seeds compare implemented/frozen 1.31 paths with the predeclared candidate. Source-path independence, negative-rate input, accounting and 1.31 saved-setting replay verified. Forecast accuracy is not established."
+}

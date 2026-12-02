@@ -46,6 +46,10 @@ jobs:
         run: |
           python3 patches/housing-aggregate-reporting/scripts/freeze_engine131.py restored/innovation_observatory
           cp -a patches/housing-aggregate-reporting/. restored/innovation_observatory/
+      - name: Preserve the reporting engine and apply frontier and search corrections
+        run: |
+          python3 patches/engine-1.32.0/scripts/freeze_engine131_reporting.py restored/innovation_observatory
+          cp -a patches/engine-1.32.0/. restored/innovation_observatory/
       - name: Reproduce the retained retirement study
         working-directory: restored/innovation_observatory
         run: |
@@ -56,6 +60,8 @@ jobs:
         run: |
           node tests/versioned-runtime.mjs
           node tests/aggregate-productivity.mjs
+          node tests/metric-search.mjs
+          node tests/tfp-frontier.mjs
           node tests/experiment-catalogue.mjs
           node tests/payroll-tax.mjs
           node tests/revision131.mjs
