@@ -88,16 +88,20 @@ jobs:
           node --check dist/findings.mjs
           node --check dist/sector-view.mjs
           node --check dist/revision131-view.mjs
+      - name: Generate the evidence modules required by startup
+        working-directory: restored/innovation_observatory
+        run: |
+          node scripts/build_revision131_summary.mjs
+          node scripts/build_audit.mjs
       - name: Verify startup and country wage controls without automatic simulations
         working-directory: restored/innovation_observatory
         run: |
           npm install --ignore-scripts --no-package-lock --no-audit --no-fund
           node --experimental-vm-modules tests/startup.mjs
-      - name: Build evidence and the complete reproducible source download
+      - name: Package the complete reproducible source download
         working-directory: restored/innovation_observatory
         run: |
-          node scripts/build_revision131_summary.mjs
-          node scripts/build_audit.mjs
+          python3 -c "import shutil; shutil.rmtree('node_modules', ignore_errors=True)"
           python3 scripts/bundle_source_fixtures.py
           python3 scripts/package_source.py
           python3 scripts/version_assets.py --version "$GITHUB_SHA"
