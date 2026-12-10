@@ -1,0 +1,15 @@
+# Innovation Observatory · engine 1.33.0
+
+Essentials now groups **Minimum wage relative to median pay** and the existing **Productivity gains passed to wage growth** under Labor market. Only the minimum-wage control is new: 42 Essentials in total, no new page sections, and simulations still run manually.
+
+Published 2023 minimum/basic-median FTE pay ratios cover 20 EU presets (Commission SWD(2026)237, Table A.3); OECD MIN2AVE supplies Belgium, Estonia and the US. Definitions and exclusions differ and are disclosed per country. Five countries have collective wage protection without a national statutory floor; EU27 has no common EU-wide floor. Zero disables an *added uniform floor*, not existing protections. China's 40% is explicitly illustrative because no comparable national minimum/median employee-pay observation was verified. The US value is the federal benchmark and omits stronger state/local floors. The 0.8 linkage is assumed in every country, not a measured country correlation.
+
+The existing opening floor is already reflected in the wage bill and earnings dispersion. It is not added a second time to opening payroll. A policy change affects pooled payroll funding needs and floor-constrained pay allocation. Only paid work earns wages; part-time workers receive proportional pay. Changing the linkage affects new annual technology/human-capital changes instead of repricing past gains. Complete enforcement, median indexation, pooled wage costs and employment responses remain model assumptions.
+
+All main chart modes use means and pointwise 95% Student-t mean CIs; Difference uses matched seed changes and covariance. Full Reset restores the economy, design defaults, reference, assumptions and events, clears results and preserves manual startup. JSON and module caches share a release identifier.
+
+The derived export-order parameter is recalibrated to the same original 2023 realized-sales proxy under the existing frozen-opening protocol. No future CA target or positive-sign floor is fitted. The 270-path three-arm review retains all countries and errors. CA fit improves while GDP fit is slightly worse; this does not establish general forecasting improvement. China's long-run surplus and the USA–Italy TFP ranking remain unvalidated.
+
+Source reconstruction is explicit and reproducible: the exact 1.32 source/data is frozen, the narrow release script modifies only reviewed locations, wage inputs are integrated, original 2023 export moments are refitted, and the review regenerates JSON and evidence. The final downloadable source contains all generated plain code, original observations, frozen baselines, tests and reports.
+
+Run the wage, chart, full-reset and source-input tests, plus research/wage_floor/review.mjs. The wage check covers 270 paths/5,400 annual steps; the separate three-arm review covers 270 paths/10,800 annual steps. A jsdom startup test checks actual module/data loading, country-specific controls and no autorun. It is a DOM check, not visual browser verification.

@@ -1,7 +1,7 @@
 name: Publish Innovation Observatory
 on:
   push:
-    branches: [main]
+    branches: [main, codex/wage-floor-133]
     paths-ignore:
       - README.md
   workflow_dispatch:
@@ -50,6 +50,14 @@ jobs:
         run: |
           python3 patches/engine-1.32.0/scripts/freeze_engine131_reporting.py restored/innovation_observatory
           cp -a patches/engine-1.32.0/. restored/innovation_observatory/
+      - name: Preserve 1.32 and apply reviewed wage and experiment corrections
+        run: |
+          python3 patches/engine-1.33.0/scripts/freeze_engine132.py restored/innovation_observatory
+          cp -a patches/engine-1.33.0/. restored/innovation_observatory/
+          python3 restored/innovation_observatory/scripts/apply_release133.py restored/innovation_observatory
+          python3 restored/innovation_observatory/scripts/integrate_wage_inputs.py
+          node restored/innovation_observatory/scripts/calibrate_export_orders.mjs
+          node restored/innovation_observatory/research/wage_floor/review.mjs
       - name: Reproduce the retained retirement study
         working-directory: restored/innovation_observatory
         run: |
@@ -61,6 +69,10 @@ jobs:
           node tests/versioned-runtime.mjs
           node tests/aggregate-productivity.mjs
           node tests/metric-search.mjs
+          node tests/chart-intervals.mjs
+          node tests/full-reset.mjs
+          node tests/wages.mjs
+          node tests/release133-inputs.mjs
           node tests/tfp-frontier.mjs
           node tests/experiment-catalogue.mjs
           node tests/payroll-tax.mjs
@@ -76,6 +88,11 @@ jobs:
           node --check dist/findings.mjs
           node --check dist/sector-view.mjs
           node --check dist/revision131-view.mjs
+      - name: Verify startup and country wage controls without automatic simulations
+        working-directory: restored/innovation_observatory
+        run: |
+          npm install --ignore-scripts --no-package-lock --no-audit --no-fund
+          node --experimental-vm-modules tests/startup.mjs
       - name: Build evidence and the complete reproducible source download
         working-directory: restored/innovation_observatory
         run: |
@@ -96,6 +113,7 @@ jobs:
           path: restored/innovation_observatory/dist
 
   deploy:
+    if: github.ref == 'refs/heads/main'
     needs: build
     runs-on: ubuntu-latest
     environment:

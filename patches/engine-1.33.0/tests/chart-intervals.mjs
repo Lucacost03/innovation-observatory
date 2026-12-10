@@ -1,0 +1,14 @@
+import assert from 'node:assert/strict';import {buildChartSeries} from '../dist/chart-series.mjs';import {pairedMeanInference} from '../dist/inference.mjs';
+const close=(a,b)=>assert(Math.abs(a-b)<1e-10*Math.max(1,Math.abs(a),Math.abs(b)));
+const make=(b,s,key='policyRate')=>({params:{periods:1,replications:b.length},raw:{baseline:b.map((x,i)=>({seed:i,rows:[{[key]:100},{[key]:x}]})),scenario:s.map((x,i)=>({seed:i,rows:[{[key]:100},{[key]:x}]}))}});
+const r=make([100,200,300],[101,202,301.5]),level=buildChartSeries(r,'policyRate'),gap=buildChartSeries(r,'policyRate','gap');
+close(level.baseline[1].median,200);close(level.scenario[1].median,201.5);close(gap.scenario[1].median,1.5);
+assert(level.baseline[1].high>level.scenario[1].low);assert(gap.scenario[1].low>0);
+const b=[100,200,300],s=[101,202,301.5],variance=a=>{const m=a.reduce((s,x)=>s+x,0)/a.length;return a.reduce((s,x)=>s+(x-m)**2,0)/(a.length-1);},covariance=b.reduce((a,x,i)=>a+(x-200)*(s[i]-201.5),0)/2;
+close(variance(s.map((x,i)=>x-b[i])),variance(b)+variance(s)-2*covariance);
+const p=buildChartSeries(make([90,100,110],[91,101,111],'output'),'output','gap');close(p.scenario[1].median,pairedMeanInference([100/90,1,100/110]).mean);assert(Math.abs(p.scenario[1].median-1)>.0001);
+const missing=make([1],[2],'realHourlyWageGrowth');for(const side of ['baseline','scenario'])missing.raw[side][0].rows[0]={realHourlyWageGrowth:0,realHourlyWageGrowthDefined:0};
+assert.equal(buildChartSeries(missing,'realHourlyWageGrowth').scenario[0].median,null);assert.equal(buildChartSeries(missing,'realHourlyWageGrowth').scenario[1].low,null);
+const zero=make([1,2],[3,4],'output');zero.raw.baseline.forEach(x=>{x.rows[0].output=0;});assert.equal(buildChartSeries(zero,'output','index').scenario[1].n,0);
+const wrong=make([1],[2]);wrong.raw.scenario[0].seed=42;assert.throws(()=>buildChartSeries(wrong,'policyRate'));
+console.log('PASS: mean CIs, paired covariance, ratio estimands, missing/zero/single-seed cases and seed IDs.');
