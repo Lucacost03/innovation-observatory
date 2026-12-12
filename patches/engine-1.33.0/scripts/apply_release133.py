@@ -47,6 +47,7 @@ edit('dist/event-editor.mjs',lambda s:rep(rep(s,'getHorizon,onApply})','getHoriz
 
 def app(s):
  s="import {buildChartSeries} from './chart-series.mjs';\nimport {releaseDataURL} from './release-data.mjs';\n"+s
+ s=rep(s,'async function init(){try{',"async function init(){try{\n $('#model-version').textContent='Innovation ABM · engine '+MODEL_VERSION;")
  s=rep(s,'resetEconomyParameters,inputStatus','resetEconomyParameters,resetExperimentConfiguration,inputStatus')
  s=rep(s,"'consumptionIncome','investmentShare','wageAdjustment'","'minimumWageMedian','consumptionIncome','investmentShare','wageAdjustment'")
  a=s.index('function chartData(){');b=s.index('function isPolicyQuoteMetric',a);s=s[:a]+'function chartData(){return buildChartSeries(result,metric,scale);}\n'+s[b:]
@@ -86,7 +87,7 @@ function control(d){let info=inputStatus(d,state.params,profile());"""
  s=s.replace('middle 95% of outcomes','95% confidence intervals for seed means').replace('central 95% of outcomes','95% confidence intervals for seed means')
  return s
 edit('dist/app.mjs',app)
-edit('dist/index.html',lambda s:s.replace('id="reset"','id="reset" aria-label="Reset economy and experiment" title="Restore country defaults and clear all experiment assumptions, events and results"').replace('Scenario middle 95% · P2.5–P97.5','Both seed means · pointwise 95% confidence intervals'))
+edit('dist/index.html',lambda s:rep(s,'<span>Innovation ABM · engine 1.31</span>','<span id="model-version">Innovation ABM</span>').replace('id="reset"','id="reset" aria-label="Reset economy and experiment" title="Restore country defaults and clear all experiment assumptions, events and results"').replace('Scenario middle 95% · P2.5–P97.5','Both seed means · pointwise 95% confidence intervals'))
 edit('dist/inference-view.mjs',lambda s:rep(s,'Level charts show the middle 95% of simulated seed outcomes (P2.5–P97.5). In <strong>Difference</strong> mode, the line shows the mean paired effect and the shade shows its pointwise 95% Student t confidence interval.','Level and Index show arithmetic seed means and pointwise 95% Student t confidence intervals of those means. Difference uses one change for each matched seed pair and the same mean-CI method. Pairing retains covariance: Var(S − B) = Var(S) + Var(B) − 2 Cov(S,B). A paired difference can exclude zero even when level intervals overlap. A mean percentage effect can differ from a percentage change between means. This is a same-country treatment/reference comparison, not a USA–Italy test. Statistical significance does not validate the model’s country ranking.'))
 
 # Historical studies must use the matching frozen inputs and equations.
