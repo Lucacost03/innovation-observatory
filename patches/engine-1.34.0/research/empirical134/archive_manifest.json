@@ -1,0 +1,175 @@
+{
+  "description": "Lossless explicit research fixture expansion. Native sources/*.gz remain compressed and are read directly by source builders. Downloaded wage evidence sources expand to their original filenames for independent hash checks.",
+  "files": [
+    {
+      "path": "research/empirical134/business_country_moments.json",
+      "archive": "research/empirical134/business_country_moments.json.gz",
+      "sha256": "dec5c0ce22fcaff203b55e607879ce8a6f6429b7d3c341aa8a9c998906fa510f"
+    },
+    {
+      "path": "research/empirical134/candidate_review_before_wage_guard.json",
+      "archive": "research/empirical134/candidate_review_before_wage_guard.json.gz",
+      "sha256": "383e50e25b133d141ac34be3d9fa5ab1629a595060bae89457dbd9ec91098712"
+    },
+    {
+      "path": "research/empirical134/candidate_review_short.json",
+      "archive": "research/empirical134/candidate_review_short.json.gz",
+      "sha256": "14f404105e9681003132888aab3c2b86f11c79cfcec0e7fda6309a7f02def4d1"
+    },
+    {
+      "path": "research/empirical134/combined_review.json",
+      "archive": "research/empirical134/combined_review.json.gz",
+      "sha256": "c921364d4ed189dd9ebbfe0c1ae9ec7f2c35ed3cedb6589642ad046d522dc5cf"
+    },
+    {
+      "path": "research/empirical134/earnings_proxy_diagnostics.json",
+      "archive": "research/empirical134/earnings_proxy_diagnostics.json.gz",
+      "sha256": "b29b8d55e7dfc7ac62adb858f0c4954bbaae688ebb309c704ebc22c77f97dbbb"
+    },
+    {
+      "path": "research/empirical134/exit_size_candidate.json",
+      "archive": "research/empirical134/exit_size_candidate.json.gz",
+      "sha256": "bc5beceddbf298747dc318b7a770c8b4b79b812c927e285a0e07bf2d3bdc3c31"
+    },
+    {
+      "path": "research/empirical134/final_review.json",
+      "archive": "research/empirical134/final_review.json.gz",
+      "sha256": "c6228518859b0126e555b75c1fcaab1b9710b41bf2e4e5b7a840d5b0e4f97f49"
+    },
+    {
+      "path": "research/empirical134/hfcs_observed_moments.csv",
+      "archive": "research/empirical134/hfcs_observed_moments.csv.gz",
+      "sha256": "25b0fa75854ef5bcf9550febb3f8af56ef5b425f009a5efdce82ee6a428bcb56"
+    },
+    {
+      "path": "research/empirical134/housing_concentration_candidate.json",
+      "archive": "research/empirical134/housing_concentration_candidate.json.gz",
+      "sha256": "2185eb9aa0435148febbc49dc3e631ed977f54efe7e0e68edd409f03d91cbc47"
+    },
+    {
+      "path": "research/empirical134/housing_concentration_opening_guard.json",
+      "archive": "research/empirical134/housing_concentration_opening_guard.json.gz",
+      "sha256": "d2c13a11e2c7b6a47cd6e643ebd65619d37a5ade9cc80f3f52e2315cefe9769f"
+    },
+    {
+      "path": "research/empirical134/joint_candidate_belgium_veto.json",
+      "archive": "research/empirical134/joint_candidate_belgium_veto.json.gz",
+      "sha256": "c74849c484ee9806e82db4e411ad8a128dc5f72e6c6c74c93da49e4247e0d434"
+    },
+    {
+      "path": "research/empirical134/wage_evidence/annual_panel_all30.csv",
+      "archive": "research/empirical134/wage_evidence/annual_panel_all30.csv.gz",
+      "sha256": "a694b9105ac1ab777eab7dff6f9aa2b6c3d187f95fceaf769e6882cc5ddb24cb"
+    },
+    {
+      "path": "research/empirical134/wage_evidence/annual_panel_with_eligibility.csv",
+      "archive": "research/empirical134/wage_evidence/annual_panel_with_eligibility.csv.gz",
+      "sha256": "703be6b25c762861872758d4d9dd75688286676efc09a7a1cf9070fb90c22f21"
+    },
+    {
+      "path": "research/empirical134/wage_evidence/bls_nonfarm_annual_data.txt",
+      "archive": "research/empirical134/wage_evidence/bls_nonfarm_annual_data.txt.gz",
+      "sha256": "483148bb698e64f84ede881a5635462e0d6fa812e342ed7e11b30eba36df4110"
+    },
+    {
+      "path": "research/empirical134/wage_evidence/bls_productivity_calculation.html",
+      "archive": "research/empirical134/wage_evidence/bls_productivity_calculation.html.gz",
+      "sha256": "dcdc99bc802c586b27b6bf48ee4aa5adc0a0c8b19ce05a2df0426b764a3df68a"
+    },
+    {
+      "path": "research/empirical134/wage_evidence/cbo_minimum_wage_indexation.html",
+      "archive": "research/empirical134/wage_evidence/cbo_minimum_wage_indexation.html.gz",
+      "sha256": "1bd763934ab0b51ebcd6cc0ea031f2ff0d005ea4987729e9d8fe1a6524c8203b"
+    },
+    {
+      "path": "research/empirical134/wage_evidence/china_urban_unit_wages_2022.html",
+      "archive": "research/empirical134/wage_evidence/china_urban_unit_wages_2022.html.gz",
+      "sha256": "2cccc9a8d3d666422183171826b6f9a6341b2be80e17aa4fbf68894f6e00e166"
+    },
+    {
+      "path": "research/empirical134/wage_evidence/china_urban_unit_wages_2024.html",
+      "archive": "research/empirical134/wage_evidence/china_urban_unit_wages_2024.html.gz",
+      "sha256": "355b462476f9b6b9a9e44d02242cc3a06b4763a550da267fb641e3258685467e"
+    },
+    {
+      "path": "research/empirical134/wage_evidence/eurostat_compensation_hour.json",
+      "archive": "research/empirical134/wage_evidence/eurostat_compensation_hour.json.gz",
+      "sha256": "7680c9402a599f55c883c3c700b664c6d697040219ad68c23a22ccf84359f56d"
+    },
+    {
+      "path": "research/empirical134/wage_evidence/eurostat_gdp_real.json",
+      "archive": "research/empirical134/wage_evidence/eurostat_gdp_real.json.gz",
+      "sha256": "03098ec23879d84bb8d1b743d1dc6234a4e5f9dcb8c2ece7686efc21db50d510"
+    },
+    {
+      "path": "research/empirical134/wage_evidence/eurostat_hicp.json",
+      "archive": "research/empirical134/wage_evidence/eurostat_hicp.json.gz",
+      "sha256": "ea2205a4a23041384ecb273bc56f5a1f5bed84d4cf48a99d4793ea72084e0b73"
+    },
+    {
+      "path": "research/empirical134/wage_evidence/eurostat_hours.json",
+      "archive": "research/empirical134/wage_evidence/eurostat_hours.json.gz",
+      "sha256": "1aef569962352bc2b902e6c1ddfd928144d2dc3e590b491a8313c125273fb0e7"
+    },
+    {
+      "path": "research/empirical134/wage_evidence/eurostat_income_nominal.json",
+      "archive": "research/empirical134/wage_evidence/eurostat_income_nominal.json.gz",
+      "sha256": "96074f8907695ba2db5cb8889de048f2c80f3cf60340e807ce2bacabb9ab9bdc"
+    },
+    {
+      "path": "research/empirical134/wage_evidence/eurostat_observation_coordinates.json",
+      "archive": "research/empirical134/wage_evidence/eurostat_observation_coordinates.json.gz",
+      "sha256": "10cce9d561ae6d44baa02400dd771f713e5e239c63bdd9dc35ca3f32c12e64b3"
+    },
+    {
+      "path": "research/empirical134/wage_evidence/eurostat_productivity.json",
+      "archive": "research/empirical134/wage_evidence/eurostat_productivity.json.gz",
+      "sha256": "857d59f5b1e4addcfa1d50f8abf9cd7b24a4ba63941632fe6e784fe9559410ab"
+    },
+    {
+      "path": "research/empirical134/wage_evidence/eurostat_productivity_metadata.html",
+      "archive": "research/empirical134/wage_evidence/eurostat_productivity_metadata.html.gz",
+      "sha256": "72756a71b556fa3e2e6a0f763e3f236678ccf7c05a0e76d81f3e956373f2dd45"
+    },
+    {
+      "path": "research/empirical134/wage_evidence/reconciliation.csv",
+      "archive": "research/empirical134/wage_evidence/reconciliation.csv.gz",
+      "sha256": "7ce00489f02fe17cfeba9ff336261ef323edb8e216505fef3f395b627027009c"
+    },
+    {
+      "path": "research/empirical134/wage_evidence/romania_wage_reform_official.html",
+      "archive": "research/empirical134/wage_evidence/romania_wage_reform_official.html.gz",
+      "sha256": "a770b8df5d46e29d8984f601cde20ee1190eba3d529f318762654acc57b089c5"
+    },
+    {
+      "path": "research/empirical134/wage_evidence/split_predictions.csv",
+      "archive": "research/empirical134/wage_evidence/split_predictions.csv.gz",
+      "sha256": "dbdb56d4499bc50c51b0576c1f4e261e7bc5b1e87190a71822041f48dc38c115"
+    },
+    {
+      "path": "research/empirical134/business_birth_death_observations.csv",
+      "archive": "research/empirical134/business_birth_death_observations.csv.gz",
+      "sha256": "0b132280416ad7cafe18dffdc6842a7f636de9d87c4f54855b41688ef9521004"
+    },
+    {
+      "path": "research/empirical134/business_size_observations.csv",
+      "archive": "research/empirical134/business_size_observations.csv.gz",
+      "sha256": "d92355a84d3534ca2181b38f97eda3f571e6bdb9fe7c44bf3d2fd8ec3a1fb1e8"
+    },
+    {
+      "path": "research/empirical134/earnings_rank_country_values.csv",
+      "archive": "research/empirical134/earnings_rank_country_values.csv.gz",
+      "sha256": "43673fd5cd7c906022d53ba6441d8bff7a559731572fea6a6463192a25cc29b8"
+    },
+    {
+      "path": "research/empirical134/hfcs_tenure_country_values.csv",
+      "archive": "research/empirical134/hfcs_tenure_country_values.csv.gz",
+      "sha256": "d1c1f10efab23f85bdf4f7617aff0e69023d414bd5ff3f86afe76d52da895f32"
+    },
+    {
+      "path": "research/empirical134/wage_evidence/bls_nonfarm_series.txt",
+      "archive": "research/empirical134/wage_evidence/bls_nonfarm_series.txt.gz",
+      "sha256": "045334d09c62c9f3f4f15b8d9024ac1acde26a2bcac5709f56c102c978a3fc2f"
+    }
+  ]
+}

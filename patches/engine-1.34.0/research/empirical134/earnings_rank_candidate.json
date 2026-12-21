@@ -1,0 +1,2250 @@
+{
+  "createdAt": "2026-12-20T13:57:01.353310+00:00",
+  "sourceFile": "/workspace/scratch/c0ff494fd03f/innovation-empirical/patches/engine-1.34.0/research/empirical134/sources/earnings_hourly.gz",
+  "compressedBytes": 944452,
+  "compressedSha256": "ded4bdeea5a5bac2542f5f0e16c82aeeea83e55c70b73cf513cffef3544dd6ae",
+  "uncompressedSha256": "9534608ef139e81282c7c08dbb87813175ddcb887c20333c72892a1339293885",
+  "dataset": "Structure of earnings survey - hourly earnings",
+  "datasetCode": "EARN_SES_HOURLY",
+  "source": "ESTAT",
+  "updated": "2026-02-09T23:00:00+0100",
+  "selectionURL": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/earn_ses_hourly?lang=en&freq=A&nace_r2=B-S_X_O&isco08=TOTAL&worktime=TOTAL&age=TOTAL&sex=T&time=2022&indic_se=D1_E_EUR&indic_se=MED_E_EUR&indic_se=D9_E_EUR",
+  "retrievalNote": "Official frozen dataset was supplied by the parent task. Its file hash is recorded; no earnings entry was present in the parent source manifest at extraction time, so that entry must be added by the retrieving task before release.",
+  "methodologyURL": "https://ec.europa.eu/eurostat/cache/metadata/en/earn_ses_main_esms.htm",
+  "selection": {
+    "freq": "A",
+    "nace_r2": "B-S_X_O",
+    "isco08": "TOTAL",
+    "worktime": "TOTAL",
+    "age": "TOTAL",
+    "sex": "T",
+    "time": "2022"
+  },
+  "indicators": [
+    "D1_E_EUR",
+    "MED_E_EUR",
+    "D9_E_EUR"
+  ],
+  "quantileZ90": 1.2815515655446004,
+  "formula": "sigma = ln(D9 / D1) / (2 * PhiInverse(0.9)); impliedLognormalEarningsGini = 2 * Phi(sigma / sqrt(2)) - 1 = erf(sigma / 2). The observed median is reported as a log-symmetry diagnostic, not used to fit sigma.",
+  "implementation": "Retain initialIncomeGini for the opening disposable-income distribution. Derive a separate hidden read-only initialEarningsGini for persistent hourly-pay ranks only. When the SES triplet is missing, retain the previous mapping with explicit missingness. The existing wage-floor preparation already preserves the rank target after the opening floor under equal sample weights; actual payroll inequality also depends on employment and hours.",
+  "limitations": [
+    "The source measures gross hourly employee earnings, before employee tax and social contributions, rather than total household income or disposable income.",
+    "SES population covers enterprises with at least 10 employees, NACE B–S excluding O. Small enterprises, agriculture, public administration and self-employed income are outside this selection.",
+    "The published reference month is generally October, with justified country exceptions. Hourly gross earnings equal reference-month gross remuneration divided by hours paid.",
+    "The 2022 cross-section is carried to the 2023 opening economy. No observed 2023 distribution or forecast is implied.",
+    "Two deciles identify a lognormal spread conditional on that distributional assumption. They do not identify the tails, a true population Gini, an individual wage process, or wage persistence.",
+    "A lognormal shape implies median sqrt(D1*D9); discrepancies with the observed median are retained and indicate source shape asymmetry.",
+    "The model represents household groups as pay-rank recipients. Mapping an employee distribution to these groups remains a proxy.",
+    "Observed D9/D1, the implied target Gini, latent wage ranks before the floor, floored ranks and actual funded payroll are different measurements.",
+    "No income–wealth copula or joint housing–mortgage–pay distribution can be inferred from these marginal quantiles.",
+    "No future macro outcome is used in this extraction. Run separate multi-outcome macro, distribution and accounting gates before release."
+  ],
+  "availablePresets": 27,
+  "missingPresetCodes": [
+    "EU27",
+    "USA",
+    "CHN"
+  ],
+  "countries": [
+    {
+      "code": "AUT",
+      "geo": "AT",
+      "name": "Austria",
+      "sourceYear": 2022,
+      "baselineDisposableIncomeGini": 0.284,
+      "observedD1HourlyEUR": 10.68,
+      "observedMedianHourlyEUR": 17.39,
+      "observedD9HourlyEUR": 31.79,
+      "flags": {
+        "D1_E_EUR": "",
+        "MED_E_EUR": "",
+        "D9_E_EUR": ""
+      },
+      "observations": [
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "AT",
+            "indic_se": "D1_E_EUR"
+          },
+          "value": 10.68,
+          "flag": "",
+          "flatIndex": 290
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "AT",
+            "indic_se": "MED_E_EUR"
+          },
+          "value": 17.39,
+          "flag": "",
+          "flatIndex": 202
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "AT",
+            "indic_se": "D9_E_EUR"
+          },
+          "value": 31.79,
+          "flag": "",
+          "flatIndex": 378
+        }
+      ],
+      "status": "derived proxy",
+      "sigmaLogHourlyEarnings": 0.42556966520778733,
+      "impliedLognormalEarningsGini": 0.23652693828574992,
+      "observedD9D1Ratio": 2.9765917602996255,
+      "sigmaFromD1AndMedian": 0.38041582402263174,
+      "sigmaFromMedianAndD9": 0.4707235063929428,
+      "lognormalPredictedMedianGivenDecilesEUR": 18.42599251058135,
+      "observedMedianToLognormalPredictedRatio": 0.943775484007908,
+      "logMedianAsymmetry": -0.05786697586118831
+    },
+    {
+      "code": "BEL",
+      "geo": "BE",
+      "name": "Belgium",
+      "sourceYear": 2022,
+      "baselineDisposableIncomeGini": 0.24600000000000002,
+      "observedD1HourlyEUR": 12.85,
+      "observedMedianHourlyEUR": 23.84,
+      "observedD9HourlyEUR": 44.24,
+      "flags": {
+        "D1_E_EUR": "",
+        "MED_E_EUR": "",
+        "D9_E_EUR": ""
+      },
+      "observations": [
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "BE",
+            "indic_se": "D1_E_EUR"
+          },
+          "value": 12.85,
+          "flag": "",
+          "flatIndex": 271
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "BE",
+            "indic_se": "MED_E_EUR"
+          },
+          "value": 23.84,
+          "flag": "",
+          "flatIndex": 183
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "BE",
+            "indic_se": "D9_E_EUR"
+          },
+          "value": 44.24,
+          "flag": "",
+          "flatIndex": 359
+        }
+      ],
+      "status": "derived proxy",
+      "sigmaLogHourlyEarnings": 0.48233936858696985,
+      "impliedLognormalEarningsGini": 0.2669456808849919,
+      "observedD9D1Ratio": 3.4428015564202337,
+      "sigmaFromD1AndMedian": 0.48224437273680026,
+      "sigmaFromMedianAndD9": 0.48243436443713944,
+      "lognormalPredictedMedianGivenDecilesEUR": 23.84290250787433,
+      "observedMedianToLognormalPredictedRatio": 0.9998782653297612,
+      "logMedianAsymmetry": -0.00012174208050515942
+    },
+    {
+      "code": "BGR",
+      "geo": "BG",
+      "name": "Bulgaria",
+      "sourceYear": 2022,
+      "baselineDisposableIncomeGini": 0.384,
+      "observedD1HourlyEUR": 2.21,
+      "observedMedianHourlyEUR": 4.05,
+      "observedD9HourlyEUR": 9.94,
+      "flags": {
+        "D1_E_EUR": "",
+        "MED_E_EUR": "",
+        "D9_E_EUR": ""
+      },
+      "observations": [
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "BG",
+            "indic_se": "D1_E_EUR"
+          },
+          "value": 2.21,
+          "flag": "",
+          "flatIndex": 272
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "BG",
+            "indic_se": "MED_E_EUR"
+          },
+          "value": 4.05,
+          "flag": "",
+          "flatIndex": 184
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "BG",
+            "indic_se": "D9_E_EUR"
+          },
+          "value": 9.94,
+          "flag": "",
+          "flatIndex": 360
+        }
+      ],
+      "status": "derived proxy",
+      "sigmaLogHourlyEarnings": 0.5866227101442739,
+      "impliedLognormalEarningsGini": 0.3217152650887921,
+      "observedD9D1Ratio": 4.497737556561086,
+      "sigmaFromD1AndMedian": 0.47264923384599145,
+      "sigmaFromMedianAndD9": 0.7005961864425564,
+      "lognormalPredictedMedianGivenDecilesEUR": 4.686939299798963,
+      "observedMedianToLognormalPredictedRatio": 0.864103360624644,
+      "logMedianAsymmetry": -0.1460628869806242
+    },
+    {
+      "code": "HRV",
+      "geo": "HR",
+      "name": "Croatia",
+      "sourceYear": 2022,
+      "baselineDisposableIncomeGini": 0.298,
+      "observedD1HourlyEUR": 4.01,
+      "observedMedianHourlyEUR": 6.82,
+      "observedD9HourlyEUR": 13.34,
+      "flags": {
+        "D1_E_EUR": "",
+        "MED_E_EUR": "",
+        "D9_E_EUR": ""
+      },
+      "observations": [
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "HR",
+            "indic_se": "D1_E_EUR"
+          },
+          "value": 4.01,
+          "flag": "",
+          "flatIndex": 281
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "HR",
+            "indic_se": "MED_E_EUR"
+          },
+          "value": 6.82,
+          "flag": "",
+          "flatIndex": 193
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "HR",
+            "indic_se": "D9_E_EUR"
+          },
+          "value": 13.34,
+          "flag": "",
+          "flatIndex": 369
+        }
+      ],
+      "status": "derived proxy",
+      "sigmaLogHourlyEarnings": 0.46895334978511594,
+      "impliedLognormalEarningsGini": 0.2598087511779898,
+      "observedD9D1Ratio": 3.3266832917705735,
+      "sigmaFromD1AndMedian": 0.4143947421352597,
+      "sigmaFromMedianAndD9": 0.5235119574349723,
+      "lognormalPredictedMedianGivenDecilesEUR": 7.313918238536714,
+      "observedMedianToLognormalPredictedRatio": 0.9324687229979848,
+      "logMedianAsymmetry": -0.06991966904760692
+    },
+    {
+      "code": "CYP",
+      "geo": "CY",
+      "name": "Cyprus",
+      "sourceYear": 2022,
+      "baselineDisposableIncomeGini": 0.301,
+      "observedD1HourlyEUR": 5.37,
+      "observedMedianHourlyEUR": 9.31,
+      "observedD9HourlyEUR": 25.54,
+      "flags": {
+        "D1_E_EUR": "",
+        "MED_E_EUR": "",
+        "D9_E_EUR": ""
+      },
+      "observations": [
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "CY",
+            "indic_se": "D1_E_EUR"
+          },
+          "value": 5.37,
+          "flag": "",
+          "flatIndex": 283
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "CY",
+            "indic_se": "MED_E_EUR"
+          },
+          "value": 9.31,
+          "flag": "",
+          "flatIndex": 195
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "CY",
+            "indic_se": "D9_E_EUR"
+          },
+          "value": 25.54,
+          "flag": "",
+          "flatIndex": 371
+        }
+      ],
+      "status": "derived proxy",
+      "sigmaLogHourlyEarnings": 0.6084101428337528,
+      "impliedLognormalEarningsGini": 0.33295779369936923,
+      "observedD9D1Ratio": 4.756052141527001,
+      "sigmaFromD1AndMedian": 0.4293710823367195,
+      "sigmaFromMedianAndD9": 0.7874492033307862,
+      "lognormalPredictedMedianGivenDecilesEUR": 11.711097301277963,
+      "observedMedianToLognormalPredictedRatio": 0.7949724744396116,
+      "logMedianAsymmetry": -0.22944778827360754
+    },
+    {
+      "code": "CZE",
+      "geo": "CZ",
+      "name": "Czechia",
+      "sourceYear": 2022,
+      "baselineDisposableIncomeGini": 0.237,
+      "observedD1HourlyEUR": 5.11,
+      "observedMedianHourlyEUR": 8.23,
+      "observedD9HourlyEUR": 14.64,
+      "flags": {
+        "D1_E_EUR": "",
+        "MED_E_EUR": "",
+        "D9_E_EUR": ""
+      },
+      "observations": [
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "CZ",
+            "indic_se": "D1_E_EUR"
+          },
+          "value": 5.11,
+          "flag": "",
+          "flatIndex": 273
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "CZ",
+            "indic_se": "MED_E_EUR"
+          },
+          "value": 8.23,
+          "flag": "",
+          "flatIndex": 185
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "CZ",
+            "indic_se": "D9_E_EUR"
+          },
+          "value": 14.64,
+          "flag": "",
+          "flatIndex": 361
+        }
+      ],
+      "status": "derived proxy",
+      "sigmaLogHourlyEarnings": 0.410657726390535,
+      "impliedLognormalEarningsGini": 0.2284735877637118,
+      "observedD9D1Ratio": 2.8649706457925634,
+      "sigmaFromD1AndMedian": 0.37188250811494894,
+      "sigmaFromMedianAndD9": 0.4494329446661209,
+      "lognormalPredictedMedianGivenDecilesEUR": 8.649300549755454,
+      "observedMedianToLognormalPredictedRatio": 0.9515220280133162,
+      "logMedianAsymmetry": -0.049692441685410794
+    },
+    {
+      "code": "DNK",
+      "geo": "DK",
+      "name": "Denmark",
+      "sourceYear": 2022,
+      "baselineDisposableIncomeGini": 0.28600000000000003,
+      "observedD1HourlyEUR": 19.63,
+      "observedMedianHourlyEUR": 29.65,
+      "observedD9HourlyEUR": 48.49,
+      "flags": {
+        "D1_E_EUR": "",
+        "MED_E_EUR": "",
+        "D9_E_EUR": ""
+      },
+      "observations": [
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "DK",
+            "indic_se": "D1_E_EUR"
+          },
+          "value": 19.63,
+          "flag": "",
+          "flatIndex": 274
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "DK",
+            "indic_se": "MED_E_EUR"
+          },
+          "value": 29.65,
+          "flag": "",
+          "flatIndex": 186
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "DK",
+            "indic_se": "D9_E_EUR"
+          },
+          "value": 48.49,
+          "flag": "",
+          "flatIndex": 362
+        }
+      ],
+      "status": "derived proxy",
+      "sigmaLogHourlyEarnings": 0.35281396673438037,
+      "impliedLognormalEarningsGini": 0.19700828485063196,
+      "observedD9D1Ratio": 2.470198675496689,
+      "sigmaFromD1AndMedian": 0.3217998621695042,
+      "sigmaFromMedianAndD9": 0.3838280712992564,
+      "lognormalPredictedMedianGivenDecilesEUR": 30.852207376458495,
+      "observedMedianToLognormalPredictedRatio": 0.9610333431968362,
+      "logMedianAsymmetry": -0.03974617425908089
+    },
+    {
+      "code": "EST",
+      "geo": "EE",
+      "name": "Estonia",
+      "sourceYear": 2022,
+      "baselineDisposableIncomeGini": 0.308,
+      "observedD1HourlyEUR": 5.05,
+      "observedMedianHourlyEUR": 9.38,
+      "observedD9HourlyEUR": 17.68,
+      "flags": {
+        "D1_E_EUR": "",
+        "MED_E_EUR": "",
+        "D9_E_EUR": ""
+      },
+      "observations": [
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "EE",
+            "indic_se": "D1_E_EUR"
+          },
+          "value": 5.05,
+          "flag": "",
+          "flatIndex": 276
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "EE",
+            "indic_se": "MED_E_EUR"
+          },
+          "value": 9.38,
+          "flag": "",
+          "flatIndex": 188
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "EE",
+            "indic_se": "D9_E_EUR"
+          },
+          "value": 17.68,
+          "flag": "",
+          "flatIndex": 364
+        }
+      ],
+      "status": "derived proxy",
+      "sigmaLogHourlyEarnings": 0.48887842191107705,
+      "impliedLognormalEarningsGini": 0.2704237339558531,
+      "observedD9D1Ratio": 3.500990099009901,
+      "sigmaFromD1AndMedian": 0.48315771005885133,
+      "sigmaFromMedianAndD9": 0.49459913376330283,
+      "lognormalPredictedMedianGivenDecilesEUR": 9.44902111332174,
+      "observedMedianToLognormalPredictedRatio": 0.9926954218332279,
+      "logMedianAsymmetry": -0.007331387230249545
+    },
+    {
+      "code": "FIN",
+      "geo": "FI",
+      "name": "Finland",
+      "sourceYear": 2022,
+      "baselineDisposableIncomeGini": 0.261,
+      "observedD1HourlyEUR": 13.59,
+      "observedMedianHourlyEUR": 19.33,
+      "observedD9HourlyEUR": 33.2,
+      "flags": {
+        "D1_E_EUR": "",
+        "MED_E_EUR": "",
+        "D9_E_EUR": ""
+      },
+      "observations": [
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "FI",
+            "indic_se": "D1_E_EUR"
+          },
+          "value": 13.59,
+          "flag": "",
+          "flatIndex": 296
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "FI",
+            "indic_se": "MED_E_EUR"
+          },
+          "value": 19.33,
+          "flag": "",
+          "flatIndex": 208
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "FI",
+            "indic_se": "D9_E_EUR"
+          },
+          "value": 33.2,
+          "flag": "",
+          "flatIndex": 384
+        }
+      ],
+      "status": "derived proxy",
+      "sigmaLogHourlyEarnings": 0.34848993664168915,
+      "impliedLognormalEarningsGini": 0.1946425626326665,
+      "observedD9D1Ratio": 2.4429727740986023,
+      "sigmaFromD1AndMedian": 0.2749199287251977,
+      "sigmaFromMedianAndD9": 0.4220599445581805,
+      "lognormalPredictedMedianGivenDecilesEUR": 21.24118640754325,
+      "observedMedianToLognormalPredictedRatio": 0.9100244981200982,
+      "logMedianAsymmetry": -0.09428375882250829
+    },
+    {
+      "code": "FRA",
+      "geo": "FR",
+      "name": "France",
+      "sourceYear": 2022,
+      "baselineDisposableIncomeGini": 0.3,
+      "observedD1HourlyEUR": 10.84,
+      "observedMedianHourlyEUR": 16.46,
+      "observedD9HourlyEUR": 31.95,
+      "flags": {
+        "D1_E_EUR": "",
+        "MED_E_EUR": "",
+        "D9_E_EUR": ""
+      },
+      "observations": [
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "FR",
+            "indic_se": "D1_E_EUR"
+          },
+          "value": 10.84,
+          "flag": "",
+          "flatIndex": 280
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "FR",
+            "indic_se": "MED_E_EUR"
+          },
+          "value": 16.46,
+          "flag": "",
+          "flatIndex": 192
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "FR",
+            "indic_se": "D9_E_EUR"
+          },
+          "value": 31.95,
+          "flag": "",
+          "flatIndex": 368
+        }
+      ],
+      "status": "derived proxy",
+      "sigmaLogHourlyEarnings": 0.4217267622597373,
+      "impliedLognormalEarningsGini": 0.23445394544097706,
+      "observedD9D1Ratio": 2.947416974169742,
+      "sigmaFromD1AndMedian": 0.3259253942387598,
+      "sigmaFromMedianAndD9": 0.5175281302807149,
+      "lognormalPredictedMedianGivenDecilesEUR": 18.61015851625128,
+      "observedMedianToLognormalPredictedRatio": 0.8844631809893689,
+      "logMedianAsymmetry": -0.1227743931685982
+    },
+    {
+      "code": "DEU",
+      "geo": "DE",
+      "name": "Germany",
+      "sourceYear": 2022,
+      "baselineDisposableIncomeGini": 0.295,
+      "observedD1HourlyEUR": 10.47,
+      "observedMedianHourlyEUR": 18.94,
+      "observedD9HourlyEUR": 36.92,
+      "flags": {
+        "D1_E_EUR": "",
+        "MED_E_EUR": "",
+        "D9_E_EUR": ""
+      },
+      "observations": [
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "DE",
+            "indic_se": "D1_E_EUR"
+          },
+          "value": 10.47,
+          "flag": "",
+          "flatIndex": 275
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "DE",
+            "indic_se": "MED_E_EUR"
+          },
+          "value": 18.94,
+          "flag": "",
+          "flatIndex": 187
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "DE",
+            "indic_se": "D9_E_EUR"
+          },
+          "value": 36.92,
+          "flag": "",
+          "flatIndex": 363
+        }
+      ],
+      "status": "derived proxy",
+      "sigmaLogHourlyEarnings": 0.4916850084829253,
+      "impliedLognormalEarningsGini": 0.2719148276512715,
+      "observedD9D1Ratio": 3.5262655205348614,
+      "sigmaFromD1AndMedian": 0.4625346952961586,
+      "sigmaFromMedianAndD9": 0.5208353216696919,
+      "lognormalPredictedMedianGivenDecilesEUR": 19.66093588820227,
+      "observedMedianToLognormalPredictedRatio": 0.9633315579532064,
+      "logMedianAsymmetry": -0.03735762950061626
+    },
+    {
+      "code": "GRC",
+      "geo": "EL",
+      "name": "Greece",
+      "sourceYear": 2022,
+      "baselineDisposableIncomeGini": 0.318,
+      "observedD1HourlyEUR": 5,
+      "observedMedianHourlyEUR": 8,
+      "observedD9HourlyEUR": 15,
+      "flags": {
+        "D1_E_EUR": "",
+        "MED_E_EUR": "",
+        "D9_E_EUR": ""
+      },
+      "observations": [
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "EL",
+            "indic_se": "D1_E_EUR"
+          },
+          "value": 5,
+          "flag": "",
+          "flatIndex": 278
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "EL",
+            "indic_se": "MED_E_EUR"
+          },
+          "value": 8,
+          "flag": "",
+          "flatIndex": 190
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "EL",
+            "indic_se": "D9_E_EUR"
+          },
+          "value": 15,
+          "flag": "",
+          "flatIndex": 366
+        }
+      ],
+      "status": "derived proxy",
+      "sigmaLogHourlyEarnings": 0.4286258618868957,
+      "impliedLognormalEarningsGini": 0.23817434602093931,
+      "observedD9D1Ratio": 3.0,
+      "sigmaFromD1AndMedian": 0.36674578056951285,
+      "sigmaFromMedianAndD9": 0.4905059432042786,
+      "lognormalPredictedMedianGivenDecilesEUR": 8.660254037844387,
+      "observedMedianToLognormalPredictedRatio": 0.9237604307034011,
+      "logMedianAsymmetry": -0.07930251508831945
+    },
+    {
+      "code": "HUN",
+      "geo": "HU",
+      "name": "Hungary",
+      "sourceYear": 2022,
+      "baselineDisposableIncomeGini": 0.28,
+      "observedD1HourlyEUR": 3.24,
+      "observedMedianHourlyEUR": 5.73,
+      "observedD9HourlyEUR": 12.02,
+      "flags": {
+        "D1_E_EUR": "",
+        "MED_E_EUR": "",
+        "D9_E_EUR": ""
+      },
+      "observations": [
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "HU",
+            "indic_se": "D1_E_EUR"
+          },
+          "value": 3.24,
+          "flag": "",
+          "flatIndex": 287
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "HU",
+            "indic_se": "MED_E_EUR"
+          },
+          "value": 5.73,
+          "flag": "",
+          "flatIndex": 199
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "HU",
+            "indic_se": "D9_E_EUR"
+          },
+          "value": 12.02,
+          "flag": "",
+          "flatIndex": 375
+        }
+      ],
+      "status": "derived proxy",
+      "sigmaLogHourlyEarnings": 0.5114888212655374,
+      "impliedLognormalEarningsGini": 0.2824067434839046,
+      "observedD9D1Ratio": 3.709876543209876,
+      "sigmaFromD1AndMedian": 0.4448843232305881,
+      "sigmaFromMedianAndD9": 0.5780933193004867,
+      "lognormalPredictedMedianGivenDecilesEUR": 6.240576896409498,
+      "observedMedianToLognormalPredictedRatio": 0.9181843433892696,
+      "logMedianAsymmetry": -0.08535709872900148
+    },
+    {
+      "code": "IRL",
+      "geo": "IE",
+      "name": "Ireland",
+      "sourceYear": 2022,
+      "baselineDisposableIncomeGini": 0.264,
+      "observedD1HourlyEUR": 11.82,
+      "observedMedianHourlyEUR": 20.11,
+      "observedD9HourlyEUR": 49.23,
+      "flags": {
+        "D1_E_EUR": "",
+        "MED_E_EUR": "",
+        "D9_E_EUR": ""
+      },
+      "observations": [
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "IE",
+            "indic_se": "D1_E_EUR"
+          },
+          "value": 11.82,
+          "flag": "",
+          "flatIndex": 277
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "IE",
+            "indic_se": "MED_E_EUR"
+          },
+          "value": 20.11,
+          "flag": "",
+          "flatIndex": 189
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "IE",
+            "indic_se": "D9_E_EUR"
+          },
+          "value": 49.23,
+          "flag": "",
+          "flatIndex": 365
+        }
+      ],
+      "status": "derived proxy",
+      "sigmaLogHourlyEarnings": 0.5566339350480489,
+      "impliedLognormalEarningsGini": 0.3061233456453982,
+      "observedD9D1Ratio": 4.16497461928934,
+      "sigmaFromD1AndMedian": 0.41467250018985985,
+      "sigmaFromMedianAndD9": 0.698595369906238,
+      "lognormalPredictedMedianGivenDecilesEUR": 24.122574489469404,
+      "observedMedianToLognormalPredictedRatio": 0.8336589450176193,
+      "logMedianAsymmetry": -0.1819308990894701
+    },
+    {
+      "code": "ITA",
+      "geo": "IT",
+      "name": "Italy",
+      "sourceYear": 2022,
+      "baselineDisposableIncomeGini": 0.322,
+      "observedD1HourlyEUR": 8.72,
+      "observedMedianHourlyEUR": 12.89,
+      "observedD9HourlyEUR": 26.39,
+      "flags": {
+        "D1_E_EUR": "",
+        "MED_E_EUR": "",
+        "D9_E_EUR": ""
+      },
+      "observations": [
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "IT",
+            "indic_se": "D1_E_EUR"
+          },
+          "value": 8.72,
+          "flag": "",
+          "flatIndex": 282
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "IT",
+            "indic_se": "MED_E_EUR"
+          },
+          "value": 12.89,
+          "flag": "",
+          "flatIndex": 194
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "IT",
+            "indic_se": "D9_E_EUR"
+          },
+          "value": 26.39,
+          "flag": "",
+          "flatIndex": 370
+        }
+      ],
+      "status": "derived proxy",
+      "sigmaLogHourlyEarnings": 0.4320411064082954,
+      "impliedLognormalEarningsGini": 0.24001401785067428,
+      "observedD9D1Ratio": 3.0263761467889907,
+      "sigmaFromD1AndMedian": 0.30496828183743185,
+      "sigmaFromMedianAndD9": 0.5591139309791588,
+      "lognormalPredictedMedianGivenDecilesEUR": 15.169733023359377,
+      "observedMedianToLognormalPredictedRatio": 0.849718316080521,
+      "logMedianAsymmetry": -0.16285037726696452
+    },
+    {
+      "code": "LVA",
+      "geo": "LV",
+      "name": "Latvia",
+      "sourceYear": 2022,
+      "baselineDisposableIncomeGini": 0.342,
+      "observedD1HourlyEUR": 3.65,
+      "observedMedianHourlyEUR": 7.15,
+      "observedD9HourlyEUR": 15.57,
+      "flags": {
+        "D1_E_EUR": "",
+        "MED_E_EUR": "",
+        "D9_E_EUR": ""
+      },
+      "observations": [
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "LV",
+            "indic_se": "D1_E_EUR"
+          },
+          "value": 3.65,
+          "flag": "",
+          "flatIndex": 284
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "LV",
+            "indic_se": "MED_E_EUR"
+          },
+          "value": 7.15,
+          "flag": "",
+          "flatIndex": 196
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "LV",
+            "indic_se": "D9_E_EUR"
+          },
+          "value": 15.57,
+          "flag": "",
+          "flatIndex": 372
+        }
+      ],
+      "status": "derived proxy",
+      "sigmaLogHourlyEarnings": 0.5659619391261328,
+      "impliedLognormalEarningsGini": 0.3109874896631647,
+      "observedD9D1Ratio": 4.265753424657534,
+      "sigmaFromD1AndMedian": 0.5246649508213769,
+      "sigmaFromMedianAndD9": 0.607258927430889,
+      "lognormalPredictedMedianGivenDecilesEUR": 7.538600665906107,
+      "observedMedianToLognormalPredictedRatio": 0.9484518834292971,
+      "logMedianAsymmetry": -0.0529242200142372
+    },
+    {
+      "code": "LTU",
+      "geo": "LT",
+      "name": "Lithuania",
+      "sourceYear": 2022,
+      "baselineDisposableIncomeGini": 0.353,
+      "observedD1HourlyEUR": 5,
+      "observedMedianHourlyEUR": 8.82,
+      "observedD9HourlyEUR": 18.05,
+      "flags": {
+        "D1_E_EUR": "",
+        "MED_E_EUR": "",
+        "D9_E_EUR": ""
+      },
+      "observations": [
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "LT",
+            "indic_se": "D1_E_EUR"
+          },
+          "value": 5,
+          "flag": "",
+          "flatIndex": 285
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "LT",
+            "indic_se": "MED_E_EUR"
+          },
+          "value": 8.82,
+          "flag": "",
+          "flatIndex": 197
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "LT",
+            "indic_se": "D9_E_EUR"
+          },
+          "value": 18.05,
+          "flag": "",
+          "flatIndex": 373
+        }
+      ],
+      "status": "derived proxy",
+      "sigmaLogHourlyEarnings": 0.5008412485529886,
+      "impliedLognormalEarningsGini": 0.27677221093578314,
+      "observedD9D1Ratio": 3.6100000000000003,
+      "sigmaFromD1AndMedian": 0.44288811534743244,
+      "sigmaFromMedianAndD9": 0.5587943817585447,
+      "lognormalPredictedMedianGivenDecilesEUR": 9.5,
+      "observedMedianToLognormalPredictedRatio": 0.9284210526315789,
+      "logMedianAsymmetry": -0.07426992858779524
+    },
+    {
+      "code": "LUX",
+      "geo": "LU",
+      "name": "Luxembourg",
+      "sourceYear": 2022,
+      "baselineDisposableIncomeGini": 0.301,
+      "observedD1HourlyEUR": 14.71,
+      "observedMedianHourlyEUR": 23.83,
+      "observedD9HourlyEUR": 53.78,
+      "flags": {
+        "D1_E_EUR": "",
+        "MED_E_EUR": "",
+        "D9_E_EUR": ""
+      },
+      "observations": [
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "LU",
+            "indic_se": "D1_E_EUR"
+          },
+          "value": 14.71,
+          "flag": "",
+          "flatIndex": 286
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "LU",
+            "indic_se": "MED_E_EUR"
+          },
+          "value": 23.83,
+          "flag": "",
+          "flatIndex": 198
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "LU",
+            "indic_se": "D9_E_EUR"
+          },
+          "value": 53.78,
+          "flag": "",
+          "flatIndex": 374
+        }
+      ],
+      "status": "derived proxy",
+      "sigmaLogHourlyEarnings": 0.5057830488765676,
+      "impliedLognormalEarningsGini": 0.27938922379106845,
+      "observedD9D1Ratio": 3.656016315431679,
+      "sigmaFromD1AndMedian": 0.37643257553378207,
+      "sigmaFromMedianAndD9": 0.635133522219353,
+      "lognormalPredictedMedianGivenDecilesEUR": 28.126567511873894,
+      "observedMedianToLognormalPredictedRatio": 0.8472416689288496,
+      "logMedianAsymmetry": -0.16576930161638173
+    },
+    {
+      "code": "MLT",
+      "geo": "MT",
+      "name": "Malta",
+      "sourceYear": 2022,
+      "baselineDisposableIncomeGini": 0.313,
+      "observedD1HourlyEUR": 5.97,
+      "observedMedianHourlyEUR": 10.31,
+      "observedD9HourlyEUR": 19.73,
+      "flags": {
+        "D1_E_EUR": "",
+        "MED_E_EUR": "",
+        "D9_E_EUR": ""
+      },
+      "observations": [
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "MT",
+            "indic_se": "D1_E_EUR"
+          },
+          "value": 5.97,
+          "flag": "",
+          "flatIndex": 288
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "MT",
+            "indic_se": "MED_E_EUR"
+          },
+          "value": 10.31,
+          "flag": "",
+          "flatIndex": 200
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "MT",
+            "indic_se": "D9_E_EUR"
+          },
+          "value": 19.73,
+          "flag": "",
+          "flatIndex": 376
+        }
+      ],
+      "status": "derived proxy",
+      "sigmaLogHourlyEarnings": 0.4663852102283634,
+      "impliedLognormalEarningsGini": 0.25843693159042436,
+      "observedD9D1Ratio": 3.304857621440536,
+      "sigmaFromD1AndMedian": 0.4263327245768507,
+      "sigmaFromMedianAndD9": 0.5064376958798761,
+      "lognormalPredictedMedianGivenDecilesEUR": 10.853022620450028,
+      "observedMedianToLognormalPredictedRatio": 0.9499657708787204,
+      "logMedianAsymmetry": -0.05132932569064871
+    },
+    {
+      "code": "NLD",
+      "geo": "NL",
+      "name": "Netherlands",
+      "sourceYear": 2022,
+      "baselineDisposableIncomeGini": 0.259,
+      "observedD1HourlyEUR": 10.89,
+      "observedMedianHourlyEUR": 18.78,
+      "observedD9HourlyEUR": 33.42,
+      "flags": {
+        "D1_E_EUR": "",
+        "MED_E_EUR": "",
+        "D9_E_EUR": ""
+      },
+      "observations": [
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "NL",
+            "indic_se": "D1_E_EUR"
+          },
+          "value": 10.89,
+          "flag": "",
+          "flatIndex": 289
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "NL",
+            "indic_se": "MED_E_EUR"
+          },
+          "value": 18.78,
+          "flag": "",
+          "flatIndex": 201
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "NL",
+            "indic_se": "D9_E_EUR"
+          },
+          "value": 33.42,
+          "flag": "",
+          "flatIndex": 377
+        }
+      ],
+      "status": "derived proxy",
+      "sigmaLogHourlyEarnings": 0.43748125958001294,
+      "impliedLognormalEarningsGini": 0.24294163078926329,
+      "observedD9D1Ratio": 3.068870523415978,
+      "sigmaFromD1AndMedian": 0.4252248223844744,
+      "sigmaFromMedianAndD9": 0.4497376967755515,
+      "lognormalPredictedMedianGivenDecilesEUR": 19.077311131288916,
+      "observedMedianToLognormalPredictedRatio": 0.9844154593253296,
+      "logMedianAsymmetry": -0.015707256275941432
+    },
+    {
+      "code": "POL",
+      "geo": "PL",
+      "name": "Poland",
+      "sourceYear": 2022,
+      "baselineDisposableIncomeGini": 0.26,
+      "observedD1HourlyEUR": 4.06,
+      "observedMedianHourlyEUR": 6.9,
+      "observedD9HourlyEUR": 14.61,
+      "flags": {
+        "D1_E_EUR": "",
+        "MED_E_EUR": "",
+        "D9_E_EUR": ""
+      },
+      "observations": [
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "PL",
+            "indic_se": "D1_E_EUR"
+          },
+          "value": 4.06,
+          "flag": "",
+          "flatIndex": 291
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "PL",
+            "indic_se": "MED_E_EUR"
+          },
+          "value": 6.9,
+          "flag": "",
+          "flatIndex": 203
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "PL",
+            "indic_se": "D9_E_EUR"
+          },
+          "value": 14.61,
+          "flag": "",
+          "flatIndex": 379
+        }
+      ],
+      "status": "derived proxy",
+      "sigmaLogHourlyEarnings": 0.4995988013969627,
+      "impliedLognormalEarningsGini": 0.2761137414130168,
+      "observedD9D1Ratio": 3.598522167487685,
+      "sigmaFromD1AndMedian": 0.41382528198481283,
+      "sigmaFromMedianAndD9": 0.5853723208091127,
+      "lognormalPredictedMedianGivenDecilesEUR": 7.701727079038831,
+      "observedMedianToLognormalPredictedRatio": 0.8959029486748724,
+      "logMedianAsymmetry": -0.1099231880849109
+    },
+    {
+      "code": "PRT",
+      "geo": "PT",
+      "name": "Portugal",
+      "sourceYear": 2022,
+      "baselineDisposableIncomeGini": 0.319,
+      "observedD1HourlyEUR": 4.71,
+      "observedMedianHourlyEUR": 6.23,
+      "observedD9HourlyEUR": 15.75,
+      "flags": {
+        "D1_E_EUR": "",
+        "MED_E_EUR": "",
+        "D9_E_EUR": ""
+      },
+      "observations": [
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "PT",
+            "indic_se": "D1_E_EUR"
+          },
+          "value": 4.71,
+          "flag": "",
+          "flatIndex": 292
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "PT",
+            "indic_se": "MED_E_EUR"
+          },
+          "value": 6.23,
+          "flag": "",
+          "flatIndex": 204
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "PT",
+            "indic_se": "D9_E_EUR"
+          },
+          "value": 15.75,
+          "flag": "",
+          "flatIndex": 380
+        }
+      ],
+      "status": "derived proxy",
+      "sigmaLogHourlyEarnings": 0.4709730336642098,
+      "impliedLognormalEarningsGini": 0.260887023043188,
+      "observedD9D1Ratio": 3.343949044585987,
+      "sigmaFromD1AndMedian": 0.2182420374572917,
+      "sigmaFromMedianAndD9": 0.7237040298711279,
+      "lognormalPredictedMedianGivenDecilesEUR": 8.612926331973355,
+      "observedMedianToLognormalPredictedRatio": 0.7233313928243724,
+      "logMedianAsymmetry": -0.3238878038506224
+    },
+    {
+      "code": "ROU",
+      "geo": "RO",
+      "name": "Romania",
+      "sourceYear": 2022,
+      "baselineDisposableIncomeGini": 0.28,
+      "observedD1HourlyEUR": 3.24,
+      "observedMedianHourlyEUR": 5.55,
+      "observedD9HourlyEUR": 13.18,
+      "flags": {
+        "D1_E_EUR": "",
+        "MED_E_EUR": "",
+        "D9_E_EUR": ""
+      },
+      "observations": [
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "RO",
+            "indic_se": "D1_E_EUR"
+          },
+          "value": 3.24,
+          "flag": "",
+          "flatIndex": 293
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "RO",
+            "indic_se": "MED_E_EUR"
+          },
+          "value": 5.55,
+          "flag": "",
+          "flatIndex": 205
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "RO",
+            "indic_se": "D9_E_EUR"
+          },
+          "value": 13.18,
+          "flag": "",
+          "flatIndex": 381
+        }
+      ],
+      "status": "derived proxy",
+      "sigmaLogHourlyEarnings": 0.5474329855287011,
+      "impliedLognormalEarningsGini": 0.3013130669938773,
+      "observedD9D1Ratio": 4.067901234567901,
+      "sigmaFromD1AndMedian": 0.4199788853017275,
+      "sigmaFromMedianAndD9": 0.6748870857556748,
+      "lognormalPredictedMedianGivenDecilesEUR": 6.534768549841686,
+      "observedMedianToLognormalPredictedRatio": 0.8493032243864944,
+      "logMedianAsymmetry": -0.16333900168095655
+    },
+    {
+      "code": "SVK",
+      "geo": "SK",
+      "name": "Slovakia",
+      "sourceYear": 2022,
+      "baselineDisposableIncomeGini": 0.217,
+      "observedD1HourlyEUR": 4.83,
+      "observedMedianHourlyEUR": 7.72,
+      "observedD9HourlyEUR": 14.12,
+      "flags": {
+        "D1_E_EUR": "",
+        "MED_E_EUR": "",
+        "D9_E_EUR": ""
+      },
+      "observations": [
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "SK",
+            "indic_se": "D1_E_EUR"
+          },
+          "value": 4.83,
+          "flag": "",
+          "flatIndex": 295
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "SK",
+            "indic_se": "MED_E_EUR"
+          },
+          "value": 7.72,
+          "flag": "",
+          "flatIndex": 207
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "SK",
+            "indic_se": "D9_E_EUR"
+          },
+          "value": 14.12,
+          "flag": "",
+          "flatIndex": 383
+        }
+      ],
+      "status": "derived proxy",
+      "sigmaLogHourlyEarnings": 0.4185339838216916,
+      "impliedLognormalEarningsGini": 0.23273037323290133,
+      "observedD9D1Ratio": 2.923395445134575,
+      "sigmaFromD1AndMedian": 0.36593759391407216,
+      "sigmaFromMedianAndD9": 0.47113037372931105,
+      "lognormalPredictedMedianGivenDecilesEUR": 8.258304910815536,
+      "observedMedianToLognormalPredictedRatio": 0.9348165372157012,
+      "logMedianAsymmetry": -0.06740498582810388
+    },
+    {
+      "code": "SVN",
+      "geo": "SI",
+      "name": "Slovenia",
+      "sourceYear": 2022,
+      "baselineDisposableIncomeGini": 0.23800000000000002,
+      "observedD1HourlyEUR": 7.03,
+      "observedMedianHourlyEUR": 10.47,
+      "observedD9HourlyEUR": 19.84,
+      "flags": {
+        "D1_E_EUR": "",
+        "MED_E_EUR": "",
+        "D9_E_EUR": ""
+      },
+      "observations": [
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "SI",
+            "indic_se": "D1_E_EUR"
+          },
+          "value": 7.03,
+          "flag": "",
+          "flatIndex": 294
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "SI",
+            "indic_se": "MED_E_EUR"
+          },
+          "value": 10.47,
+          "flag": "",
+          "flatIndex": 206
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "SI",
+            "indic_se": "D9_E_EUR"
+          },
+          "value": 19.84,
+          "flag": "",
+          "flatIndex": 382
+        }
+      ],
+      "status": "derived proxy",
+      "sigmaLogHourlyEarnings": 0.404788002265542,
+      "impliedLognormalEarningsGini": 0.22529676187305714,
+      "observedD9D1Ratio": 2.8221906116642956,
+      "sigmaFromD1AndMedian": 0.3108164585563135,
+      "sigmaFromMedianAndD9": 0.4987595459747705,
+      "lognormalPredictedMedianGivenDecilesEUR": 11.809961896636246,
+      "observedMedianToLognormalPredictedRatio": 0.8865396934923306,
+      "logMedianAsymmetry": -0.12042937895720451
+    },
+    {
+      "code": "ESP",
+      "geo": "ES",
+      "name": "Spain",
+      "sourceYear": 2022,
+      "baselineDisposableIncomeGini": 0.312,
+      "observedD1HourlyEUR": 7.05,
+      "observedMedianHourlyEUR": 11.01,
+      "observedD9HourlyEUR": 22.9,
+      "flags": {
+        "D1_E_EUR": "",
+        "MED_E_EUR": "",
+        "D9_E_EUR": ""
+      },
+      "observations": [
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "ES",
+            "indic_se": "D1_E_EUR"
+          },
+          "value": 7.05,
+          "flag": "",
+          "flatIndex": 279
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "ES",
+            "indic_se": "MED_E_EUR"
+          },
+          "value": 11.01,
+          "flag": "",
+          "flatIndex": 191
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "ES",
+            "indic_se": "D9_E_EUR"
+          },
+          "value": 22.9,
+          "flag": "",
+          "flatIndex": 367
+        }
+      ],
+      "status": "derived proxy",
+      "sigmaLogHourlyEarnings": 0.4596417832143081,
+      "impliedLognormalEarningsGini": 0.254830902862398,
+      "observedD9D1Ratio": 3.24822695035461,
+      "sigmaFromD1AndMedian": 0.3478411215712392,
+      "sigmaFromMedianAndD9": 0.5714424448573768,
+      "lognormalPredictedMedianGivenDecilesEUR": 12.70610089681331,
+      "observedMedianToLognormalPredictedRatio": 0.8665128735725142,
+      "logMedianAsymmetry": -0.143278312957597
+    },
+    {
+      "code": "SWE",
+      "geo": "SE",
+      "name": "Sweden",
+      "sourceYear": 2022,
+      "baselineDisposableIncomeGini": 0.276,
+      "observedD1HourlyEUR": 14.17,
+      "observedMedianHourlyEUR": 19.29,
+      "observedD9HourlyEUR": 30.71,
+      "flags": {
+        "D1_E_EUR": "",
+        "MED_E_EUR": "",
+        "D9_E_EUR": ""
+      },
+      "observations": [
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "SE",
+            "indic_se": "D1_E_EUR"
+          },
+          "value": 14.17,
+          "flag": "",
+          "flatIndex": 297
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "SE",
+            "indic_se": "MED_E_EUR"
+          },
+          "value": 19.29,
+          "flag": "",
+          "flatIndex": 209
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "SE",
+            "indic_se": "D9_E_EUR"
+          },
+          "value": 30.71,
+          "flag": "",
+          "flatIndex": 385
+        }
+      ],
+      "status": "derived proxy",
+      "sigmaLogHourlyEarnings": 0.3017675220978941,
+      "impliedLognormalEarningsGini": 0.16897087263031435,
+      "observedD9D1Ratio": 2.167254763585039,
+      "sigmaFromD1AndMedian": 0.24069243993624825,
+      "sigmaFromMedianAndD9": 0.36284260425953996,
+      "lognormalPredictedMedianGivenDecilesEUR": 20.860505746505766,
+      "observedMedianToLognormalPredictedRatio": 0.9247139179850021,
+      "logMedianAsymmetry": -0.07827086716002249
+    },
+    {
+      "code": "EU27",
+      "geo": "EU27_2020",
+      "name": "European Union (EU27)",
+      "sourceYear": 2022,
+      "baselineDisposableIncomeGini": 0.294,
+      "observedD1HourlyEUR": null,
+      "observedMedianHourlyEUR": null,
+      "observedD9HourlyEUR": null,
+      "flags": {
+        "D1_E_EUR": "",
+        "MED_E_EUR": "",
+        "D9_E_EUR": ""
+      },
+      "observations": [
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "EU27_2020",
+            "indic_se": "D1_E_EUR"
+          },
+          "value": null,
+          "flag": "",
+          "flatIndex": 264
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "EU27_2020",
+            "indic_se": "MED_E_EUR"
+          },
+          "value": null,
+          "flag": "",
+          "flatIndex": 176
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "EU27_2020",
+            "indic_se": "D9_E_EUR"
+          },
+          "value": null,
+          "flag": "",
+          "flatIndex": 352
+        }
+      ],
+      "status": "unavailable",
+      "reason": "No usable source quantile triplet for this preset. Retain the current earnings mapping as a labelled fallback; do not impute another country."
+    },
+    {
+      "code": "USA",
+      "geo": "US",
+      "name": "United States",
+      "sourceYear": 2022,
+      "baselineDisposableIncomeGini": 0.3944025,
+      "observedD1HourlyEUR": null,
+      "observedMedianHourlyEUR": null,
+      "observedD9HourlyEUR": null,
+      "flags": {
+        "D1_E_EUR": null,
+        "MED_E_EUR": null,
+        "D9_E_EUR": null
+      },
+      "observations": [
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "US",
+            "indic_se": "D1_E_EUR"
+          },
+          "value": null,
+          "flag": null,
+          "flatIndex": null
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "US",
+            "indic_se": "MED_E_EUR"
+          },
+          "value": null,
+          "flag": null,
+          "flatIndex": null
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "US",
+            "indic_se": "D9_E_EUR"
+          },
+          "value": null,
+          "flag": null,
+          "flatIndex": null
+        }
+      ],
+      "status": "unavailable",
+      "reason": "No usable source quantile triplet for this preset. Retain the current earnings mapping as a labelled fallback; do not impute another country."
+    },
+    {
+      "code": "CHN",
+      "geo": "CN",
+      "name": "China",
+      "sourceYear": 2022,
+      "baselineDisposableIncomeGini": 0.465,
+      "observedD1HourlyEUR": null,
+      "observedMedianHourlyEUR": null,
+      "observedD9HourlyEUR": null,
+      "flags": {
+        "D1_E_EUR": null,
+        "MED_E_EUR": null,
+        "D9_E_EUR": null
+      },
+      "observations": [
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "CN",
+            "indic_se": "D1_E_EUR"
+          },
+          "value": null,
+          "flag": null,
+          "flatIndex": null
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "CN",
+            "indic_se": "MED_E_EUR"
+          },
+          "value": null,
+          "flag": null,
+          "flatIndex": null
+        },
+        {
+          "selection": {
+            "freq": "A",
+            "nace_r2": "B-S_X_O",
+            "isco08": "TOTAL",
+            "worktime": "TOTAL",
+            "age": "TOTAL",
+            "sex": "T",
+            "time": "2022",
+            "geo": "CN",
+            "indic_se": "D9_E_EUR"
+          },
+          "value": null,
+          "flag": null,
+          "flatIndex": null
+        }
+      ],
+      "status": "unavailable",
+      "reason": "No usable source quantile triplet for this preset. Retain the current earnings mapping as a labelled fallback; do not impute another country."
+    }
+  ]
+}

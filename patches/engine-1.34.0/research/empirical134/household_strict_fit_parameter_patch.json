@@ -1,0 +1,62 @@
+{
+  "AUT": {
+    "ownerOccupancy": 48.2,
+    "mortgagedOwnerShare": 14,
+    "initialHousingConcentration": 1.0879275169168152
+  },
+  "BEL": {
+    "ownerOccupancy": 66.7,
+    "mortgagedOwnerShare": 33.9,
+    "initialHousingConcentration": 0.5249459997228205
+  },
+  "CYP": {
+    "ownerOccupancy": 73.5,
+    "mortgagedOwnerShare": 25.3,
+    "initialHousingConcentration": 0.11599118738700986
+  },
+  "CZE": {
+    "ownerOccupancy": 73.3,
+    "mortgagedOwnerShare": 11.3,
+    "initialHousingConcentration": 0.8189664248230739
+  },
+  "FIN": {
+    "ownerOccupancy": 64,
+    "mortgagedOwnerShare": 29.5,
+    "initialHousingConcentration": 2.1167932283511357
+  },
+  "FRA": {
+    "ownerOccupancy": 57.2,
+    "mortgagedOwnerShare": 22.9,
+    "initialHousingConcentration": 0.6374941330635311
+  },
+  "DEU": {
+    "ownerOccupancy": 41.8,
+    "mortgagedOwnerShare": 14.8,
+    "initialHousingConcentration": 0.844776811450527
+  },
+  "GRC": {
+    "ownerOccupancy": 68.2,
+    "mortgagedOwnerShare": 8,
+    "initialHousingConcentration": 0.03185037722255607
+  },
+  "ITA": {
+    "ownerOccupancy": 74.5,
+    "mortgagedOwnerShare": 11.7,
+    "initialHousingConcentration": 0.7053340420308327
+  },
+  "PRT": {
+    "ownerOccupancy": 70.2,
+    "mortgagedOwnerShare": 24.7,
+    "initialHousingConcentration": 0.36363460719281804
+  },
+  "SVK": {
+    "ownerOccupancy": 90.4,
+    "mortgagedOwnerShare": 27.5,
+    "initialHousingConcentration": 2.179637463491665
+  },
+  "ESP": {
+    "ownerOccupancy": 72.1,
+    "mortgagedOwnerShare": 27.7,
+    "initialHousingConcentration": 0.9118043361983725
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "status": "Research candidate only. No shared source edits or deployment. Wage pass-through default replacement not justified.",
+  "empirical_comparison_candidate": {
+    "name": "Lagged GDP-per-hour association (EU national accounts comparison only)",
+    "target": "100*\u0394ln[(D11 / employee-hours) / GDP-deflator]",
+    "predictor": "100*\u0394ln[real-GDP / all-worker-hours] in t\u22121",
+    "training_years": [
+      1998,
+      2018
+    ],
+    "validation_years": [
+      2019,
+      2023
+    ],
+    "coefficient": 0.543885278047835,
+    "interval_approx95": [
+      0.31401779051725826,
+      0.7737527655784118
+    ],
+    "default_change_allowed": false,
+    "reason": "GDP/hour differs from completed model firm technology \u00d7 human capital; estimate sensitive to fixed effects, incomplete US/China wage matching, five-year validation, changed mean bias and six worse national RMSEs. A country-mean baseline has lower pooled error."
+  },
+  "minimal_implementation_candidate": {
+    "scope": "Expose and label floor indexation separately from its opening ratio; retain wageAdjustment=0.8 as assumed unless a separate engine-level gate passes.",
+    "opening_2023_ratios": "Preserve original ratios and source-year provenance exactly.",
+    "modes": [
+      {
+        "id": "median_scenario",
+        "law_claim": false,
+        "definition": "F_t = r * M_t, where M_t is represented nominal employee median. Current mechanism; ratio remains constant."
+      },
+      {
+        "id": "nominal_anchor",
+        "law_claim": "US federal benchmark only, until a user-specified law/policy change",
+        "definition": "F_t = F_0 in nominal model units, with F_0 anchored from opening median \u00d7 opening ratio."
+      },
+      {
+        "id": "consumer_price_scenario",
+        "law_claim": false,
+        "definition": "F_t = F_0 \u00d7 CPI_t/CPI_0. Generic scenario; not a claim that this reproduces every indexed national law."
+      }
+    ],
+    "US_federal_default_candidate": "nominal_anchor; federal minimum is $7.25 since July2009 and past federal increases have not been indexed. Keep state/local coverage limitation.",
+    "other_country_defaults": "Do not infer a common legal median rule. Existing median mode can remain as a visibly hypothetical scenario pending a full country-law calibration. Zero design floors remain disabled; China remains explicitly assumed.",
+    "implementation_constraint": "Anchor an absolute nominal floor and feed its cost into existing payroll funding. Do not merely hold the median ratio constant or add transfers. A clipped effective ratio cannot enforce a floor above an unconstrained median; absolute floor and payroll scale must reconcile.",
+    "event_constraint": "Define an authored ratio change as a scenario intervention at that date and, for nominal mode, reset the nominal anchor using that date\u2019s represented median. Preserve authored scenario choices; do not silently relabel them as law.",
+    "acceptance_gate": [
+      "All30 presets, matched seeds: opening payroll/dispersion preserved; correct hourly floor and finite paths; nominal-anchor floor constant absent policy shocks; median scenario ratio constant; no new money; GDP, employment, CA and accounting regressions checked against baseline.",
+      "No adoption based solely on lower wage forecast RMSE. The user required accuracy/other outcomes not materially worse; this research does not establish that gate."
+    ]
+  },
+  "EU_legal_caveat": {
+    "directive": "Art5(4) international60%median/50%mean are indicative adequacy reference values, not a universal annual indexation formula. National procedures differ.",
+    "current_law_note": "CJEU11Nov2025 C-19/23 partially annulled Article5(2) and the no-decrease condition in5(3). Do not cite the unamended2022 text as fully operative2026 requirements.",
+    "sources": [
+      "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A32022L2041",
+      "https://curia.europa.eu/site/upload/docs/application/pdf/2025-11/cp250136en.pdf"
+    ]
+  },
+  "unsupported": [
+    "A causal or country-specific technology pass-through coefficient for all30 presets",
+    "An employee gross hourly wage series for China with total-economy matched hours",
+    "Pooling US nonfarm compensation as though it were total-economy employee gross wages",
+    "Firm wage-premium elasticities as replacements for macro wageAdjustment",
+    "A claim of real-time as-of2018 forecasting from Dec2026 revised observations"
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "createdAt": "2026-12-20T13:58:10.617534+00:00",
+  "sourceRoot": "/workspace/scratch/c0ff494fd03f/innovation-empirical/restored/innovation_observatory",
+  "sources": [
+    {
+      "file": "research/source_snapshots/HFCS_Statistical_Tables_Wave_2023_October_2026.xlsx",
+      "bytes": 3780824,
+      "sha256": "b50223c0d9deae3f62178e7bae7a09a01b9708d49eaaf5aa81664fb96e7b5890",
+      "manifestHashVerified": true,
+      "manifestEntries": [
+        {
+          "path": "research/source_snapshots/HFCS_Statistical_Tables_Wave_2023_October_2026.xlsx",
+          "zipMember": "HFCS_Statistical_Tables_Wave_2023_October_2026.xlsx",
+          "url": "https://www.ecb.europa.eu/home/pdf/research/hfcn/HFCS_Statistical_Tables_Wave_2023_October_2026.zip",
+          "retrievedAt": "2026-11-07T13:19:04.752320+00:00",
+          "bytes": 3780824,
+          "sha256": "b50223c0d9deae3f62178e7bae7a09a01b9708d49eaaf5aa81664fb96e7b5890"
+        }
+      ]
+    },
+    {
+      "file": "research/source_snapshots/business_demography_sizes.json",
+      "bytes": 17092,
+      "sha256": "f7e378dc6727e2a948e443b9e5b47df3ded4d462d9ec814b0744e5effeb1a3cf",
+      "manifestHashVerified": true,
+      "manifestEntries": [
+        {
+          "name": "business_demography_sizes",
+          "dataset": "bd_size",
+          "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bd_size?lang=en&freq=A&age=TOTAL&indic_sbs=EMP_DTHR_PC&indic_sbs=EMP_BRTHR_PC&indic_sbs=EMP_NR&indic_sbs=ENT_NR&indic_sbs=ENT_DTHR_PC&sizeclas=TOTAL&sizeclas=0&sizeclas=1-4&sizeclas=5-9&sizeclas=GE10&nace_r2=B-S_X_O_S94&time=2023",
+          "retrievedAt": "2026-11-05T15:59:24.447636+00:00",
+          "status": "ok",
+          "sha256": "f7e378dc6727e2a948e443b9e5b47df3ded4d462d9ec814b0744e5effeb1a3cf",
+          "bytes": 17092,
+          "updated": "2026-10-23T23:00:00+0200",
+          "dimensions": [
+            "freq",
+            "age",
+            "sizeclas",
+            "indic_sbs",
+            "nace_r2",
+            "geo",
+            "time"
+          ],
+          "size": [
+            1,
+            1,
+            5,
+            5,
+            1,
+            36,
+            1
+          ],
+          "path": "research/source_snapshots/business_demography_sizes.json"
+        }
+      ]
+    },
+    {
+      "file": "research/source_snapshots/business_demography.json",
+      "bytes": 7133,
+      "sha256": "31c0f01550c2bb746d431847e303fd58462a8037e0e5d505aa8c92ee5aeb2727",
+      "manifestHashVerified": true,
+      "manifestEntries": [
+        {
+          "name": "business_demography",
+          "dataset": "bd_size",
+          "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bd_size?lang=en&freq=A&age=TOTAL&indic_sbs=ENT_BRTHR_PC&indic_sbs=ENT_DTHR_PC&sizeclas=TOTAL&nace_r2=B-S_X_O_S94&sinceTimePeriod=2021&untilTimePeriod=2023",
+          "retrievedAt": "2026-11-03T17:18:02.199187+00:00",
+          "status": "ok",
+          "sha256": "31c0f01550c2bb746d431847e303fd58462a8037e0e5d505aa8c92ee5aeb2727",
+          "bytes": 7133,
+          "updated": "2026-10-23T23:00:00+0200",
+          "dimensions": [
+            "freq",
+            "age",
+            "sizeclas",
+            "indic_sbs",
+            "nace_r2",
+            "geo",
+            "time"
+          ],
+          "size": [
+            1,
+            1,
+            1,
+            2,
+            1,
+            36,
+            3
+          ],
+          "path": "research/source_snapshots/business_demography.json"
+        }
+      ]
+    },
+    {
+      "file": "research/source_snapshots/income_gini_reference2023.json",
+      "bytes": 4858,
+      "sha256": "ec10d5e8862cb4abc24f659803b64c010579451ee6fe0ff75fa4c2e2f045fbff",
+      "manifestHashVerified": true,
+      "manifestEntries": [
+        {
+          "path": "research/source_snapshots/income_gini_reference2023.json",
+          "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_di12?lang=EN&time=2024&age=TOTAL",
+          "retrievedAt": "2026-11-07T13:02:01.770866+00:00",
+          "bytes": 4858,
+          "sha256": "ec10d5e8862cb4abc24f659803b64c010579451ee6fe0ff75fa4c2e2f045fbff"
+        }
+      ]
+    }
+  ],
+  "definitions": {
+    "HFCSGrossIncome": {
+      "sheet": "General notes and definitions",
+      "rows": [
+        49,
+        50
+      ]
+    },
+    "HFCSWeightsAndCoverage": {
+      "sheet": "General notes and definitions",
+      "rows": [
+        6,
+        8,
+        9,
+        10
+      ]
+    },
+    "HFCSReferencePeriods": {
+      "sheet": "Reference periods",
+      "rows": [
+        3,
+        25
+      ]
+    },
+    "HFCSMortgageDefinition": {
+      "sheet": "General notes and definitions",
+      "rows": [
+        64,
+        66
+      ]
+    }
+  },
+  "accessGaps": [
+    "No survey microdata are present or required for this extraction.",
+    "No employee gross-earnings distribution is supplied by these snapshots.",
+    "No firm age-specific or separate-sector survival observations are supplied; age TOTAL and one broad sector only.",
+    "No innovation-event or innovation-firm frequency observations are supplied by these snapshots."
+  ]
+}

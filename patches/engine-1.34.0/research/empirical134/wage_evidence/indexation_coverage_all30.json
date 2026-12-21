@@ -1,0 +1,182 @@
+[
+  {
+    "code": "AUT",
+    "rule_scope": "No additional national uniform statutory floor in existing preset; sectoral collective protection remains embedded",
+    "verification_status": "existing institutional metadata; no new detailed legal calibration",
+    "source": "https://ec.europa.eu/eurostat/cache/metadata/en/earn_minw_esms.htm"
+  },
+  {
+    "code": "BEL",
+    "rule_scope": "Country-specific law/collective agreement; fixed model ratio is an explicit median-indexed scenario, not verified legal rule",
+    "verification_status": "national future indexation not calibrated in this research",
+    "source": "https://www.eurofound.europa.eu/en/publications/all/minimum-wages-in-2026-annual-review"
+  },
+  {
+    "code": "BGR",
+    "rule_scope": "Country-specific law/collective agreement; fixed model ratio is an explicit median-indexed scenario, not verified legal rule",
+    "verification_status": "national future indexation not calibrated in this research",
+    "source": "https://www.eurofound.europa.eu/en/publications/all/minimum-wages-in-2026-annual-review"
+  },
+  {
+    "code": "HRV",
+    "rule_scope": "Country-specific law/collective agreement; fixed model ratio is an explicit median-indexed scenario, not verified legal rule",
+    "verification_status": "national future indexation not calibrated in this research",
+    "source": "https://www.eurofound.europa.eu/en/publications/all/minimum-wages-in-2026-annual-review"
+  },
+  {
+    "code": "CYP",
+    "rule_scope": "Country-specific law/collective agreement; fixed model ratio is an explicit median-indexed scenario, not verified legal rule",
+    "verification_status": "national future indexation not calibrated in this research",
+    "source": "https://www.eurofound.europa.eu/en/publications/all/minimum-wages-in-2026-annual-review"
+  },
+  {
+    "code": "CZE",
+    "rule_scope": "Country-specific law/collective agreement; fixed model ratio is an explicit median-indexed scenario, not verified legal rule",
+    "verification_status": "national future indexation not calibrated in this research",
+    "source": "https://www.eurofound.europa.eu/en/publications/all/minimum-wages-in-2026-annual-review"
+  },
+  {
+    "code": "DNK",
+    "rule_scope": "No additional national uniform statutory floor in existing preset; sectoral collective protection remains embedded",
+    "verification_status": "existing institutional metadata; no new detailed legal calibration",
+    "source": "https://ec.europa.eu/eurostat/cache/metadata/en/earn_minw_esms.htm"
+  },
+  {
+    "code": "EST",
+    "rule_scope": "Country-specific law/collective agreement; fixed model ratio is an explicit median-indexed scenario, not verified legal rule",
+    "verification_status": "national future indexation not calibrated in this research",
+    "source": "https://www.eurofound.europa.eu/en/publications/all/minimum-wages-in-2026-annual-review"
+  },
+  {
+    "code": "FIN",
+    "rule_scope": "No additional national uniform statutory floor in existing preset; sectoral collective protection remains embedded",
+    "verification_status": "existing institutional metadata; no new detailed legal calibration",
+    "source": "https://ec.europa.eu/eurostat/cache/metadata/en/earn_minw_esms.htm"
+  },
+  {
+    "code": "FRA",
+    "rule_scope": "Country-specific law/collective agreement; fixed model ratio is an explicit median-indexed scenario, not verified legal rule",
+    "verification_status": "national future indexation not calibrated in this research",
+    "source": "https://www.eurofound.europa.eu/en/publications/all/minimum-wages-in-2026-annual-review"
+  },
+  {
+    "code": "DEU",
+    "rule_scope": "Country-specific law/collective agreement; fixed model ratio is an explicit median-indexed scenario, not verified legal rule",
+    "verification_status": "national future indexation not calibrated in this research",
+    "source": "https://www.eurofound.europa.eu/en/publications/all/minimum-wages-in-2026-annual-review"
+  },
+  {
+    "code": "GRC",
+    "rule_scope": "Country-specific law/collective agreement; fixed model ratio is an explicit median-indexed scenario, not verified legal rule",
+    "verification_status": "national future indexation not calibrated in this research",
+    "source": "https://www.eurofound.europa.eu/en/publications/all/minimum-wages-in-2026-annual-review"
+  },
+  {
+    "code": "HUN",
+    "rule_scope": "Country-specific law/collective agreement; fixed model ratio is an explicit median-indexed scenario, not verified legal rule",
+    "verification_status": "national future indexation not calibrated in this research",
+    "source": "https://www.eurofound.europa.eu/en/publications/all/minimum-wages-in-2026-annual-review"
+  },
+  {
+    "code": "IRL",
+    "rule_scope": "Country-specific law/collective agreement; fixed model ratio is an explicit median-indexed scenario, not verified legal rule",
+    "verification_status": "national future indexation not calibrated in this research",
+    "source": "https://www.eurofound.europa.eu/en/publications/all/minimum-wages-in-2026-annual-review"
+  },
+  {
+    "code": "ITA",
+    "rule_scope": "No additional national uniform statutory floor in existing preset; sectoral collective protection remains embedded",
+    "verification_status": "existing institutional metadata; no new detailed legal calibration",
+    "source": "https://ec.europa.eu/eurostat/cache/metadata/en/earn_minw_esms.htm"
+  },
+  {
+    "code": "LVA",
+    "rule_scope": "Country-specific law/collective agreement; fixed model ratio is an explicit median-indexed scenario, not verified legal rule",
+    "verification_status": "national future indexation not calibrated in this research",
+    "source": "https://www.eurofound.europa.eu/en/publications/all/minimum-wages-in-2026-annual-review"
+  },
+  {
+    "code": "LTU",
+    "rule_scope": "Country-specific law/collective agreement; fixed model ratio is an explicit median-indexed scenario, not verified legal rule",
+    "verification_status": "national future indexation not calibrated in this research",
+    "source": "https://www.eurofound.europa.eu/en/publications/all/minimum-wages-in-2026-annual-review"
+  },
+  {
+    "code": "LUX",
+    "rule_scope": "Country-specific law/collective agreement; fixed model ratio is an explicit median-indexed scenario, not verified legal rule",
+    "verification_status": "national future indexation not calibrated in this research",
+    "source": "https://www.eurofound.europa.eu/en/publications/all/minimum-wages-in-2026-annual-review"
+  },
+  {
+    "code": "MLT",
+    "rule_scope": "Country-specific law/collective agreement; fixed model ratio is an explicit median-indexed scenario, not verified legal rule",
+    "verification_status": "national future indexation not calibrated in this research",
+    "source": "https://www.eurofound.europa.eu/en/publications/all/minimum-wages-in-2026-annual-review"
+  },
+  {
+    "code": "NLD",
+    "rule_scope": "Country-specific law/collective agreement; fixed model ratio is an explicit median-indexed scenario, not verified legal rule",
+    "verification_status": "national future indexation not calibrated in this research",
+    "source": "https://www.eurofound.europa.eu/en/publications/all/minimum-wages-in-2026-annual-review"
+  },
+  {
+    "code": "POL",
+    "rule_scope": "Country-specific law/collective agreement; fixed model ratio is an explicit median-indexed scenario, not verified legal rule",
+    "verification_status": "national future indexation not calibrated in this research",
+    "source": "https://www.eurofound.europa.eu/en/publications/all/minimum-wages-in-2026-annual-review"
+  },
+  {
+    "code": "PRT",
+    "rule_scope": "Country-specific law/collective agreement; fixed model ratio is an explicit median-indexed scenario, not verified legal rule",
+    "verification_status": "national future indexation not calibrated in this research",
+    "source": "https://www.eurofound.europa.eu/en/publications/all/minimum-wages-in-2026-annual-review"
+  },
+  {
+    "code": "ROU",
+    "rule_scope": "Country-specific law/collective agreement; fixed model ratio is an explicit median-indexed scenario, not verified legal rule",
+    "verification_status": "national future indexation not calibrated in this research",
+    "source": "https://www.eurofound.europa.eu/en/publications/all/minimum-wages-in-2026-annual-review"
+  },
+  {
+    "code": "SVK",
+    "rule_scope": "Country-specific law/collective agreement; fixed model ratio is an explicit median-indexed scenario, not verified legal rule",
+    "verification_status": "national future indexation not calibrated in this research",
+    "source": "https://www.eurofound.europa.eu/en/publications/all/minimum-wages-in-2026-annual-review"
+  },
+  {
+    "code": "SVN",
+    "rule_scope": "Country-specific law/collective agreement; fixed model ratio is an explicit median-indexed scenario, not verified legal rule",
+    "verification_status": "national future indexation not calibrated in this research",
+    "source": "https://www.eurofound.europa.eu/en/publications/all/minimum-wages-in-2026-annual-review"
+  },
+  {
+    "code": "ESP",
+    "rule_scope": "Country-specific law/collective agreement; fixed model ratio is an explicit median-indexed scenario, not verified legal rule",
+    "verification_status": "national future indexation not calibrated in this research",
+    "source": "https://www.eurofound.europa.eu/en/publications/all/minimum-wages-in-2026-annual-review"
+  },
+  {
+    "code": "SWE",
+    "rule_scope": "No additional national uniform statutory floor in existing preset; sectoral collective protection remains embedded",
+    "verification_status": "existing institutional metadata; no new detailed legal calibration",
+    "source": "https://ec.europa.eu/eurostat/cache/metadata/en/earn_minw_esms.htm"
+  },
+  {
+    "code": "EU27",
+    "rule_scope": "No EU-wide statutory minimum; a common floor is a policy scenario",
+    "verification_status": "no common EU indexation rule",
+    "source": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A32022L2041"
+  },
+  {
+    "code": "USA",
+    "rule_scope": "Federal benchmark: fixed nominal level unless statute changes; national proxy omits stronger state/local laws",
+    "verification_status": "verified federal, not effective national floor",
+    "source": "https://www.cbo.gov/publication/55681"
+  },
+  {
+    "code": "CHN",
+    "rule_scope": "Regional wage-floor system; 40% opening ratio is illustrative; no national median indexation verified",
+    "verification_status": "unsupported national comparable median ratio and future indexation",
+    "source": "https://ilostat.ilo.org/topics/wages/"
+  }
+]

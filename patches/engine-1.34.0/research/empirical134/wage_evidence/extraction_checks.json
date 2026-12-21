@@ -1,0 +1,105 @@
+{
+  "reconciliations": {
+    "compensation_hour_vs_Eurostat_published_NAC": {
+      "count": 857,
+      "min": -0.30110653284643485,
+      "max": 0.05862943582947322,
+      "mean": -0.00031186336902742234
+    },
+    "productivity_vs_Eurostat_published_I20": {
+      "count": 858,
+      "min": -1.2100224010769267e-05,
+      "max": 1.3691091929945998e-05,
+      "mean": -9.148246279961721e-08
+    }
+  },
+  "country_count": 30,
+  "rows": 930,
+  "matched_EU_presets": 28,
+  "nominal_gross_wage_unit": "national currency per hour worked by employees",
+  "producer_real_wage_unit": "2020 national currency per hour worked by employees",
+  "productivity_unit": "2020 national currency GDP per hour worked by employees and self-employed",
+  "growth_unit": "100*natural-log annual change (log percentage points)",
+  "pwt_source_workbook": {
+    "path": "/workspace/scratch/c0ff494fd03f/innovation-live/restored/innovation_observatory/research/source_snapshots/pwt110.xlsx",
+    "sha256": "7b337e94f39dfe304bc459e433f8ce0624496c812707ae0c924888f5142b3ab3",
+    "metadata": [
+      {
+        "name": "business_demography",
+        "dataset": "bd_size",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bd_size?lang=en&freq=A&age=TOTAL&indic_sbs=ENT_BRTHR_PC&indic_sbs=ENT_DTHR_PC&sizeclas=TOTAL&nace_r2=B-S_X_O_S94&sinceTimePeriod=2021&untilTimePeriod=2023",
+        "retrievedAt": "2026-11-03T17:18:02.199187+00:00",
+        "status": "ok",
+        "sha256": "31c0f01550c2bb746d431847e303fd58462a8037e0e5d505aa8c92ee5aeb2727",
+        "bytes": 7133,
+        "updated": "2026-10-23T23:00:00+0200",
+        "dimensions": [
+          "freq",
+          "age",
+          "sizeclas",
+          "indic_sbs",
+          "nace_r2",
+          "geo",
+          "time"
+        ],
+        "size": [
+          1,
+          1,
+          1,
+          2,
+          1,
+          36,
+          3
+        ],
+        "path": "research/source_snapshots/business_demography.json"
+      },
+      {
+        "name": "pwt_foreign_productivity",
+        "dataset": "PWT 11.0",
+        "url": "https://dataverse.nl/api/access/datafile/554105",
+        "documentation": "https://www.rug.nl/ggdc/productivity/pwt/",
+        "retrievedAt": "2026-11-03",
+        "sourceYears": [
+          2013,
+          2023
+        ],
+        "status": "ok",
+        "path": "research/source_snapshots/pwt110.xlsx",
+        "bytes": 5839841,
+        "sha256": "7b337e94f39dfe304bc459e433f8ce0624496c812707ae0c924888f5142b3ab3",
+        "license": "CC BY 4.0; Feenstra, Inklaar and Timmer (2015)"
+      },
+      {
+        "name": "business_demography_sizes",
+        "dataset": "bd_size",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bd_size?lang=en&freq=A&age=TOTAL&indic_sbs=EMP_DTHR_PC&indic_sbs=EMP_BRTHR_PC&indic_sbs=EMP_NR&indic_sbs=ENT_NR&indic_sbs=ENT_DTHR_PC&sizeclas=TOTAL&sizeclas=0&sizeclas=1-4&sizeclas=5-9&sizeclas=GE10&nace_r2=B-S_X_O_S94&time=2023",
+        "retrievedAt": "2026-11-05T15:59:24.447636+00:00",
+        "status": "ok",
+        "sha256": "f7e378dc6727e2a948e443b9e5b47df3ded4d462d9ec814b0744e5effeb1a3cf",
+        "bytes": 17092,
+        "updated": "2026-10-23T23:00:00+0200",
+        "dimensions": [
+          "freq",
+          "age",
+          "sizeclas",
+          "indic_sbs",
+          "nace_r2",
+          "geo",
+          "time"
+        ],
+        "size": [
+          1,
+          1,
+          5,
+          5,
+          1,
+          36,
+          1
+        ],
+        "path": "research/source_snapshots/business_demography_sizes.json"
+      }
+    ]
+  },
+  "primary_years": "1995\u20132025 where reported; missing left missing",
+  "flags_note": "Raw Eurostat status strings preserved for every input and coordinate. Empty status is not a declaration that all observations are directly observed; national accounts are estimates and revised series. No interpolation added."
+}

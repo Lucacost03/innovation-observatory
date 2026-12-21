@@ -1,0 +1,137 @@
+{
+  "status": "Exploratory robustness after inspecting the primary temporal holdout. These checks do not constitute an untouched second validation set. No tuning or default replacement follows.",
+  "known_institutional_events": [
+    {
+      "code": "LTU",
+      "year": 2019,
+      "concept_warning": "Gross earnings mechanically indexed \u00d71.289 due changed employer/employee SSC rates; this is not technology-linked pay growth.",
+      "source": "https://osp.stat.gov.lt/en/darbo-rinka-lietuvoje-2020/darbo-uzmokestis-darbo-sanaudos-ir-streikai/darbo-uzmokestis-darbo-laikas-ir-darbo-sanaudos",
+      "raw_download_status": "403; source available through web search tool and opened/cited there"
+    },
+    {
+      "code": "ROU",
+      "year": 2018,
+      "concept_warning": "Employer social-security and health contributions shifted to employee and reflected in gross nominal earnings.",
+      "source": "https://ec.europa.eu/eurostat/cache/metadata/en/lci_esqrs_ro.htm",
+      "raw_file": "romania_wage_reform_official.html"
+    }
+  ],
+  "checks": [
+    {
+      "check": "primary",
+      "fitted_lag1": 0.5438852780478353,
+      "train_n": 527,
+      "baseline_0.8": {
+        "n": 132,
+        "rmse_logpp": 4.637309322760546,
+        "mae_logpp": 3.1353437991862156,
+        "bias_logpp": -0.02653321636636503
+      },
+      "fitted": {
+        "n": 132,
+        "rmse_logpp": 4.378566579597271,
+        "mae_logpp": 2.966599201509791,
+        "bias_logpp": -0.40962214313693546
+      }
+    },
+    {
+      "check": "train_start_2001",
+      "fitted_lag1": 0.6024041314575284,
+      "train_n": 458,
+      "baseline_0.8": {
+        "n": 132,
+        "rmse_logpp": 4.637309322760546,
+        "mae_logpp": 3.1353437991862156,
+        "bias_logpp": -0.02653321636636503
+      },
+      "fitted": {
+        "n": 132,
+        "rmse_logpp": 4.423994913948516,
+        "mae_logpp": 2.9967909003862387,
+        "bias_logpp": -0.32209134999201533
+      }
+    },
+    {
+      "check": "exclude_Ireland_from_train_and_validate",
+      "fitted_lag1": 0.5947582299746884,
+      "train_n": 510,
+      "baseline_0.8": {
+        "n": 127,
+        "rmse_logpp": 4.424814136761204,
+        "mae_logpp": 2.9653523919599922,
+        "bias_logpp": -0.13228852949540773
+      },
+      "fitted": {
+        "n": 127,
+        "rmse_logpp": 4.274922484451703,
+        "mae_logpp": 2.8610743306460873,
+        "bias_logpp": -0.4043526807012167
+      }
+    },
+    {
+      "check": "exclude_known_gross_wage_SSC_reclassifications",
+      "fitted_lag1": 0.526516770422889,
+      "train_n": 526,
+      "baseline_0.8": {
+        "n": 131,
+        "rmse_logpp": 4.087684961604641,
+        "mae_logpp": 2.9647019065099274,
+        "bias_logpp": 0.1678400548047314
+      },
+      "fitted": {
+        "n": 131,
+        "rmse_logpp": 3.732191370384146,
+        "mae_logpp": 2.780515717930657,
+        "bias_logpp": -0.23807653792646422
+      }
+    },
+    {
+      "check": "non_pandemic_validation_only",
+      "fitted_lag1": 0.5438852780478353,
+      "train_n": 527,
+      "baseline_0.8": {
+        "n": 80,
+        "rmse_logpp": 4.478771703744437,
+        "mae_logpp": 2.813216240414536,
+        "bias_logpp": 0.36083348516813296
+      },
+      "fitted": {
+        "n": 80,
+        "rmse_logpp": 4.2433648358557985,
+        "mae_logpp": 2.5801040016023373,
+        "bias_logpp": 0.04458772864064335
+      }
+    },
+    {
+      "check": "2020_2021_validation_only",
+      "fitted_lag1": 0.5438852780478353,
+      "train_n": 527,
+      "baseline_0.8": {
+        "n": 52,
+        "rmse_logpp": 4.871148391123653,
+        "mae_logpp": 3.6309246588349535,
+        "bias_logpp": -0.6224819879579002
+      },
+      "fitted": {
+        "n": 52,
+        "rmse_logpp": 4.578780422367549,
+        "mae_logpp": 3.561207201367412,
+        "bias_logpp": -1.1084065612562872
+      }
+    },
+    {
+      "check": "country_intercepts_plus_lagged_productivity",
+      "beta": 0.133339770375749,
+      "validation_n": 132,
+      "validation_rmse_logpp": 4.200761029591461,
+      "validation_mae_logpp": 2.913339968835234,
+      "validation_bias_logpp": 0.6345595673871436,
+      "limitation": "This adds 27 fitted country intercepts. It cannot map to the one-parameter engine rule."
+    },
+    {
+      "check": "country_and_year_intercepts_descriptive_train_only",
+      "beta": 0.019599160367791916,
+      "limitation": "Future year effects cannot be forecast by this regression; no holdout score reported."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "AUT": {
+    "initialEarningsGini": 0.23652693828574992
+  },
+  "BEL": {
+    "initialEarningsGini": 0.2669456808849919
+  },
+  "BGR": {
+    "initialEarningsGini": 0.3217152650887921
+  },
+  "HRV": {
+    "initialEarningsGini": 0.2598087511779898
+  },
+  "CYP": {
+    "initialEarningsGini": 0.33295779369936923
+  },
+  "CZE": {
+    "initialEarningsGini": 0.2284735877637118
+  },
+  "DNK": {
+    "initialEarningsGini": 0.19700828485063196
+  },
+  "EST": {
+    "initialEarningsGini": 0.2704237339558531
+  },
+  "FIN": {
+    "initialEarningsGini": 0.1946425626326665
+  },
+  "FRA": {
+    "initialEarningsGini": 0.23445394544097706
+  },
+  "DEU": {
+    "initialEarningsGini": 0.2719148276512715
+  },
+  "GRC": {
+    "initialEarningsGini": 0.23817434602093931
+  },
+  "HUN": {
+    "initialEarningsGini": 0.2824067434839046
+  },
+  "IRL": {
+    "initialEarningsGini": 0.3061233456453982
+  },
+  "ITA": {
+    "initialEarningsGini": 0.24001401785067428
+  },
+  "LVA": {
+    "initialEarningsGini": 0.3109874896631647
+  },
+  "LTU": {
+    "initialEarningsGini": 0.27677221093578314
+  },
+  "LUX": {
+    "initialEarningsGini": 0.27938922379106845
+  },
+  "MLT": {
+    "initialEarningsGini": 0.25843693159042436
+  },
+  "NLD": {
+    "initialEarningsGini": 0.24294163078926329
+  },
+  "POL": {
+    "initialEarningsGini": 0.2761137414130168
+  },
+  "PRT": {
+    "initialEarningsGini": 0.260887023043188
+  },
+  "ROU": {
+    "initialEarningsGini": 0.3013130669938773
+  },
+  "SVK": {
+    "initialEarningsGini": 0.23273037323290133
+  },
+  "SVN": {
+    "initialEarningsGini": 0.22529676187305714
+  },
+  "ESP": {
+    "initialEarningsGini": 0.254830902862398
+  },
+  "SWE": {
+    "initialEarningsGini": 0.16897087263031435
+  }
+}

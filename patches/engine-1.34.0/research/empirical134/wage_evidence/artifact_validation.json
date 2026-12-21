@@ -1,0 +1,68 @@
+{
+  "source_hash_checks": [
+    {
+      "file": "eurostat_income_nominal.json",
+      "sha256_match": true
+    },
+    {
+      "file": "eurostat_gdp_real.json",
+      "sha256_match": true
+    },
+    {
+      "file": "eurostat_hours.json",
+      "sha256_match": true
+    },
+    {
+      "file": "eurostat_productivity.json",
+      "sha256_match": true
+    },
+    {
+      "file": "eurostat_hicp.json",
+      "sha256_match": true
+    },
+    {
+      "file": "eurostat_compensation_hour.json",
+      "sha256_match": true
+    },
+    {
+      "file": "bls_nonfarm_series.txt",
+      "sha256_match": true
+    },
+    {
+      "file": "bls_nonfarm_annual_data.txt",
+      "sha256_match": true
+    },
+    {
+      "file": "eurostat_productivity_metadata.html",
+      "sha256_match": true
+    },
+    {
+      "file": "bls_productivity_calculation.html",
+      "sha256_match": true
+    },
+    {
+      "file": "cbo_minimum_wage_indexation.html",
+      "sha256_match": true
+    },
+    {
+      "file": "china_urban_unit_wages_2022.html",
+      "sha256_match": true
+    },
+    {
+      "file": "china_urban_unit_wages_2024.html",
+      "sha256_match": true
+    },
+    {
+      "file": "romania_wage_reform_official.html",
+      "sha256_match": true
+    }
+  ],
+  "countries": 30,
+  "rows": 930,
+  "primary_train_rows_per_model": 527,
+  "primary_validation_rows_per_model": 132,
+  "no_EU_aggregate_in_pool": true,
+  "same_rows_for_compared_models": true,
+  "split_and_finite_checks": "passed",
+  "scores_independently_recomputed": "passed"
+}

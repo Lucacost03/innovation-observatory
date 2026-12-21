@@ -1,0 +1,29 @@
+{
+  "TFP": {
+    "decision": "retain current whole-economy reporting with existing scope caveats; do not force country rankings",
+    "reason": "A capital-services/quality-adjusted residual cannot be independently validated with physical-capital totals and paid hours alone. PWT historical TFP, BLS private-sector and model housing/public-sector coverage are different measures. No new national coefficient is identified here.",
+    "sources": [
+      "https://www.bls.gov/opub/hom/msp/concepts.htm",
+      "https://www.oecd.org/en/data/indicators/multifactor-productivity.html"
+    ],
+    "remainingEvidence": "Source-matched asset services, labour composition, worked/paid-hour bridge and a common output boundary."
+  },
+  "trade": {
+    "decision": "retain current real-exchange-rate and imported-cost equations; expanded sector ledger withheld",
+    "reason": "The existing economy is value-added-normalized and has no separate intermediate purchase ledger. An imported-intermediate/gross-output exposure is not a causal price pass-through coefficient. Neither an unverified national coefficient nor a second input spending flow may be added silently.",
+    "sources": [
+      "https://ec.europa.eu/eurostat/en/web/experimental-statistics/national-accounting-matrices-figaro",
+      "https://data.bis.org/topics/EER",
+      "research/import_cost_1_29/evidence.json"
+    ],
+    "remainingEvidence": "Matched imported-intermediate shares, domestic/foreign sector transactions, consolidated extra-EU coverage, separately estimated timing and price response."
+  },
+  "historicalValidation": {
+    "decision": "block genuine real-time backtest claims until dated complete historical openings exist; add strict readiness checks and reserve prospective outcomes",
+    "reason": "PWT/Eurostat historical series retrieved in2026 and borrowed2023 balance-sheet ratios cannot be described as information available at an earlier forecast origin.2024/25 are repeatedly examined diagnostics, not untouched tests.",
+    "nextReservedOutcomes": [
+      2027,
+      2028
+    ]
+  }
+}

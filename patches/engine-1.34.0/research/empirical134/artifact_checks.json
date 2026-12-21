@@ -1,0 +1,141 @@
+{
+  "artifactValidationStatus": "pass",
+  "exitCandidatePresets": 28,
+  "tenureCandidatePresets": 22,
+  "earningsCandidatePresets": 27,
+  "sourceSnapshotHashesVerified": 4,
+  "exitCandidateInputsAtFinalCheck": [
+    {
+      "file": "dist/engine.mjs",
+      "recordedSha256": "2652dcec27b57e6b7ca3221174674327838f168ce14441111563aa6151d21bb6",
+      "currentSha256": "2652dcec27b57e6b7ca3221174674327838f168ce14441111563aa6151d21bb6",
+      "matches": true
+    },
+    {
+      "file": "dist/demography.mjs",
+      "recordedSha256": "b4a592a93e6071aeee20c240a08129829c4df5c9eadef63e5b30418be86dca19",
+      "currentSha256": "b4a592a93e6071aeee20c240a08129829c4df5c9eadef63e5b30418be86dca19",
+      "matches": true
+    },
+    {
+      "file": "dist/parameters.mjs",
+      "recordedSha256": "d036bbd53c1ddbf5cf5c913661e1309ccad3ae844792bd0e07688f0c20077d6d",
+      "currentSha256": "655209a771141f6c32bcd8039e396867bdcd3f4d937288a9f7e6ab98e2dc4163",
+      "matches": false,
+      "matchingRecordedInputAvailableAt": "/workspace/scratch/c0ff494fd03f/innovation-live/restored/innovation_observatory/dist/parameters.mjs"
+    },
+    {
+      "file": "dist/data/profiles.json",
+      "recordedSha256": "977a51ce71a332e0109daf374f88b755eaf62d473b68db4c2a289236d5175bea",
+      "currentSha256": "977a51ce71a332e0109daf374f88b755eaf62d473b68db4c2a289236d5175bea",
+      "matches": true
+    },
+    {
+      "file": "research/source_snapshots/business_demography_sizes.json",
+      "recordedSha256": "f7e378dc6727e2a948e443b9e5b47df3ded4d462d9ec814b0744e5effeb1a3cf",
+      "currentSha256": "f7e378dc6727e2a948e443b9e5b47df3ded4d462d9ec814b0744e5effeb1a3cf",
+      "matches": true
+    },
+    {
+      "file": "research/source_snapshots/business_demography.json",
+      "recordedSha256": "31c0f01550c2bb746d431847e303fd58462a8037e0e5d505aa8c92ee5aeb2727",
+      "currentSha256": "31c0f01550c2bb746d431847e303fd58462a8037e0e5d505aa8c92ee5aeb2727",
+      "matches": true
+    }
+  ],
+  "sourceDriftNote": "The parent task is implementing candidates separately. Recorded report hashes retain the baseline actually used; later source changes are listed rather than silently substituted.",
+  "files": [
+    {
+      "name": "RESEARCH_FINDINGS.md",
+      "bytes": 11373
+    },
+    {
+      "name": "business_birth_death_observations.csv",
+      "bytes": 11361
+    },
+    {
+      "name": "business_country_moments.json",
+      "bytes": 215392
+    },
+    {
+      "name": "business_size_observations.csv",
+      "bytes": 44467
+    },
+    {
+      "name": "coverage.json",
+      "bytes": 37219
+    },
+    {
+      "name": "earnings_proxy_diagnostics.json",
+      "bytes": 241197
+    },
+    {
+      "name": "earnings_proxy_diagnostics.mjs",
+      "bytes": 4560
+    },
+    {
+      "name": "earnings_rank_candidate.json",
+      "bytes": 64731
+    },
+    {
+      "name": "earnings_rank_country_values.csv",
+      "bytes": 5431
+    },
+    {
+      "name": "earnings_rank_parameter_patch.json",
+      "bytes": 1688
+    },
+    {
+      "name": "earnings_source_observations.json",
+      "bytes": 35984
+    },
+    {
+      "name": "exit_size_candidate.json",
+      "bytes": 201953
+    },
+    {
+      "name": "exit_size_country_values.csv",
+      "bytes": 6306
+    },
+    {
+      "name": "exit_size_parameter_patch.json",
+      "bytes": 1735
+    },
+    {
+      "name": "extract_earnings_candidate.py",
+      "bytes": 8198
+    },
+    {
+      "name": "extract_observed_moments.py",
+      "bytes": 18512
+    },
+    {
+      "name": "fit_exit_size.mjs",
+      "bytes": 8218
+    },
+    {
+      "name": "hfcs_country_moments.json",
+      "bytes": 70156
+    },
+    {
+      "name": "hfcs_observed_moments.csv",
+      "bytes": 817215
+    },
+    {
+      "name": "hfcs_tenure_candidate.json",
+      "bytes": 15240
+    },
+    {
+      "name": "hfcs_tenure_country_values.csv",
+      "bytes": 2458
+    },
+    {
+      "name": "hfcs_tenure_parameter_patch.json",
+      "bytes": 1672
+    },
+    {
+      "name": "snapshot_provenance.json",
+      "bytes": 5142
+    }
+  ]
+}

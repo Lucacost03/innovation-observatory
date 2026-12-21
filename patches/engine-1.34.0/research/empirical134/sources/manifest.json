@@ -1,0 +1,86 @@
+[
+  {
+    "name": "consumer_inflation",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_aind?lang=en&freq=A&unit=RCH_A_AVG&coicop=CP00&sinceTimePeriod=2010&untilTimePeriod=2025",
+    "path": "research/empirical134/sources/consumer_inflation.gz",
+    "sha256": "e577f9dd755c323395a1bcf605788596ae6f06d2b01b0ebe02e6a7f2808a5ad8",
+    "bytes": 13722,
+    "retrievedAt": "2026-12-20T13:52:56.629721+00:00",
+    "status": "verified response; definitions must still be matched"
+  },
+  {
+    "name": "corporate_stock_rates",
+    "url": "https://data-api.ecb.europa.eu/service/data/MIR/M.AT+BE+HR+CY+EE+FI+FR+DE+GR+IE+IT+LV+LT+LU+MT+NL+PT+SK+SI+ES+U2.B.A20.A.R.A.2240.EUR.O?startPeriod=2003-01&endPeriod=2023-12&format=csvdata",
+    "path": "research/empirical134/sources/corporate_stock_rates.gz",
+    "sha256": "a9ce6e646094265e6b9f3597816373b14e5e2f4a1d31423a1598de635221cae4",
+    "bytes": 2312730,
+    "retrievedAt": "2026-12-20T13:53:25.246215+00:00",
+    "status": "verified response; definitions must still be matched"
+  },
+  {
+    "name": "employment_15_64",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsi_emp_a?lang=en&freq=A&sex=T&age=Y15-64&unit=PC_POP&indic_em=EMP_LFS&indic_em=ACT&sinceTimePeriod=2010&untilTimePeriod=2025",
+    "path": "research/empirical134/sources/employment_15_64.gz",
+    "sha256": "d20f500eb8162eb049dcf9dc3115915e795a07fcffb37954ebd177aeccfb6a45",
+    "bytes": 18378,
+    "retrievedAt": "2026-12-20T13:52:57.041400+00:00",
+    "status": "verified response; definitions must still be matched"
+  },
+  {
+    "name": "gdp_volume",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?lang=en&freq=A&unit=CLV_PCH_PRE&na_item=B1GQ&sinceTimePeriod=2010&untilTimePeriod=2025",
+    "path": "research/empirical134/sources/gdp_volume.gz",
+    "sha256": "0ae042888c23a7051357e86557df3c39fa77d9fd577e2d93eb186f674e77610e",
+    "bytes": 12024,
+    "retrievedAt": "2026-12-20T13:52:56.868870+00:00",
+    "status": "verified response; definitions must still be matched"
+  },
+  {
+    "name": "investment_volume",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?lang=en&freq=A&unit=CLV_PCH_PRE&na_item=P51G&sinceTimePeriod=2010&untilTimePeriod=2025",
+    "path": "research/empirical134/sources/investment_volume.gz",
+    "sha256": "a9bd5f0a12b662f63a46c0ae8731ccc1fca7714c803c7c9c45c6068e6959af0d",
+    "bytes": 12257,
+    "retrievedAt": "2026-12-20T13:52:56.867738+00:00",
+    "status": "verified response; definitions must still be matched"
+  },
+  {
+    "name": "policy_deposit_rate",
+    "url": "https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV?startPeriod=2003-01-01&endPeriod=2023-12-31&format=csvdata",
+    "status": "unavailable",
+    "error": "The read operation timed out"
+  },
+  {
+    "name": "unemployment_15_64",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_a?lang=en&freq=A&sex=T&age=Y15-64&unit=PC_ACT&sinceTimePeriod=2010&untilTimePeriod=2025",
+    "status": "unavailable",
+    "error": "Empty/non-dataset source"
+  },
+  {
+    "name": "earnings_hourly_matched",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/earn_ses_hourly?lang=en&freq=A&time=2022&nace_r2=B-S_X_O&isco08=TOTAL&worktime=TOTAL&age=TOTAL&sex=T&indic_se=D1_E_EUR&indic_se=MED_E_EUR&indic_se=D9_E_EUR",
+    "path": "research/empirical134/sources/earnings_hourly_matched.gz",
+    "sha256": "ca7cbbef265aeb9ba1d9282b165b5d7bf3ca50bb6dc204eed513cef7077a6308",
+    "bytes": 5780,
+    "retrievedAt": "2026-12-20",
+    "status": "observed quantiles; inferred lognormal Gini and carry-forward are proxies"
+  },
+  {
+    "name": "ecb_policy_history",
+    "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+    "path": "research/empirical134/sources/ecb_policy_history.html.gz",
+    "sha256": "4902bab4590e046c0d301077fe623e9d26fe46419e74f401f80190797e8e3a24",
+    "bytes": 132572,
+    "retrievedAt": "2026-12-20",
+    "status": "observed historical changes; fit excludes dates after2023"
+  },
+  {
+    "name": "disposable_gini",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_di12?lang=en&freq=A&age=TOTAL&statinfo=GINI_HND&time=2025&time=2026",
+    "path": "research/empirical134/sources/disposable_gini.gz",
+    "sha256": "75ab804427a2c8ce60b4a9aa605d165ca758e5b78d94383b9ffb08adf528e177",
+    "bytes": 4846,
+    "retrievedAt": "2026-12-20",
+    "status": "observed equivalised disposable household-income Gini; survey reference year must be bridged"
+  }
+]

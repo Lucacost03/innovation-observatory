@@ -1,0 +1,66 @@
+[
+  {
+    "claim": "Eurostat primary definitions",
+    "url": "https://ec.europa.eu/eurostat/cache/metadata/en/nama_10_prod_esms.htm",
+    "web_ref": "turn832667210view0",
+    "key_lines": "231\u2013248"
+  },
+  {
+    "claim": "PWT11 covers1950\u20132023, income/output/input/productivity; no employee wages in workbook",
+    "url": "https://www.rug.nl/ggdc/productivity/pwt/",
+    "web_ref": "turn813603854view0",
+    "key_lines": "95\u2013103"
+  },
+  {
+    "claim": "US compensation includes benefits and imputed self-employed; CPI vs output deflators differ",
+    "url": "https://www.bls.gov/opub/hom/opt/calculation.htm",
+    "web_ref": "turn278152301view0",
+    "key_lines": "685\u2013702"
+  },
+  {
+    "claim": "US federal benchmark fixed nominal; no past indexation",
+    "url": "https://www.cbo.gov/publication/55681",
+    "web_ref": "turn278152301view1",
+    "key_lines": "21,50\u201354"
+  },
+  {
+    "claim": "US federal minimum7.25 effectiveJuly24,2009; state laws can be stronger",
+    "url": "https://www.dol.gov/agencies/whd/minimum-wage",
+    "web_ref": "turn596121527search0",
+    "raw_status": "direct403"
+  },
+  {
+    "claim": "China urban private legal-unit wage scope excludes non-unit workers; annual per-capita not hourly national wage",
+    "url": "https://www.stats.gov.cn/english/PressRelease/202305/t20230517_1939625.html",
+    "web_ref": "turn278152301view2",
+    "key_lines": "81\u2013100"
+  },
+  {
+    "claim": "Lithuanian2019 gross earnings mechanically indexed1.289 due SSC change",
+    "url": "https://osp.stat.gov.lt/en/darbo-rinka-lietuvoje-2020/darbo-uzmokestis-darbo-sanaudos-ir-streikai/darbo-uzmokestis-darbo-laikas-ir-darbo-sanaudos",
+    "web_ref": "turn552633559view0",
+    "key_lines": "34\u201337",
+    "raw_status": "direct403"
+  },
+  {
+    "claim": "Romanian2018 SSC transfer reflected in gross nominal wages",
+    "url": "https://ec.europa.eu/eurostat/cache/metadata/en/lci_esqrs_ro.htm",
+    "web_ref": "turn552633559view1"
+  },
+  {
+    "claim": "EU indicative adequacy values not common indexation formula",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A32022L2041",
+    "web_ref": "turn552633559view2"
+  },
+  {
+    "claim": "2025partialannulment ofDirective5(2)/part5(3)",
+    "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2025-11/cp250136en.pdf",
+    "web_ref": "turn552633559view3",
+    "key_lines": "3\u20139"
+  },
+  {
+    "claim": "National indexation procedures differ, with formulaic cases",
+    "url": "https://www.eurofound.europa.eu/en/publications/all/minimum-wages-in-2026-annual-review",
+    "web_ref": "turn840314908search0"
+  }
+]

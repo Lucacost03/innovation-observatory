@@ -1,0 +1,1133 @@
+{
+  "concept": "Annual total-economy domestic-concept gross wages and salaries (D11) per employee hour worked, deflated by national-accounts GDP implicit deflator.",
+  "dataFormula": "Wreal_t = (1000*D11_CP_MNAC_t/SAL_DC_THS_HW_t) / (B1GQ_CP_MNAC_t/B1GQ_CLV20_MNAC_t). GrowthPct_t=100*(Wreal_t/Wreal_(t\u22121)\u22121).",
+  "years": [
+    2024,
+    2025
+  ],
+  "growthUnit": "ordinary annual percent change; separate LogPp column is100*ln(level ratio).",
+  "sourceVintage": "Eurostat datasets updated2026-12-18; retrieved2026-12-20. Revised/provisional temporal outcomes, not an as-of2023 forecast vintage. Empty raw status is not a guarantee of directly observed/error-free data.",
+  "sources": [
+    {
+      "file": "eurostat_income_nominal.json",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?lang=en&freq=A&sinceTimePeriod=1995&untilTimePeriod=2025&unit=CP_MNAC&na_item=D11&na_item=D1&na_item=B1GQ",
+      "sha256": "96074f8907695ba2db5cb8889de048f2c80f3cf60340e807ce2bacabb9ab9bdc",
+      "updated": "2026-12-18T11:00:00+0100",
+      "retrievedAt": "2026-12-20T13:50:17.752209+00:00"
+    },
+    {
+      "file": "eurostat_gdp_real.json",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?lang=en&freq=A&sinceTimePeriod=1995&untilTimePeriod=2025&unit=CLV20_MNAC&na_item=B1GQ",
+      "sha256": "03098ec23879d84bb8d1b743d1dc6234a4e5f9dcb8c2ece7686efc21db50d510",
+      "updated": "2026-12-18T11:00:00+0100",
+      "retrievedAt": "2026-12-20T13:50:17.417205+00:00"
+    },
+    {
+      "file": "eurostat_hours.json",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a10_e?lang=en&freq=A&sinceTimePeriod=1995&untilTimePeriod=2025&unit=THS_HW&nace_r2=TOTAL",
+      "sha256": "1aef569962352bc2b902e6c1ddfd928144d2dc3e590b491a8313c125273fb0e7",
+      "updated": "2026-12-18T11:00:00+0100",
+      "retrievedAt": "2026-12-20T13:50:17.654886+00:00"
+    }
+  ],
+  "coverage": {
+    "EuropeanPresets": 28,
+    "nationalCountriesPooled": 27,
+    "nationalYearObservations": 54,
+    "EU27AggregateYearObservationsSeparate": 2,
+    "unsupportedPrimaryWagePresets": [
+      "USA",
+      "CHN"
+    ]
+  },
+  "modelMapping": {
+    "nominalGrossHourlyWage": "row.wages / row.effectiveHours",
+    "paidHours": "row.effectiveHours = row.productionHours + row.researchHours; this includes funded business R&D hours. Do not divide wages only by productionHours.",
+    "closestExistingContractMetric": "100*((row.wages/(row.effectiveHours*row.producerPrice))/(previousRow.wages/(previousRow.effectiveHours*previousRow.producerPrice))-1). This should match row.realHourlyWageGrowth when payroll reconciles.",
+    "GDPDeflatorConsistentExtraOutcome": "deflator_t=row.nominalOutput/row.output; realHourly_t=row.wages/row.effectiveHours/deflator_t; growth=100*(realHourly_t/realHourly_previous\u22121). Prefer this mapping for a GDP-deflator-based target if the model GDP numerator/denominator share its published scope.",
+    "scopeDifference": "Eurostat D11 covers all domestic employees in market/nonmarket economy and hours actually worked, including public-sector employees, and broad ESA wages/salaries. Model wages are funded gross business-firm cash payroll (including R&D), with income withholding; the model has no corresponding explicit public-sector workforce or self-employed wage compensation, and no separate paid-leave adjustment. Its producerPrice is a goods producer price, not the total-economy GDP deflator.",
+    "scoringUse": "Guarded approximate additional outcome only. Do not describe this as an exact concept match, or use it alone to claim overall forecast improvement. Report mean bias/country deteriorations as well as pooled RMSE/MAE. Keep EU27 separate from member pooling; keep USA/China missing."
+  },
+  "countries": [
+    {
+      "code": "AUT",
+      "country": "Austria",
+      "pooledNationalScoreEligible": true,
+      "years": {
+        "2024": {
+          "realGrossHourlyWageGrowthPct": 3.4696951251399932,
+          "realGrossHourlyWageGrowthLogPp": 3.41085831169,
+          "nominalGrossHourlyWageGrowthPct": 8.101427875294643,
+          "GDPDeflatorGrowthPct": 4.476414804041395,
+          "employeeHoursGrowthPct": -0.6283473207289947,
+          "sourceStatusCurrent": {},
+          "sourceStatusPrevious": {},
+          "provisionalEitherEndpoint": false,
+          "breakCurrentEndpoint": false,
+          "definitionDiffersEitherEndpoint": false,
+          "status": "derived_revised_national_accounts"
+        },
+        "2025": {
+          "realGrossHourlyWageGrowthPct": 0.04167087703421668,
+          "realGrossHourlyWageGrowthLogPp": 0.0416621971806,
+          "nominalGrossHourlyWageGrowthPct": 3.0056882661995132,
+          "GDPDeflatorGrowthPct": 2.9627827720425826,
+          "employeeHoursGrowthPct": 0.7351004984913256,
+          "sourceStatusCurrent": {},
+          "sourceStatusPrevious": {},
+          "provisionalEitherEndpoint": false,
+          "breakCurrentEndpoint": false,
+          "definitionDiffersEitherEndpoint": false,
+          "status": "derived_revised_national_accounts"
+        }
+      }
+    },
+    {
+      "code": "BEL",
+      "country": "Belgium",
+      "pooledNationalScoreEligible": true,
+      "years": {
+        "2024": {
+          "realGrossHourlyWageGrowthPct": 1.4088567434717758,
+          "realGrossHourlyWageGrowthLogPp": 1.39902459655,
+          "nominalGrossHourlyWageGrowthPct": 3.210694927537716,
+          "GDPDeflatorGrowthPct": 1.7768055396343296,
+          "employeeHoursGrowthPct": -0.10384475381858271,
+          "sourceStatusCurrent": {},
+          "sourceStatusPrevious": {},
+          "provisionalEitherEndpoint": false,
+          "breakCurrentEndpoint": false,
+          "definitionDiffersEitherEndpoint": false,
+          "status": "derived_revised_national_accounts"
+        },
+        "2025": {
+          "realGrossHourlyWageGrowthPct": 0.5852472517158924,
+          "realGrossHourlyWageGrowthLogPp": 0.583541332533,
+          "nominalGrossHourlyWageGrowthPct": 3.10672460989867,
+          "GDPDeflatorGrowthPct": 2.5068063430411014,
+          "employeeHoursGrowthPct": 0.22873213893832567,
+          "sourceStatusCurrent": {
+            "wages_salaries": "p",
+            "gdp_nominal": "p",
+            "gdp_real": "p",
+            "hours_employee": "p"
+          },
+          "sourceStatusPrevious": {},
+          "provisionalEitherEndpoint": true,
+          "breakCurrentEndpoint": false,
+          "definitionDiffersEitherEndpoint": false,
+          "status": "derived_revised_national_accounts"
+        }
+      }
+    },
+    {
+      "code": "BGR",
+      "country": "Bulgaria",
+      "pooledNationalScoreEligible": true,
+      "years": {
+        "2024": {
+          "realGrossHourlyWageGrowthPct": 9.342431010274543,
+          "realGrossHourlyWageGrowthLogPp": 8.93143407264,
+          "nominalGrossHourlyWageGrowthPct": 17.17984890611193,
+          "GDPDeflatorGrowthPct": 7.16777359241616,
+          "employeeHoursGrowthPct": -1.5987721969377255,
+          "sourceStatusCurrent": {},
+          "sourceStatusPrevious": {},
+          "provisionalEitherEndpoint": false,
+          "breakCurrentEndpoint": false,
+          "definitionDiffersEitherEndpoint": false,
+          "status": "derived_revised_national_accounts"
+        },
+        "2025": {
+          "realGrossHourlyWageGrowthPct": -1.207127627987803,
+          "realGrossHourlyWageGrowthLogPp": -1.21447258206,
+          "nominalGrossHourlyWageGrowthPct": 6.165545785087345,
+          "GDPDeflatorGrowthPct": 7.46275843247497,
+          "employeeHoursGrowthPct": 0.3841249123323065,
+          "sourceStatusCurrent": {},
+          "sourceStatusPrevious": {},
+          "provisionalEitherEndpoint": false,
+          "breakCurrentEndpoint": false,
+          "definitionDiffersEitherEndpoint": false,
+          "status": "derived_revised_national_accounts"
+        }
+      }
+    },
+    {
+      "code": "HRV",
+      "country": "Croatia",
+      "pooledNationalScoreEligible": true,
+      "years": {
+        "2024": {
+          "realGrossHourlyWageGrowthPct": 6.968370353937781,
+          "realGrossHourlyWageGrowthLogPp": 6.73630006056,
+          "nominalGrossHourlyWageGrowthPct": 12.520718212281778,
+          "GDPDeflatorGrowthPct": 5.190644524209831,
+          "employeeHoursGrowthPct": 4.408335929547591,
+          "sourceStatusCurrent": {},
+          "sourceStatusPrevious": {},
+          "provisionalEitherEndpoint": false,
+          "breakCurrentEndpoint": false,
+          "definitionDiffersEitherEndpoint": false,
+          "status": "derived_revised_national_accounts"
+        },
+        "2025": {
+          "realGrossHourlyWageGrowthPct": 5.159971097476257,
+          "realGrossHourlyWageGrowthLogPp": 5.03125390261,
+          "nominalGrossHourlyWageGrowthPct": 9.442484536665162,
+          "GDPDeflatorGrowthPct": 4.072379817418281,
+          "employeeHoursGrowthPct": 0.1828851787032182,
+          "sourceStatusCurrent": {
+            "wages_salaries": "p",
+            "gdp_nominal": "p",
+            "gdp_real": "p",
+            "hours_employee": "p"
+          },
+          "sourceStatusPrevious": {},
+          "provisionalEitherEndpoint": true,
+          "breakCurrentEndpoint": false,
+          "definitionDiffersEitherEndpoint": false,
+          "status": "derived_revised_national_accounts"
+        }
+      }
+    },
+    {
+      "code": "CYP",
+      "country": "Cyprus",
+      "pooledNationalScoreEligible": true,
+      "years": {
+        "2024": {
+          "realGrossHourlyWageGrowthPct": 2.1646284246132463,
+          "realGrossHourlyWageGrowthLogPp": 2.14153303485,
+          "nominalGrossHourlyWageGrowthPct": 4.945643610271633,
+          "GDPDeflatorGrowthPct": 2.72209200904332,
+          "employeeHoursGrowthPct": 3.980676011059603,
+          "sourceStatusCurrent": {
+            "wages_salaries": "p",
+            "gdp_nominal": "p",
+            "gdp_real": "p"
+          },
+          "sourceStatusPrevious": {},
+          "provisionalEitherEndpoint": true,
+          "breakCurrentEndpoint": false,
+          "definitionDiffersEitherEndpoint": false,
+          "status": "derived_revised_national_accounts"
+        },
+        "2025": {
+          "realGrossHourlyWageGrowthPct": 3.2044081097127197,
+          "realGrossHourlyWageGrowthLogPp": 3.15413803897,
+          "nominalGrossHourlyWageGrowthPct": 3.961117389120883,
+          "GDPDeflatorGrowthPct": 0.7332141073259191,
+          "employeeHoursGrowthPct": 2.5121255540202503,
+          "sourceStatusCurrent": {
+            "wages_salaries": "p",
+            "gdp_nominal": "p",
+            "gdp_real": "p",
+            "hours_employee": "p"
+          },
+          "sourceStatusPrevious": {
+            "wages_salaries": "p",
+            "gdp_nominal": "p",
+            "gdp_real": "p"
+          },
+          "provisionalEitherEndpoint": true,
+          "breakCurrentEndpoint": false,
+          "definitionDiffersEitherEndpoint": false,
+          "status": "derived_revised_national_accounts"
+        }
+      }
+    },
+    {
+      "code": "CZE",
+      "country": "Czechia",
+      "pooledNationalScoreEligible": true,
+      "years": {
+        "2024": {
+          "realGrossHourlyWageGrowthPct": 0.12035443987619132,
+          "realGrossHourlyWageGrowthLogPp": 0.120282072025,
+          "nominalGrossHourlyWageGrowthPct": 4.107874493343244,
+          "GDPDeflatorGrowthPct": 3.982726664831948,
+          "employeeHoursGrowthPct": 1.9096903762362505,
+          "sourceStatusCurrent": {},
+          "sourceStatusPrevious": {},
+          "provisionalEitherEndpoint": false,
+          "breakCurrentEndpoint": false,
+          "definitionDiffersEitherEndpoint": false,
+          "status": "derived_revised_national_accounts"
+        },
+        "2025": {
+          "realGrossHourlyWageGrowthPct": 2.5303002026494825,
+          "realGrossHourlyWageGrowthLogPp": 2.4988180639,
+          "nominalGrossHourlyWageGrowthPct": 6.1422195589102335,
+          "GDPDeflatorGrowthPct": 3.522782386382839,
+          "employeeHoursGrowthPct": 1.092924029694875,
+          "sourceStatusCurrent": {},
+          "sourceStatusPrevious": {},
+          "provisionalEitherEndpoint": false,
+          "breakCurrentEndpoint": false,
+          "definitionDiffersEitherEndpoint": false,
+          "status": "derived_revised_national_accounts"
+        }
+      }
+    },
+    {
+      "code": "DNK",
+      "country": "Denmark",
+      "pooledNationalScoreEligible": true,
+      "years": {
+        "2024": {
+          "realGrossHourlyWageGrowthPct": 1.3918996892914315,
+          "realGrossHourlyWageGrowthLogPp": 1.38230172561,
+          "nominalGrossHourlyWageGrowthPct": 4.790831875332335,
+          "GDPDeflatorGrowthPct": 3.3522719244150068,
+          "employeeHoursGrowthPct": 0.5677096677717319,
+          "sourceStatusCurrent": {},
+          "sourceStatusPrevious": {},
+          "provisionalEitherEndpoint": false,
+          "breakCurrentEndpoint": false,
+          "definitionDiffersEitherEndpoint": false,
+          "status": "derived_revised_national_accounts"
+        },
+        "2025": {
+          "realGrossHourlyWageGrowthPct": 2.513934356106451,
+          "realGrossHourlyWageGrowthLogPp": 2.48285482902,
+          "nominalGrossHourlyWageGrowthPct": 3.504641850740997,
+          "GDPDeflatorGrowthPct": 0.9664125181982675,
+          "employeeHoursGrowthPct": 0.7096148918867673,
+          "sourceStatusCurrent": {},
+          "sourceStatusPrevious": {},
+          "provisionalEitherEndpoint": false,
+          "breakCurrentEndpoint": false,
+          "definitionDiffersEitherEndpoint": false,
+          "status": "derived_revised_national_accounts"
+        }
+      }
+    },
+    {
+      "code": "EST",
+      "country": "Estonia",
+      "pooledNationalScoreEligible": true,
+      "years": {
+        "2024": {
+          "realGrossHourlyWageGrowthPct": 1.6622611721222702,
+          "realGrossHourlyWageGrowthLogPp": 1.64859682734,
+          "nominalGrossHourlyWageGrowthPct": 6.1467433339496225,
+          "GDPDeflatorGrowthPct": 4.411157208951577,
+          "employeeHoursGrowthPct": -0.4275674809245844,
+          "sourceStatusCurrent": {},
+          "sourceStatusPrevious": {},
+          "provisionalEitherEndpoint": false,
+          "breakCurrentEndpoint": false,
+          "definitionDiffersEitherEndpoint": false,
+          "status": "derived_revised_national_accounts"
+        },
+        "2025": {
+          "realGrossHourlyWageGrowthPct": 1.6108506205239292,
+          "realGrossHourlyWageGrowthLogPp": 1.59801409023,
+          "nominalGrossHourlyWageGrowthPct": 5.334424688197803,
+          "GDPDeflatorGrowthPct": 3.664543742100501,
+          "employeeHoursGrowthPct": -0.16825090816700028,
+          "sourceStatusCurrent": {},
+          "sourceStatusPrevious": {},
+          "provisionalEitherEndpoint": false,
+          "breakCurrentEndpoint": false,
+          "definitionDiffersEitherEndpoint": false,
+          "status": "derived_revised_national_accounts"
+        }
+      }
+    },
+    {
+      "code": "FIN",
+      "country": "Finland",
+      "pooledNationalScoreEligible": true,
+      "years": {
+        "2024": {
+          "realGrossHourlyWageGrowthPct": 2.1522132752641587,
+          "realGrossHourlyWageGrowthLogPp": 2.12938019582,
+          "nominalGrossHourlyWageGrowthPct": 2.461142430681895,
+          "GDPDeflatorGrowthPct": 0.3024204227642935,
+          "employeeHoursGrowthPct": -0.5147078432941266,
+          "sourceStatusCurrent": {},
+          "sourceStatusPrevious": {},
+          "provisionalEitherEndpoint": false,
+          "breakCurrentEndpoint": false,
+          "definitionDiffersEitherEndpoint": false,
+          "status": "derived_revised_national_accounts"
+        },
+        "2025": {
+          "realGrossHourlyWageGrowthPct": 1.9706110774237784,
+          "realGrossHourlyWageGrowthLogPp": 1.95144590851,
+          "nominalGrossHourlyWageGrowthPct": 3.1982836647876045,
+          "GDPDeflatorGrowthPct": 1.2039474653172233,
+          "employeeHoursGrowthPct": -1.0320609049967788,
+          "sourceStatusCurrent": {},
+          "sourceStatusPrevious": {},
+          "provisionalEitherEndpoint": false,
+          "breakCurrentEndpoint": false,
+          "definitionDiffersEitherEndpoint": false,
+          "status": "derived_revised_national_accounts"
+        }
+      }
+    },
+    {
+      "code": "FRA",
+      "country": "France",
+      "pooledNationalScoreEligible": true,
+      "years": {
+        "2024": {
+          "realGrossHourlyWageGrowthPct": -0.2135107392081781,
+          "realGrossHourlyWageGrowthLogPp": -0.213738998567,
+          "nominalGrossHourlyWageGrowthPct": 1.8254859273796775,
+          "GDPDeflatorGrowthPct": 2.043359458834515,
+          "employeeHoursGrowthPct": 1.27177775817775,
+          "sourceStatusCurrent": {
+            "wages_salaries": "p",
+            "gdp_nominal": "p",
+            "gdp_real": "p",
+            "hours_employee": "p"
+          },
+          "sourceStatusPrevious": {},
+          "provisionalEitherEndpoint": true,
+          "breakCurrentEndpoint": false,
+          "definitionDiffersEitherEndpoint": false,
+          "status": "derived_revised_national_accounts"
+        },
+        "2025": {
+          "realGrossHourlyWageGrowthPct": 1.5218779835342255,
+          "realGrossHourlyWageGrowthLogPp": 1.51041359048,
+          "nominalGrossHourlyWageGrowthPct": 2.6268787202222255,
+          "GDPDeflatorGrowthPct": 1.0884360679513039,
+          "employeeHoursGrowthPct": -1.0116995017254382,
+          "sourceStatusCurrent": {
+            "wages_salaries": "p",
+            "gdp_nominal": "p",
+            "gdp_real": "p",
+            "hours_employee": "p"
+          },
+          "sourceStatusPrevious": {
+            "wages_salaries": "p",
+            "gdp_nominal": "p",
+            "gdp_real": "p",
+            "hours_employee": "p"
+          },
+          "provisionalEitherEndpoint": true,
+          "breakCurrentEndpoint": false,
+          "definitionDiffersEitherEndpoint": false,
+          "status": "derived_revised_national_accounts"
+        }
+      }
+    },
+    {
+      "code": "DEU",
+      "country": "Germany",
+      "pooledNationalScoreEligible": true,
+      "years": {
+        "2024": {
+          "realGrossHourlyWageGrowthPct": 1.5612908263807235,
+          "realGrossHourlyWageGrowthLogPp": 1.5492280754,
+          "nominalGrossHourlyWageGrowthPct": 4.712248891603821,
+          "GDPDeflatorGrowthPct": 3.1025187254580144,
+          "employeeHoursGrowthPct": 0.7420877450041496,
+          "sourceStatusCurrent": {
+            "wages_salaries": "p",
+            "gdp_nominal": "p",
+            "gdp_real": "p",
+            "hours_employee": "p"
+          },
+          "sourceStatusPrevious": {
+            "wages_salaries": "p",
+            "gdp_nominal": "p",
+            "gdp_real": "p",
+            "hours_employee": "p"
+          },
+          "provisionalEitherEndpoint": true,
+          "breakCurrentEndpoint": false,
+          "definitionDiffersEitherEndpoint": false,
+          "status": "derived_revised_national_accounts"
+        },
+        "2025": {
+          "realGrossHourlyWageGrowthPct": 1.8478269196843256,
+          "realGrossHourlyWageGrowthLogPp": 1.83096203711,
+          "nominalGrossHourlyWageGrowthPct": 4.922184856419465,
+          "GDPDeflatorGrowthPct": 3.0185798069250147,
+          "employeeHoursGrowthPct": -0.5204960174648332,
+          "sourceStatusCurrent": {
+            "wages_salaries": "p",
+            "gdp_nominal": "p",
+            "gdp_real": "p",
+            "hours_employee": "p"
+          },
+          "sourceStatusPrevious": {
+            "wages_salaries": "p",
+            "gdp_nominal": "p",
+            "gdp_real": "p",
+            "hours_employee": "p"
+          },
+          "provisionalEitherEndpoint": true,
+          "breakCurrentEndpoint": false,
+          "definitionDiffersEitherEndpoint": false,
+          "status": "derived_revised_national_accounts"
+        }
+      }
+    },
+    {
+      "code": "GRC",
+      "country": "Greece",
+      "pooledNationalScoreEligible": true,
+      "years": {
+        "2024": {
+          "realGrossHourlyWageGrowthPct": 2.7389865118844225,
+          "realGrossHourlyWageGrowthLogPp": 2.7021474412,
+          "nominalGrossHourlyWageGrowthPct": 6.240488181834247,
+          "GDPDeflatorGrowthPct": 3.408152823214783,
+          "employeeHoursGrowthPct": 1.2084886216460644,
+          "sourceStatusCurrent": {
+            "wages_salaries": "p",
+            "gdp_nominal": "p",
+            "gdp_real": "p",
+            "hours_employee": "p"
+          },
+          "sourceStatusPrevious": {
+            "hours_employee": "p"
+          },
+          "provisionalEitherEndpoint": true,
+          "breakCurrentEndpoint": false,
+          "definitionDiffersEitherEndpoint": false,
+          "status": "derived_revised_national_accounts"
+        },
+        "2025": {
+          "realGrossHourlyWageGrowthPct": 2.106714939663168,
+          "realGrossHourlyWageGrowthLogPp": 2.08483052827,
+          "nominalGrossHourlyWageGrowthPct": 5.1088613204532285,
+          "GDPDeflatorGrowthPct": 2.940204650112044,
+          "employeeHoursGrowthPct": 1.6643424283184327,
+          "sourceStatusCurrent": {
+            "wages_salaries": "p",
+            "gdp_nominal": "p",
+            "gdp_real": "p",
+            "hours_employee": "p"
+          },
+          "sourceStatusPrevious": {
+            "wages_salaries": "p",
+            "gdp_nominal": "p",
+            "gdp_real": "p",
+            "hours_employee": "p"
+          },
+          "provisionalEitherEndpoint": true,
+          "breakCurrentEndpoint": false,
+          "definitionDiffersEitherEndpoint": false,
+          "status": "derived_revised_national_accounts"
+        }
+      }
+    },
+    {
+      "code": "HUN",
+      "country": "Hungary",
+      "pooledNationalScoreEligible": true,
+      "years": {
+        "2024": {
+          "realGrossHourlyWageGrowthPct": 5.3168046006979,
+          "realGrossHourlyWageGrowthLogPp": 5.1802808268,
+          "nominalGrossHourlyWageGrowthPct": 13.18842617218765,
+          "GDPDeflatorGrowthPct": 7.474231298727063,
+          "employeeHoursGrowthPct": -0.5093188644436752,
+          "sourceStatusCurrent": {},
+          "sourceStatusPrevious": {},
+          "provisionalEitherEndpoint": false,
+          "breakCurrentEndpoint": false,
+          "definitionDiffersEitherEndpoint": false,
+          "status": "derived_revised_national_accounts"
+        },
+        "2025": {
+          "realGrossHourlyWageGrowthPct": 1.5758999441341404,
+          "realGrossHourlyWageGrowthLogPp": 1.56361157458,
+          "nominalGrossHourlyWageGrowthPct": 8.069825073338887,
+          "GDPDeflatorGrowthPct": 6.393175086356129,
+          "employeeHoursGrowthPct": 0.2755506701239474,
+          "sourceStatusCurrent": {
+            "wages_salaries": "p",
+            "gdp_nominal": "p",
+            "gdp_real": "p",
+            "hours_employee": "p"
+          },
+          "sourceStatusPrevious": {},
+          "provisionalEitherEndpoint": true,
+          "breakCurrentEndpoint": false,
+          "definitionDiffersEitherEndpoint": false,
+          "status": "derived_revised_national_accounts"
+        }
+      }
+    },
+    {
+      "code": "IRL",
+      "country": "Ireland",
+      "pooledNationalScoreEligible": true,
+      "years": {
+        "2024": {
+          "realGrossHourlyWageGrowthPct": 2.3712906388384303,
+          "realGrossHourlyWageGrowthLogPp": 2.34361224536,
+          "nominalGrossHourlyWageGrowthPct": 6.5986502806938185,
+          "GDPDeflatorGrowthPct": 4.129438649544759,
+          "employeeHoursGrowthPct": 2.5218265570430276,
+          "sourceStatusCurrent": {},
+          "sourceStatusPrevious": {},
+          "provisionalEitherEndpoint": false,
+          "breakCurrentEndpoint": false,
+          "definitionDiffersEitherEndpoint": false,
+          "status": "derived_revised_national_accounts"
+        },
+        "2025": {
+          "realGrossHourlyWageGrowthPct": 6.464108280787739,
+          "realGrossHourlyWageGrowthLogPp": 6.2637730912,
+          "nominalGrossHourlyWageGrowthPct": 5.711535731109829,
+          "GDPDeflatorGrowthPct": -0.7068791179856371,
+          "employeeHoursGrowthPct": 0.9726982875724044,
+          "sourceStatusCurrent": {},
+          "sourceStatusPrevious": {},
+          "provisionalEitherEndpoint": false,
+          "breakCurrentEndpoint": false,
+          "definitionDiffersEitherEndpoint": false,
+          "status": "derived_revised_national_accounts"
+        }
+      }
+    },
+    {
+      "code": "ITA",
+      "country": "Italy",
+      "pooledNationalScoreEligible": true,
+      "years": {
+        "2024": {
+          "realGrossHourlyWageGrowthPct": -0.2696960158641737,
+          "realGrossHourlyWageGrowthLogPp": -0.270060350511,
+          "nominalGrossHourlyWageGrowthPct": 1.8510633926953401,
+          "GDPDeflatorGrowthPct": 2.1264944792815044,
+          "employeeHoursGrowthPct": 3.3972694695049377,
+          "sourceStatusCurrent": {},
+          "sourceStatusPrevious": {},
+          "provisionalEitherEndpoint": false,
+          "breakCurrentEndpoint": false,
+          "definitionDiffersEitherEndpoint": false,
+          "status": "derived_revised_national_accounts"
+        },
+        "2025": {
+          "realGrossHourlyWageGrowthPct": 0.7920274920453885,
+          "realGrossHourlyWageGrowthLogPp": 0.788907418136,
+          "nominalGrossHourlyWageGrowthPct": 2.6387390078950634,
+          "GDPDeflatorGrowthPct": 1.8321999882815243,
+          "employeeHoursGrowthPct": 0.9708408024388993,
+          "sourceStatusCurrent": {},
+          "sourceStatusPrevious": {},
+          "provisionalEitherEndpoint": false,
+          "breakCurrentEndpoint": false,
+          "definitionDiffersEitherEndpoint": false,
+          "status": "derived_revised_national_accounts"
+        }
+      }
+    },
+    {
+      "code": "LVA",
+      "country": "Latvia",
+      "pooledNationalScoreEligible": true,
+      "years": {
+        "2024": {
+          "realGrossHourlyWageGrowthPct": 1.0664087960053692,
+          "realGrossHourlyWageGrowthLogPp": 1.06076276188,
+          "nominalGrossHourlyWageGrowthPct": 4.755259984407778,
+          "GDPDeflatorGrowthPct": 3.6499280341447005,
+          "employeeHoursGrowthPct": 2.130594572823852,
+          "sourceStatusCurrent": {},
+          "sourceStatusPrevious": {},
+          "provisionalEitherEndpoint": false,
+          "breakCurrentEndpoint": false,
+          "definitionDiffersEitherEndpoint": false,
+          "status": "derived_revised_national_accounts"
+        },
+        "2025": {
+          "realGrossHourlyWageGrowthPct": 1.3515019098067516,
+          "realGrossHourlyWageGrowthLogPp": 1.34245058409,
+          "nominalGrossHourlyWageGrowthPct": 5.266546006100481,
+          "GDPDeflatorGrowthPct": 3.862837770996186,
+          "employeeHoursGrowthPct": -0.06197973663540912,
+          "sourceStatusCurrent": {},
+          "sourceStatusPrevious": {},
+          "provisionalEitherEndpoint": false,
+          "breakCurrentEndpoint": false,
+          "definitionDiffersEitherEndpoint": false,
+          "status": "derived_revised_national_accounts"
+        }
+      }
+    },
+    {
+      "code": "LTU",
+      "country": "Lithuania",
+      "pooledNationalScoreEligible": true,
+      "years": {
+        "2024": {
+          "realGrossHourlyWageGrowthPct": 4.040364936128249,
+          "realGrossHourlyWageGrowthLogPp": 3.96087622306,
+          "nominalGrossHourlyWageGrowthPct": 6.715704814742307,
+          "GDPDeflatorGrowthPct": 2.5714441515745534,
+          "employeeHoursGrowthPct": 2.819969675439782,
+          "sourceStatusCurrent": {},
+          "sourceStatusPrevious": {},
+          "provisionalEitherEndpoint": false,
+          "breakCurrentEndpoint": false,
+          "definitionDiffersEitherEndpoint": false,
+          "status": "derived_revised_national_accounts"
+        },
+        "2025": {
+          "realGrossHourlyWageGrowthPct": 5.106450869560253,
+          "realGrossHourlyWageGrowthLogPp": 4.98034684122,
+          "nominalGrossHourlyWageGrowthPct": 8.844929832023807,
+          "GDPDeflatorGrowthPct": 3.5568501558328913,
+          "employeeHoursGrowthPct": 0.5143405772806142,
+          "sourceStatusCurrent": {},
+          "sourceStatusPrevious": {},
+          "provisionalEitherEndpoint": false,
+          "breakCurrentEndpoint": false,
+          "definitionDiffersEitherEndpoint": false,
+          "status": "derived_revised_national_accounts"
+        }
+      }
+    },
+    {
+      "code": "LUX",
+      "country": "Luxembourg",
+      "pooledNationalScoreEligible": true,
+      "years": {
+        "2024": {
+          "realGrossHourlyWageGrowthPct": -1.9328441724474898,
+          "realGrossHourlyWageGrowthLogPp": -1.95176784583,
+          "nominalGrossHourlyWageGrowthPct": 2.17400677758679,
+          "GDPDeflatorGrowthPct": 4.187794491799424,
+          "employeeHoursGrowthPct": 1.1572046569368277,
+          "sourceStatusCurrent": {
+            "wages_salaries": "p",
+            "gdp_nominal": "p",
+            "gdp_real": "p",
+            "hours_employee": "p"
+          },
+          "sourceStatusPrevious": {},
+          "provisionalEitherEndpoint": true,
+          "breakCurrentEndpoint": false,
+          "definitionDiffersEitherEndpoint": false,
+          "status": "derived_revised_national_accounts"
+        },
+        "2025": {
+          "realGrossHourlyWageGrowthPct": 1.5856262096480833,
+          "realGrossHourlyWageGrowthLogPp": 1.57318648351,
+          "nominalGrossHourlyWageGrowthPct": 4.813467870208132,
+          "GDPDeflatorGrowthPct": 3.1774590371144606,
+          "employeeHoursGrowthPct": 0.3906803759204047,
+          "sourceStatusCurrent": {
+            "wages_salaries": "p",
+            "gdp_nominal": "p",
+            "gdp_real": "p",
+            "hours_employee": "p"
+          },
+          "sourceStatusPrevious": {
+            "wages_salaries": "p",
+            "gdp_nominal": "p",
+            "gdp_real": "p",
+            "hours_employee": "p"
+          },
+          "provisionalEitherEndpoint": true,
+          "breakCurrentEndpoint": false,
+          "definitionDiffersEitherEndpoint": false,
+          "status": "derived_revised_national_accounts"
+        }
+      }
+    },
+    {
+      "code": "MLT",
+      "country": "Malta",
+      "pooledNationalScoreEligible": true,
+      "years": {
+        "2024": {
+          "realGrossHourlyWageGrowthPct": 4.3077740836376055,
+          "realGrossHourlyWageGrowthLogPp": 4.2175709041,
+          "nominalGrossHourlyWageGrowthPct": 9.314844238250043,
+          "GDPDeflatorGrowthPct": 4.800284732765592,
+          "employeeHoursGrowthPct": 4.15776739529452,
+          "sourceStatusCurrent": {},
+          "sourceStatusPrevious": {},
+          "provisionalEitherEndpoint": false,
+          "breakCurrentEndpoint": false,
+          "definitionDiffersEitherEndpoint": false,
+          "status": "derived_revised_national_accounts"
+        },
+        "2025": {
+          "realGrossHourlyWageGrowthPct": 1.131016661435491,
+          "realGrossHourlyWageGrowthLogPp": 1.12466848902,
+          "nominalGrossHourlyWageGrowthPct": 3.2291337072045234,
+          "GDPDeflatorGrowthPct": 2.074652381014408,
+          "employeeHoursGrowthPct": 4.969822217416198,
+          "sourceStatusCurrent": {},
+          "sourceStatusPrevious": {},
+          "provisionalEitherEndpoint": false,
+          "breakCurrentEndpoint": false,
+          "definitionDiffersEitherEndpoint": false,
+          "status": "derived_revised_national_accounts"
+        }
+      }
+    },
+    {
+      "code": "NLD",
+      "country": "Netherlands",
+      "pooledNationalScoreEligible": true,
+      "years": {
+        "2024": {
+          "realGrossHourlyWageGrowthPct": 0.04514553967966961,
+          "realGrossHourlyWageGrowthLogPp": 0.0451353521741,
+          "nominalGrossHourlyWageGrowthPct": 5.124852567419724,
+          "GDPDeflatorGrowthPct": 5.077414800890234,
+          "employeeHoursGrowthPct": 1.7989287826166045,
+          "sourceStatusCurrent": {
+            "hours_employee": "p"
+          },
+          "sourceStatusPrevious": {},
+          "provisionalEitherEndpoint": true,
+          "breakCurrentEndpoint": false,
+          "definitionDiffersEitherEndpoint": false,
+          "status": "derived_revised_national_accounts"
+        },
+        "2025": {
+          "realGrossHourlyWageGrowthPct": 2.469893459801531,
+          "realGrossHourlyWageGrowthLogPp": 2.43988471038,
+          "nominalGrossHourlyWageGrowthPct": 5.896368146837339,
+          "GDPDeflatorGrowthPct": 3.343884307442835,
+          "employeeHoursGrowthPct": 0.4315586978361763,
+          "sourceStatusCurrent": {
+            "hours_employee": "p"
+          },
+          "sourceStatusPrevious": {
+            "hours_employee": "p"
+          },
+          "provisionalEitherEndpoint": true,
+          "breakCurrentEndpoint": false,
+          "definitionDiffersEitherEndpoint": false,
+          "status": "derived_revised_national_accounts"
+        }
+      }
+    },
+    {
+      "code": "POL",
+      "country": "Poland",
+      "pooledNationalScoreEligible": true,
+      "years": {
+        "2024": {
+          "realGrossHourlyWageGrowthPct": 9.383443140891124,
+          "realGrossHourlyWageGrowthLogPp": 8.96893501425,
+          "nominalGrossHourlyWageGrowthPct": 13.828752080053764,
+          "GDPDeflatorGrowthPct": 4.063968742904023,
+          "employeeHoursGrowthPct": -0.3582844068730773,
+          "sourceStatusCurrent": {},
+          "sourceStatusPrevious": {},
+          "provisionalEitherEndpoint": false,
+          "breakCurrentEndpoint": false,
+          "definitionDiffersEitherEndpoint": false,
+          "status": "derived_revised_national_accounts"
+        },
+        "2025": {
+          "realGrossHourlyWageGrowthPct": 5.301886039506898,
+          "realGrossHourlyWageGrowthLogPp": 5.16611440958,
+          "nominalGrossHourlyWageGrowthPct": 8.215174643630974,
+          "GDPDeflatorGrowthPct": 2.7666062920411294,
+          "employeeHoursGrowthPct": 0.007581330397377073,
+          "sourceStatusCurrent": {},
+          "sourceStatusPrevious": {},
+          "provisionalEitherEndpoint": false,
+          "breakCurrentEndpoint": false,
+          "definitionDiffersEitherEndpoint": false,
+          "status": "derived_revised_national_accounts"
+        }
+      }
+    },
+    {
+      "code": "PRT",
+      "country": "Portugal",
+      "pooledNationalScoreEligible": true,
+      "years": {
+        "2024": {
+          "realGrossHourlyWageGrowthPct": 1.5542147724031397,
+          "realGrossHourlyWageGrowthLogPp": 1.54226055859,
+          "nominalGrossHourlyWageGrowthPct": 6.494931060645226,
+          "GDPDeflatorGrowthPct": 4.865102151718537,
+          "employeeHoursGrowthPct": 2.0321589878360857,
+          "sourceStatusCurrent": {},
+          "sourceStatusPrevious": {},
+          "provisionalEitherEndpoint": false,
+          "breakCurrentEndpoint": false,
+          "definitionDiffersEitherEndpoint": false,
+          "status": "derived_revised_national_accounts"
+        },
+        "2025": {
+          "realGrossHourlyWageGrowthPct": 1.6732099838558723,
+          "realGrossHourlyWageGrowthLogPp": 1.65936603783,
+          "nominalGrossHourlyWageGrowthPct": 5.751996789555092,
+          "GDPDeflatorGrowthPct": 4.011663255942821,
+          "employeeHoursGrowthPct": 1.2688592560693879,
+          "sourceStatusCurrent": {
+            "wages_salaries": "p",
+            "gdp_nominal": "p",
+            "gdp_real": "p",
+            "hours_employee": "p"
+          },
+          "sourceStatusPrevious": {},
+          "provisionalEitherEndpoint": true,
+          "breakCurrentEndpoint": false,
+          "definitionDiffersEitherEndpoint": false,
+          "status": "derived_revised_national_accounts"
+        }
+      }
+    },
+    {
+      "code": "ROU",
+      "country": "Romania",
+      "pooledNationalScoreEligible": true,
+      "years": {
+        "2024": {
+          "realGrossHourlyWageGrowthPct": -1.7921449474205153,
+          "realGrossHourlyWageGrowthLogPp": -1.8083983476,
+          "nominalGrossHourlyWageGrowthPct": 8.119059686331465,
+          "GDPDeflatorGrowthPct": 10.092069140652015,
+          "employeeHoursGrowthPct": 1.4750419174832663,
+          "sourceStatusCurrent": {},
+          "sourceStatusPrevious": {},
+          "provisionalEitherEndpoint": false,
+          "breakCurrentEndpoint": false,
+          "definitionDiffersEitherEndpoint": false,
+          "status": "derived_revised_national_accounts"
+        },
+        "2025": {
+          "realGrossHourlyWageGrowthPct": -2.1040716636189116,
+          "realGrossHourlyWageGrowthLogPp": -2.12652273425,
+          "nominalGrossHourlyWageGrowthPct": 6.088607823685566,
+          "GDPDeflatorGrowthPct": 8.368764285147012,
+          "employeeHoursGrowthPct": 2.115515577110827,
+          "sourceStatusCurrent": {
+            "wages_salaries": "p",
+            "gdp_nominal": "p",
+            "gdp_real": "p",
+            "hours_employee": "p"
+          },
+          "sourceStatusPrevious": {},
+          "provisionalEitherEndpoint": true,
+          "breakCurrentEndpoint": false,
+          "definitionDiffersEitherEndpoint": false,
+          "status": "derived_revised_national_accounts"
+        }
+      }
+    },
+    {
+      "code": "SVK",
+      "country": "Slovakia",
+      "pooledNationalScoreEligible": true,
+      "years": {
+        "2024": {
+          "realGrossHourlyWageGrowthPct": 2.190304038937052,
+          "realGrossHourlyWageGrowthLogPp": 2.16666148636,
+          "nominalGrossHourlyWageGrowthPct": 5.930637695035035,
+          "GDPDeflatorGrowthPct": 3.6601649157071314,
+          "employeeHoursGrowthPct": 0.03689763678536018,
+          "sourceStatusCurrent": {},
+          "sourceStatusPrevious": {},
+          "provisionalEitherEndpoint": false,
+          "breakCurrentEndpoint": false,
+          "definitionDiffersEitherEndpoint": false,
+          "status": "derived_revised_national_accounts"
+        },
+        "2025": {
+          "realGrossHourlyWageGrowthPct": 3.6514601724497497,
+          "realGrossHourlyWageGrowthLogPp": 3.58637403224,
+          "nominalGrossHourlyWageGrowthPct": 7.972695747424252,
+          "GDPDeflatorGrowthPct": 4.169005982722629,
+          "employeeHoursGrowthPct": -0.9970765304858409,
+          "sourceStatusCurrent": {},
+          "sourceStatusPrevious": {},
+          "provisionalEitherEndpoint": false,
+          "breakCurrentEndpoint": false,
+          "definitionDiffersEitherEndpoint": false,
+          "status": "derived_revised_national_accounts"
+        }
+      }
+    },
+    {
+      "code": "SVN",
+      "country": "Slovenia",
+      "pooledNationalScoreEligible": true,
+      "years": {
+        "2024": {
+          "realGrossHourlyWageGrowthPct": 0.9555410725847313,
+          "realGrossHourlyWageGrowthLogPp": 0.951004654461,
+          "nominalGrossHourlyWageGrowthPct": 4.125573119332238,
+          "GDPDeflatorGrowthPct": 3.1400277908101293,
+          "employeeHoursGrowthPct": 1.6148577411531972,
+          "sourceStatusCurrent": {},
+          "sourceStatusPrevious": {},
+          "provisionalEitherEndpoint": false,
+          "breakCurrentEndpoint": false,
+          "definitionDiffersEitherEndpoint": false,
+          "status": "derived_revised_national_accounts"
+        },
+        "2025": {
+          "realGrossHourlyWageGrowthPct": 3.5471800442173462,
+          "realGrossHourlyWageGrowthLogPp": 3.48571686856,
+          "nominalGrossHourlyWageGrowthPct": 7.552690750145463,
+          "GDPDeflatorGrowthPct": 3.8682953075531934,
+          "employeeHoursGrowthPct": -0.8210742633436241,
+          "sourceStatusCurrent": {},
+          "sourceStatusPrevious": {},
+          "provisionalEitherEndpoint": false,
+          "breakCurrentEndpoint": false,
+          "definitionDiffersEitherEndpoint": false,
+          "status": "derived_revised_national_accounts"
+        }
+      }
+    },
+    {
+      "code": "ESP",
+      "country": "Spain",
+      "pooledNationalScoreEligible": true,
+      "years": {
+        "2024": {
+          "realGrossHourlyWageGrowthPct": 1.1378299989774021,
+          "realGrossHourlyWageGrowthLogPp": 1.13140540121,
+          "nominalGrossHourlyWageGrowthPct": 4.226174831923313,
+          "GDPDeflatorGrowthPct": 3.0536000555285048,
+          "employeeHoursGrowthPct": 2.8613244117806635,
+          "sourceStatusCurrent": {
+            "wages_salaries": "p",
+            "gdp_nominal": "p",
+            "gdp_real": "p",
+            "hours_employee": "p"
+          },
+          "sourceStatusPrevious": {},
+          "provisionalEitherEndpoint": true,
+          "breakCurrentEndpoint": false,
+          "definitionDiffersEitherEndpoint": false,
+          "status": "derived_revised_national_accounts"
+        },
+        "2025": {
+          "realGrossHourlyWageGrowthPct": 2.165506633738268,
+          "realGrossHourlyWageGrowthLogPp": 2.14239263364,
+          "nominalGrossHourlyWageGrowthPct": 5.279534507993677,
+          "GDPDeflatorGrowthPct": 3.0480227398023363,
+          "employeeHoursGrowthPct": 2.2542841315218887,
+          "sourceStatusCurrent": {
+            "wages_salaries": "p",
+            "gdp_nominal": "p",
+            "gdp_real": "p",
+            "hours_employee": "p"
+          },
+          "sourceStatusPrevious": {
+            "wages_salaries": "p",
+            "gdp_nominal": "p",
+            "gdp_real": "p",
+            "hours_employee": "p"
+          },
+          "provisionalEitherEndpoint": true,
+          "breakCurrentEndpoint": false,
+          "definitionDiffersEitherEndpoint": false,
+          "status": "derived_revised_national_accounts"
+        }
+      }
+    },
+    {
+      "code": "SWE",
+      "country": "Sweden",
+      "pooledNationalScoreEligible": true,
+      "years": {
+        "2024": {
+          "realGrossHourlyWageGrowthPct": 1.0045564127214357,
+          "realGrossHourlyWageGrowthLogPp": 0.999544283088,
+          "nominalGrossHourlyWageGrowthPct": 3.867497251985208,
+          "GDPDeflatorGrowthPct": 2.8344670193942045,
+          "employeeHoursGrowthPct": -0.35107873830243497,
+          "sourceStatusCurrent": {},
+          "sourceStatusPrevious": {},
+          "provisionalEitherEndpoint": false,
+          "breakCurrentEndpoint": false,
+          "definitionDiffersEitherEndpoint": false,
+          "status": "derived_revised_national_accounts"
+        },
+        "2025": {
+          "realGrossHourlyWageGrowthPct": 2.328404488265079,
+          "realGrossHourlyWageGrowthLogPp": 2.30171071639,
+          "nominalGrossHourlyWageGrowthPct": 3.974299571566964,
+          "GDPDeflatorGrowthPct": 1.608444000711362,
+          "employeeHoursGrowthPct": -0.6953694439603697,
+          "sourceStatusCurrent": {},
+          "sourceStatusPrevious": {},
+          "provisionalEitherEndpoint": false,
+          "breakCurrentEndpoint": false,
+          "definitionDiffersEitherEndpoint": false,
+          "status": "derived_revised_national_accounts"
+        }
+      }
+    },
+    {
+      "code": "EU27",
+      "country": "European Union (EU27)",
+      "pooledNationalScoreEligible": false,
+      "years": {
+        "2024": {
+          "realGrossHourlyWageGrowthPct": 1.2981368406806526,
+          "realGrossHourlyWageGrowthLogPp": 1.28978326087,
+          "nominalGrossHourlyWageGrowthPct": 4.680361804717137,
+          "GDPDeflatorGrowthPct": 3.338881710768038,
+          "employeeHoursGrowthPct": 1.300878284829876,
+          "sourceStatusCurrent": {},
+          "sourceStatusPrevious": {},
+          "provisionalEitherEndpoint": false,
+          "breakCurrentEndpoint": false,
+          "definitionDiffersEitherEndpoint": false,
+          "status": "derived_revised_national_accounts"
+        },
+        "2025": {
+          "realGrossHourlyWageGrowthPct": 1.7332294915918478,
+          "realGrossHourlyWageGrowthLogPp": 1.71838040247,
+          "nominalGrossHourlyWageGrowthPct": 4.482178532080194,
+          "GDPDeflatorGrowthPct": 2.702115183683218,
+          "employeeHoursGrowthPct": 0.36134791506430286,
+          "sourceStatusCurrent": {},
+          "sourceStatusPrevious": {},
+          "provisionalEitherEndpoint": false,
+          "breakCurrentEndpoint": false,
+          "definitionDiffersEitherEndpoint": false,
+          "status": "derived_revised_national_accounts"
+        }
+      }
+    },
+    {
+      "code": "USA",
+      "country": "United States",
+      "pooledNationalScoreEligible": false,
+      "years": {
+        "2024": {
+          "realGrossHourlyWageGrowthPct": null,
+          "status": "unsupported_matched_total_economy_employee_hour_gross_wages"
+        },
+        "2025": {
+          "realGrossHourlyWageGrowthPct": null,
+          "status": "unsupported_matched_total_economy_employee_hour_gross_wages"
+        }
+      }
+    },
+    {
+      "code": "CHN",
+      "country": "China",
+      "pooledNationalScoreEligible": false,
+      "years": {
+        "2024": {
+          "realGrossHourlyWageGrowthPct": null,
+          "status": "unsupported_matched_total_economy_employee_hour_gross_wages"
+        },
+        "2025": {
+          "realGrossHourlyWageGrowthPct": null,
+          "status": "unsupported_matched_total_economy_employee_hour_gross_wages"
+        }
+      }
+    }
+  ]
+}

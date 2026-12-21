@@ -1,0 +1,978 @@
+{
+  "status": "PASS",
+  "source": "Retained direct-country HFCS2023 net-wealth references; model-recorded wealth coverage remains a proxy.",
+  "countryMeans": [
+    {
+      "country": "AUT",
+      "observed": 0.701,
+      "before": 0.6468172603888399,
+      "after": 0.6889674477817403,
+      "beforeError": -0.05418273961116005,
+      "afterError": -0.012032552218259607
+    },
+    {
+      "country": "BEL",
+      "observed": 0.604,
+      "before": 0.6021000020580118,
+      "after": 0.6021000020580118,
+      "beforeError": -0.0018999979419881408,
+      "afterError": -0.0018999979419881408
+    },
+    {
+      "country": "HRV",
+      "observed": 0.539,
+      "before": 0.5420647192218068,
+      "after": 0.5420647192218068,
+      "beforeError": 0.003064719221806733,
+      "afterError": 0.003064719221806733
+    },
+    {
+      "country": "CYP",
+      "observed": 0.61,
+      "before": 0.6962128219243986,
+      "after": 0.6068979450792231,
+      "beforeError": 0.08621282192439861,
+      "afterError": -0.0031020549207768644
+    },
+    {
+      "country": "CZE",
+      "observed": 0.529,
+      "before": 0.49578421347372253,
+      "after": 0.5110069712469067,
+      "beforeError": -0.03321578652627749,
+      "afterError": -0.017993028753093276
+    },
+    {
+      "country": "EST",
+      "observed": 0.655,
+      "before": 0.5867519252758238,
+      "after": 0.5867519252758238,
+      "beforeError": -0.06824807472417627,
+      "afterError": -0.06824807472417627
+    },
+    {
+      "country": "FIN",
+      "observed": 0.707,
+      "before": 0.6271490173170713,
+      "after": 0.7191113601844773,
+      "beforeError": -0.07985098268292867,
+      "afterError": 0.012111360184477338
+    },
+    {
+      "country": "FRA",
+      "observed": 0.679,
+      "before": 0.6753581827698953,
+      "after": 0.680933724656599,
+      "beforeError": -0.0036418172301047047,
+      "afterError": 0.001933724656598912
+    },
+    {
+      "country": "DEU",
+      "observed": 0.725,
+      "before": 0.7028919662851667,
+      "after": 0.7208302767051789,
+      "beforeError": -0.022108033714833275,
+      "afterError": -0.004169723294821126
+    },
+    {
+      "country": "GRC",
+      "observed": 0.586,
+      "before": 0.6368366128054407,
+      "after": 0.5771914488227703,
+      "beforeError": 0.05083661280544072,
+      "afterError": -0.008808551177229673
+    },
+    {
+      "country": "HUN",
+      "observed": 0.598,
+      "before": 0.4260347500062872,
+      "after": 0.4260347500062872,
+      "beforeError": -0.17196524999371277,
+      "afterError": -0.17196524999371277
+    },
+    {
+      "country": "IRL",
+      "observed": 0.66,
+      "before": 0.6016478348884442,
+      "after": 0.6016478348884442,
+      "beforeError": -0.05835216511155583,
+      "afterError": -0.05835216511155583
+    },
+    {
+      "country": "ITA",
+      "observed": 0.646,
+      "before": 0.6486433827940855,
+      "after": 0.6486433827940855,
+      "beforeError": 0.0026433827940854915,
+      "afterError": 0.0026433827940854915
+    },
+    {
+      "country": "LVA",
+      "observed": 0.69,
+      "before": 0.5564287883022476,
+      "after": 0.5564287883022476,
+      "beforeError": -0.13357121169775232,
+      "afterError": -0.13357121169775232
+    },
+    {
+      "country": "LTU",
+      "observed": 0.582,
+      "before": 0.5428164248296182,
+      "after": 0.5428164248296182,
+      "beforeError": -0.039183575170381735,
+      "afterError": -0.039183575170381735
+    },
+    {
+      "country": "LUX",
+      "observed": 0.631,
+      "before": 0.7467833253948251,
+      "after": 0.7467833253948251,
+      "beforeError": 0.11578332539482505,
+      "afterError": 0.11578332539482505
+    },
+    {
+      "country": "MLT",
+      "observed": 0.517,
+      "before": 0.6382445090857288,
+      "after": 0.6382445090857288,
+      "beforeError": 0.12124450908572881,
+      "afterError": 0.12124450908572881
+    },
+    {
+      "country": "NLD",
+      "observed": 0.652,
+      "before": 0.6809180304929425,
+      "after": 0.6809180304929425,
+      "beforeError": 0.028918030492942504,
+      "afterError": 0.028918030492942504
+    },
+    {
+      "country": "PRT",
+      "observed": 0.649,
+      "before": 0.649966962003146,
+      "after": 0.6440539171266269,
+      "beforeError": 0.0009669620031459436,
+      "afterError": -0.00494608287337317
+    },
+    {
+      "country": "SVK",
+      "observed": 0.473,
+      "before": 0.4397670203323675,
+      "after": 0.4747002588214667,
+      "beforeError": -0.0332329796676325,
+      "afterError": 0.001700258821466738
+    },
+    {
+      "country": "SVN",
+      "observed": 0.566,
+      "before": 0.6460294389680012,
+      "after": 0.6460294389680012,
+      "beforeError": 0.0800294389680013,
+      "afterError": 0.0800294389680013
+    },
+    {
+      "country": "ESP",
+      "observed": 0.674,
+      "before": 0.6639276963093124,
+      "after": 0.6793163855364991,
+      "beforeError": -0.010072303690687678,
+      "afterError": 0.0053163855364990464
+    }
+  ],
+  "seedRows": [
+    {
+      "country": "AUT",
+      "seed": 25783,
+      "observed": 0.701,
+      "before": 0.6603191834818585,
+      "after": 0.7203490977446565
+    },
+    {
+      "country": "AUT",
+      "seed": 33702,
+      "observed": 0.701,
+      "before": 0.6348843522154275,
+      "after": 0.6638808224995558
+    },
+    {
+      "country": "AUT",
+      "seed": 41621,
+      "observed": 0.701,
+      "before": 0.6320684642601955,
+      "after": 0.666945525575956
+    },
+    {
+      "country": "AUT",
+      "seed": 49540,
+      "observed": 0.701,
+      "before": 0.6555715071378494,
+      "after": 0.6982996589699448
+    },
+    {
+      "country": "AUT",
+      "seed": 57459,
+      "observed": 0.701,
+      "before": 0.6512427948488688,
+      "after": 0.6953621341185889
+    },
+    {
+      "country": "BEL",
+      "seed": 25783,
+      "observed": 0.604,
+      "before": 0.6100493254650676,
+      "after": 0.6100493254650676
+    },
+    {
+      "country": "BEL",
+      "seed": 33702,
+      "observed": 0.604,
+      "before": 0.6015944448580492,
+      "after": 0.6015944448580492
+    },
+    {
+      "country": "BEL",
+      "seed": 41621,
+      "observed": 0.604,
+      "before": 0.591850070791367,
+      "after": 0.591850070791367
+    },
+    {
+      "country": "BEL",
+      "seed": 49540,
+      "observed": 0.604,
+      "before": 0.6032370080245033,
+      "after": 0.6032370080245033
+    },
+    {
+      "country": "BEL",
+      "seed": 57459,
+      "observed": 0.604,
+      "before": 0.603769161151072,
+      "after": 0.603769161151072
+    },
+    {
+      "country": "HRV",
+      "seed": 25783,
+      "observed": 0.539,
+      "before": 0.5389764530530066,
+      "after": 0.5389764530530066
+    },
+    {
+      "country": "HRV",
+      "seed": 33702,
+      "observed": 0.539,
+      "before": 0.5276086253022334,
+      "after": 0.5276086253022334
+    },
+    {
+      "country": "HRV",
+      "seed": 41621,
+      "observed": 0.539,
+      "before": 0.5463398574900298,
+      "after": 0.5463398574900298
+    },
+    {
+      "country": "HRV",
+      "seed": 49540,
+      "observed": 0.539,
+      "before": 0.5566970762661896,
+      "after": 0.5566970762661896
+    },
+    {
+      "country": "HRV",
+      "seed": 57459,
+      "observed": 0.539,
+      "before": 0.5407015839975746,
+      "after": 0.5407015839975746
+    },
+    {
+      "country": "CYP",
+      "seed": 25783,
+      "observed": 0.61,
+      "before": 0.7159997373585374,
+      "after": 0.6133894911668942
+    },
+    {
+      "country": "CYP",
+      "seed": 33702,
+      "observed": 0.61,
+      "before": 0.6867344075361468,
+      "after": 0.6033746227455612
+    },
+    {
+      "country": "CYP",
+      "seed": 41621,
+      "observed": 0.61,
+      "before": 0.6692532158975333,
+      "after": 0.5997110439195887
+    },
+    {
+      "country": "CYP",
+      "seed": 49540,
+      "observed": 0.61,
+      "before": 0.7083897904023522,
+      "after": 0.6133839005652475
+    },
+    {
+      "country": "CYP",
+      "seed": 57459,
+      "observed": 0.61,
+      "before": 0.7006869584274233,
+      "after": 0.6046306669988233
+    },
+    {
+      "country": "CZE",
+      "seed": 25783,
+      "observed": 0.529,
+      "before": 0.5094433714141213,
+      "after": 0.5281708515312165
+    },
+    {
+      "country": "CZE",
+      "seed": 33702,
+      "observed": 0.529,
+      "before": 0.4879146035970905,
+      "after": 0.48904350431300214
+    },
+    {
+      "country": "CZE",
+      "seed": 41621,
+      "observed": 0.529,
+      "before": 0.4821735593888117,
+      "after": 0.4922784067925092
+    },
+    {
+      "country": "CZE",
+      "seed": 49540,
+      "observed": 0.529,
+      "before": 0.5086644606824018,
+      "after": 0.5364631956794392
+    },
+    {
+      "country": "CZE",
+      "seed": 57459,
+      "observed": 0.529,
+      "before": 0.4907250722861871,
+      "after": 0.5090788979183669
+    },
+    {
+      "country": "EST",
+      "seed": 25783,
+      "observed": 0.655,
+      "before": 0.6231501509031756,
+      "after": 0.6231501509031756
+    },
+    {
+      "country": "EST",
+      "seed": 33702,
+      "observed": 0.655,
+      "before": 0.5721852908933434,
+      "after": 0.5721852908933434
+    },
+    {
+      "country": "EST",
+      "seed": 41621,
+      "observed": 0.655,
+      "before": 0.5485092481986051,
+      "after": 0.5485092481986051
+    },
+    {
+      "country": "EST",
+      "seed": 49540,
+      "observed": 0.655,
+      "before": 0.6022037462833112,
+      "after": 0.6022037462833112
+    },
+    {
+      "country": "EST",
+      "seed": 57459,
+      "observed": 0.655,
+      "before": 0.5877111901006833,
+      "after": 0.5877111901006833
+    },
+    {
+      "country": "FIN",
+      "seed": 25783,
+      "observed": 0.707,
+      "before": 0.6367595447413759,
+      "after": 0.7643878980146419
+    },
+    {
+      "country": "FIN",
+      "seed": 33702,
+      "observed": 0.707,
+      "before": 0.6210802544365521,
+      "after": 0.6703895520528302
+    },
+    {
+      "country": "FIN",
+      "seed": 41621,
+      "observed": 0.707,
+      "before": 0.6099318601586703,
+      "after": 0.6822150443226671
+    },
+    {
+      "country": "FIN",
+      "seed": 49540,
+      "observed": 0.707,
+      "before": 0.6350696842907875,
+      "after": 0.7282113462302835
+    },
+    {
+      "country": "FIN",
+      "seed": 57459,
+      "observed": 0.707,
+      "before": 0.6329037429579705,
+      "after": 0.7503529603019636
+    },
+    {
+      "country": "FRA",
+      "seed": 25783,
+      "observed": 0.679,
+      "before": 0.6964074632648225,
+      "after": 0.6927917566636004
+    },
+    {
+      "country": "FRA",
+      "seed": 33702,
+      "observed": 0.679,
+      "before": 0.6620864175364924,
+      "after": 0.6666238981411863
+    },
+    {
+      "country": "FRA",
+      "seed": 41621,
+      "observed": 0.679,
+      "before": 0.6593451268540278,
+      "after": 0.6640033252383266
+    },
+    {
+      "country": "FRA",
+      "seed": 49540,
+      "observed": 0.679,
+      "before": 0.6779886730537628,
+      "after": 0.6940435722730549
+    },
+    {
+      "country": "FRA",
+      "seed": 57459,
+      "observed": 0.679,
+      "before": 0.6809632331403714,
+      "after": 0.6872060709668271
+    },
+    {
+      "country": "DEU",
+      "seed": 25783,
+      "observed": 0.725,
+      "before": 0.7113404151257794,
+      "after": 0.7368109604067177
+    },
+    {
+      "country": "DEU",
+      "seed": 33702,
+      "observed": 0.725,
+      "before": 0.6933178379477736,
+      "after": 0.7010424421433725
+    },
+    {
+      "country": "DEU",
+      "seed": 41621,
+      "observed": 0.725,
+      "before": 0.6933451456623094,
+      "after": 0.7038380092738867
+    },
+    {
+      "country": "DEU",
+      "seed": 49540,
+      "observed": 0.725,
+      "before": 0.7096508426282244,
+      "after": 0.7332256186846615
+    },
+    {
+      "country": "DEU",
+      "seed": 57459,
+      "observed": 0.725,
+      "before": 0.7068055900617469,
+      "after": 0.7292343530172563
+    },
+    {
+      "country": "GRC",
+      "seed": 25783,
+      "observed": 0.586,
+      "before": 0.6465324221984412,
+      "after": 0.5860738456655541
+    },
+    {
+      "country": "GRC",
+      "seed": 33702,
+      "observed": 0.586,
+      "before": 0.6251607686004643,
+      "after": 0.5710870854491346
+    },
+    {
+      "country": "GRC",
+      "seed": 41621,
+      "observed": 0.586,
+      "before": 0.6270632620989411,
+      "after": 0.5677312920567716
+    },
+    {
+      "country": "GRC",
+      "seed": 49540,
+      "observed": 0.586,
+      "before": 0.6509696704090471,
+      "after": 0.5860507013970473
+    },
+    {
+      "country": "GRC",
+      "seed": 57459,
+      "observed": 0.586,
+      "before": 0.6344569407203098,
+      "after": 0.5750143195453437
+    },
+    {
+      "country": "HUN",
+      "seed": 25783,
+      "observed": 0.598,
+      "before": 0.4241469708399954,
+      "after": 0.4241469708399954
+    },
+    {
+      "country": "HUN",
+      "seed": 33702,
+      "observed": 0.598,
+      "before": 0.42233123776584747,
+      "after": 0.42233123776584747
+    },
+    {
+      "country": "HUN",
+      "seed": 41621,
+      "observed": 0.598,
+      "before": 0.4272654350314695,
+      "after": 0.4272654350314695
+    },
+    {
+      "country": "HUN",
+      "seed": 49540,
+      "observed": 0.598,
+      "before": 0.43165434475938413,
+      "after": 0.43165434475938413
+    },
+    {
+      "country": "HUN",
+      "seed": 57459,
+      "observed": 0.598,
+      "before": 0.4247757616347394,
+      "after": 0.4247757616347394
+    },
+    {
+      "country": "IRL",
+      "seed": 25783,
+      "observed": 0.66,
+      "before": 0.6087786147046998,
+      "after": 0.6087786147046998
+    },
+    {
+      "country": "IRL",
+      "seed": 33702,
+      "observed": 0.66,
+      "before": 0.5978315639675942,
+      "after": 0.5978315639675942
+    },
+    {
+      "country": "IRL",
+      "seed": 41621,
+      "observed": 0.66,
+      "before": 0.5935446714733559,
+      "after": 0.5935446714733559
+    },
+    {
+      "country": "IRL",
+      "seed": 49540,
+      "observed": 0.66,
+      "before": 0.6033460729697635,
+      "after": 0.6033460729697635
+    },
+    {
+      "country": "IRL",
+      "seed": 57459,
+      "observed": 0.66,
+      "before": 0.6047382513268076,
+      "after": 0.6047382513268076
+    },
+    {
+      "country": "ITA",
+      "seed": 25783,
+      "observed": 0.646,
+      "before": 0.6631632774840535,
+      "after": 0.6631632774840535
+    },
+    {
+      "country": "ITA",
+      "seed": 33702,
+      "observed": 0.646,
+      "before": 0.636588042963333,
+      "after": 0.636588042963333
+    },
+    {
+      "country": "ITA",
+      "seed": 41621,
+      "observed": 0.646,
+      "before": 0.6326646189011731,
+      "after": 0.6326646189011731
+    },
+    {
+      "country": "ITA",
+      "seed": 49540,
+      "observed": 0.646,
+      "before": 0.6658562761768969,
+      "after": 0.6658562761768969
+    },
+    {
+      "country": "ITA",
+      "seed": 57459,
+      "observed": 0.646,
+      "before": 0.6449446984449709,
+      "after": 0.6449446984449709
+    },
+    {
+      "country": "LVA",
+      "seed": 25783,
+      "observed": 0.69,
+      "before": 0.5654491866626763,
+      "after": 0.5654491866626763
+    },
+    {
+      "country": "LVA",
+      "seed": 33702,
+      "observed": 0.69,
+      "before": 0.5441647923122619,
+      "after": 0.5441647923122619
+    },
+    {
+      "country": "LVA",
+      "seed": 41621,
+      "observed": 0.69,
+      "before": 0.5513781770956372,
+      "after": 0.5513781770956372
+    },
+    {
+      "country": "LVA",
+      "seed": 49540,
+      "observed": 0.69,
+      "before": 0.5686672981978247,
+      "after": 0.5686672981978247
+    },
+    {
+      "country": "LVA",
+      "seed": 57459,
+      "observed": 0.69,
+      "before": 0.5524844872428385,
+      "after": 0.5524844872428385
+    },
+    {
+      "country": "LTU",
+      "seed": 25783,
+      "observed": 0.582,
+      "before": 0.5560301924063014,
+      "after": 0.5560301924063014
+    },
+    {
+      "country": "LTU",
+      "seed": 33702,
+      "observed": 0.582,
+      "before": 0.5286841561389122,
+      "after": 0.5286841561389122
+    },
+    {
+      "country": "LTU",
+      "seed": 41621,
+      "observed": 0.582,
+      "before": 0.5382326670534603,
+      "after": 0.5382326670534603
+    },
+    {
+      "country": "LTU",
+      "seed": 49540,
+      "observed": 0.582,
+      "before": 0.5543827246819677,
+      "after": 0.5543827246819677
+    },
+    {
+      "country": "LTU",
+      "seed": 57459,
+      "observed": 0.582,
+      "before": 0.53675238386745,
+      "after": 0.53675238386745
+    },
+    {
+      "country": "LUX",
+      "seed": 25783,
+      "observed": 0.631,
+      "before": 0.7786710049911705,
+      "after": 0.7786710049911705
+    },
+    {
+      "country": "LUX",
+      "seed": 33702,
+      "observed": 0.631,
+      "before": 0.7428331943170374,
+      "after": 0.7428331943170374
+    },
+    {
+      "country": "LUX",
+      "seed": 41621,
+      "observed": 0.631,
+      "before": 0.7103897330116373,
+      "after": 0.7103897330116373
+    },
+    {
+      "country": "LUX",
+      "seed": 49540,
+      "observed": 0.631,
+      "before": 0.7479645279147491,
+      "after": 0.7479645279147491
+    },
+    {
+      "country": "LUX",
+      "seed": 57459,
+      "observed": 0.631,
+      "before": 0.7540581667395307,
+      "after": 0.7540581667395307
+    },
+    {
+      "country": "MLT",
+      "seed": 25783,
+      "observed": 0.517,
+      "before": 0.6636041828058146,
+      "after": 0.6636041828058146
+    },
+    {
+      "country": "MLT",
+      "seed": 33702,
+      "observed": 0.517,
+      "before": 0.6336824305594173,
+      "after": 0.6336824305594173
+    },
+    {
+      "country": "MLT",
+      "seed": 41621,
+      "observed": 0.517,
+      "before": 0.6095212479126386,
+      "after": 0.6095212479126386
+    },
+    {
+      "country": "MLT",
+      "seed": 49540,
+      "observed": 0.517,
+      "before": 0.6528018033013585,
+      "after": 0.6528018033013585
+    },
+    {
+      "country": "MLT",
+      "seed": 57459,
+      "observed": 0.517,
+      "before": 0.6316128808494155,
+      "after": 0.6316128808494155
+    },
+    {
+      "country": "NLD",
+      "seed": 25783,
+      "observed": 0.652,
+      "before": 0.6913067183670969,
+      "after": 0.6913067183670969
+    },
+    {
+      "country": "NLD",
+      "seed": 33702,
+      "observed": 0.652,
+      "before": 0.6820185383925998,
+      "after": 0.6820185383925998
+    },
+    {
+      "country": "NLD",
+      "seed": 41621,
+      "observed": 0.652,
+      "before": 0.6707752962742539,
+      "after": 0.6707752962742539
+    },
+    {
+      "country": "NLD",
+      "seed": 49540,
+      "observed": 0.652,
+      "before": 0.6802714994678503,
+      "after": 0.6802714994678503
+    },
+    {
+      "country": "NLD",
+      "seed": 57459,
+      "observed": 0.652,
+      "before": 0.6802180999629119,
+      "after": 0.6802180999629119
+    },
+    {
+      "country": "PRT",
+      "seed": 25783,
+      "observed": 0.649,
+      "before": 0.6684222811838938,
+      "after": 0.6518708931595152
+    },
+    {
+      "country": "PRT",
+      "seed": 33702,
+      "observed": 0.649,
+      "before": 0.6385369678302153,
+      "after": 0.6404882630624704
+    },
+    {
+      "country": "PRT",
+      "seed": 41621,
+      "observed": 0.649,
+      "before": 0.635580116210398,
+      "after": 0.6304463551904658
+    },
+    {
+      "country": "PRT",
+      "seed": 49540,
+      "observed": 0.649,
+      "before": 0.651665644302188,
+      "after": 0.6549184739247438
+    },
+    {
+      "country": "PRT",
+      "seed": 57459,
+      "observed": 0.649,
+      "before": 0.6556298004890346,
+      "after": 0.6425456002959387
+    },
+    {
+      "country": "SVK",
+      "seed": 25783,
+      "observed": 0.473,
+      "before": 0.4578253315914067,
+      "after": 0.495550170126007
+    },
+    {
+      "country": "SVK",
+      "seed": 33702,
+      "observed": 0.473,
+      "before": 0.44029458538187716,
+      "after": 0.4688956007378584
+    },
+    {
+      "country": "SVK",
+      "seed": 41621,
+      "observed": 0.473,
+      "before": 0.43077341598116803,
+      "after": 0.4581757235298094
+    },
+    {
+      "country": "SVK",
+      "seed": 49540,
+      "observed": 0.473,
+      "before": 0.44014188858642833,
+      "after": 0.4799540111205667
+    },
+    {
+      "country": "SVK",
+      "seed": 57459,
+      "observed": 0.473,
+      "before": 0.42979988012095727,
+      "after": 0.4709257885930922
+    },
+    {
+      "country": "SVN",
+      "seed": 25783,
+      "observed": 0.566,
+      "before": 0.6578556215435107,
+      "after": 0.6578556215435107
+    },
+    {
+      "country": "SVN",
+      "seed": 33702,
+      "observed": 0.566,
+      "before": 0.6380920299863952,
+      "after": 0.6380920299863952
+    },
+    {
+      "country": "SVN",
+      "seed": 41621,
+      "observed": 0.566,
+      "before": 0.6326215153710941,
+      "after": 0.6326215153710941
+    },
+    {
+      "country": "SVN",
+      "seed": 49540,
+      "observed": 0.566,
+      "before": 0.6577691626795792,
+      "after": 0.6577691626795792
+    },
+    {
+      "country": "SVN",
+      "seed": 57459,
+      "observed": 0.566,
+      "before": 0.6438088652594267,
+      "after": 0.6438088652594267
+    },
+    {
+      "country": "ESP",
+      "seed": 25783,
+      "observed": 0.674,
+      "before": 0.684442659245361,
+      "after": 0.6979432546896887
+    },
+    {
+      "country": "ESP",
+      "seed": 33702,
+      "observed": 0.674,
+      "before": 0.6507929372816517,
+      "after": 0.6762012785894012
+    },
+    {
+      "country": "ESP",
+      "seed": 41621,
+      "observed": 0.674,
+      "before": 0.6422035314757804,
+      "after": 0.6542020936998356
+    },
+    {
+      "country": "ESP",
+      "seed": 49540,
+      "observed": 0.674,
+      "before": 0.6748110463812402,
+      "after": 0.6898475079182929
+    },
+    {
+      "country": "ESP",
+      "seed": 57459,
+      "observed": 0.674,
+      "before": 0.6673883071625293,
+      "after": 0.6783877927852775
+    }
+  ],
+  "beforeRMSE": 0.07214867872226415,
+  "afterRMSE": 0.06507254009444359,
+  "countryFailures": [],
+  "seedDispersion": {
+    "before": {
+      "nationalTargets": 22,
+      "meanPopulationSeedSD": 0.011762668872159387,
+      "maximumCountrySeedSD": 0.025452697214780745
+    },
+    "after": {
+      "nationalTargets": 22,
+      "meanPopulationSeedSD": 0.013392169330050102,
+      "maximumCountrySeedSD": 0.03699720236345611
+    }
+  },
+  "seedSensitivity": [
+    "The exponent is a synthetic distributional proxy fitted to one marginal wealth moment. It is not an observed housing–financial-wealth copula or a microdata estimate.",
+    "The target is broader HFCS net wealth. The model omits original unpriced private-business/bank ownership and some non-housing real assets; its pension asset coverage also differs from the survey. The fitted exponent can absorb these scope differences.",
+    "Observed tenure and net-wealth moments are from the2023 HFCS wave with country-specific reference periods; they are not uniformly calendar-year2023.",
+    "Owner and borrower selection rules remain assumed, as does the income–financial-wealth rank correlation. Any-debt incidence by income is not treated as mortgage incidence.",
+    "Holding household counts fixed, changing house concentration changes individual collateral and debt service. Later mortgage funding and macro paths need separate regression and multi-outcome accuracy checks.",
+    "Validation seeds assess synthetic sampling sensitivity, not independent historical observations or an untouched time holdout. The opening HFCS target is an inspected calibration target.",
+    "Eight presets without direct national tenure data remain unchanged, including the euro-area-fallback EU27 preset and USA/China."
+  ]
+}

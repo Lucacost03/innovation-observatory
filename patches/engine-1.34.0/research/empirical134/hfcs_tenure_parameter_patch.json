@@ -1,0 +1,90 @@
+{
+  "AUT": {
+    "ownerOccupancy": 48.2,
+    "mortgagedOwnerShare": 14.0
+  },
+  "BEL": {
+    "ownerOccupancy": 66.7,
+    "mortgagedOwnerShare": 33.9
+  },
+  "HRV": {
+    "ownerOccupancy": 86.9,
+    "mortgagedOwnerShare": 8.1
+  },
+  "CYP": {
+    "ownerOccupancy": 73.5,
+    "mortgagedOwnerShare": 25.3
+  },
+  "CZE": {
+    "ownerOccupancy": 73.3,
+    "mortgagedOwnerShare": 11.3
+  },
+  "EST": {
+    "ownerOccupancy": 78.2,
+    "mortgagedOwnerShare": 24.1
+  },
+  "FIN": {
+    "ownerOccupancy": 64.0,
+    "mortgagedOwnerShare": 29.5
+  },
+  "FRA": {
+    "ownerOccupancy": 57.2,
+    "mortgagedOwnerShare": 22.9
+  },
+  "DEU": {
+    "ownerOccupancy": 41.8,
+    "mortgagedOwnerShare": 14.8
+  },
+  "GRC": {
+    "ownerOccupancy": 68.2,
+    "mortgagedOwnerShare": 8.0
+  },
+  "HUN": {
+    "ownerOccupancy": 85.6,
+    "mortgagedOwnerShare": 16.8
+  },
+  "IRL": {
+    "ownerOccupancy": 67.9,
+    "mortgagedOwnerShare": 30.3
+  },
+  "ITA": {
+    "ownerOccupancy": 74.5,
+    "mortgagedOwnerShare": 11.7
+  },
+  "LVA": {
+    "ownerOccupancy": 75.5,
+    "mortgagedOwnerShare": 11.5
+  },
+  "LTU": {
+    "ownerOccupancy": 91.6,
+    "mortgagedOwnerShare": 10.6
+  },
+  "LUX": {
+    "ownerOccupancy": 61.7,
+    "mortgagedOwnerShare": 26.4
+  },
+  "MLT": {
+    "ownerOccupancy": 76.3,
+    "mortgagedOwnerShare": 20.3
+  },
+  "NLD": {
+    "ownerOccupancy": 56.6,
+    "mortgagedOwnerShare": 46.3
+  },
+  "PRT": {
+    "ownerOccupancy": 70.2,
+    "mortgagedOwnerShare": 24.7
+  },
+  "SVK": {
+    "ownerOccupancy": 90.4,
+    "mortgagedOwnerShare": 27.5
+  },
+  "SVN": {
+    "ownerOccupancy": 76.1,
+    "mortgagedOwnerShare": 8.7
+  },
+  "ESP": {
+    "ownerOccupancy": 72.1,
+    "mortgagedOwnerShare": 27.7
+  }
+}

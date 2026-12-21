@@ -1,6 +1,10 @@
 # Innovation Observatory
 
-Interactive agent-based economic simulator, engine 1.33.0, published at [Innovation Observatory](https://lucacost03.github.io/innovation-observatory/).
+Interactive agent-based economic simulator, engine 1.34.0, published at [Innovation Observatory](https://lucacost03.github.io/innovation-observatory/).
+
+Engine 1.34 screens empirical household, firm, wage and credit mappings across all 30 presets and 14 measured outcomes where comparable data exist. The accepted changes jointly update household tenure and initial housing-value concentration in ten countries and the outstanding business-loan rate response in Slovenia. The 42 Essential controls, page sections, saved interventions and manual simulation startup are preserved. Rejected candidates and missing data remain explicit. [Methods, trade-offs and reproduction](patches/engine-1.34.0/research/empirical134/README.md) describe the source fit, gates, small outcome-error increases, failed constant-benchmark comparisons and lack of general forecast validation.
+
+The following notes retain the development history of earlier releases.
 
 The preserved `source/innovation_observatory_source.zip` is the verified engine 1.30.0 base (SHA256 `7f27eb8de94e035c53c63732bbe6e34a49b20f8be400265276242ddfcc0f4b68`). It remains unchanged. Reviewed source overlays are applied in order from `patches/engine-1.30.1/` and `patches/engine-1.31.0/`, followed by `patches/website-final-wording/` and `patches/housing-aggregate-reporting/`, using original project-relative paths.
 

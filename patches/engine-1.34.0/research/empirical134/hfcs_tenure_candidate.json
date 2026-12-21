@@ -1,0 +1,405 @@
+{
+  "source": {
+    "file": "research/source_snapshots/HFCS_Statistical_Tables_Wave_2023_October_2026.xlsx",
+    "bytes": 3780824,
+    "sha256": "b50223c0d9deae3f62178e7bae7a09a01b9708d49eaaf5aa81664fb96e7b5890",
+    "manifestHashVerified": true,
+    "manifestEntries": [
+      {
+        "path": "research/source_snapshots/HFCS_Statistical_Tables_Wave_2023_October_2026.xlsx",
+        "zipMember": "HFCS_Statistical_Tables_Wave_2023_October_2026.xlsx",
+        "url": "https://www.ecb.europa.eu/home/pdf/research/hfcn/HFCS_Statistical_Tables_Wave_2023_October_2026.zip",
+        "retrievedAt": "2026-11-07T13:19:04.752320+00:00",
+        "bytes": 3780824,
+        "sha256": "b50223c0d9deae3f62178e7bae7a09a01b9708d49eaaf5aa81664fb96e7b5890"
+      }
+    ]
+  },
+  "scope": "Definition-aligned source-only candidate; 22 directly observed national households percentages replace existing people-based tenure counts. No EU27/euro-area substitution, no global fallback.",
+  "countries": [
+    {
+      "code": "AUT",
+      "sourceCountry": "AT",
+      "baselineOwnerOccupancyPctPeople": 54.3,
+      "candidateOwnerOccupancyPctHouseholds": 48.2,
+      "baselineMortgagedOwnerSharePctPeople": 23.5,
+      "candidateMortgagedOwnerSharePctHouseholds": 14.0,
+      "ownerSourceCell": "'B1 Percentage of households own'!V8",
+      "mortgagedSourceCell": "'X1 Context table on population '!W13",
+      "referencePeriod": {
+        "country": "Austria",
+        "fieldworkStart": "03/23",
+        "fieldworkEnd": "02/24",
+        "assetsAndLiabilities": "Time of interview",
+        "income": "2022"
+      }
+    },
+    {
+      "code": "BEL",
+      "sourceCountry": "BE",
+      "baselineOwnerOccupancyPctPeople": 71.9,
+      "candidateOwnerOccupancyPctHouseholds": 66.7,
+      "baselineMortgagedOwnerSharePctPeople": 45.6,
+      "candidateMortgagedOwnerSharePctHouseholds": 33.9,
+      "ownerSourceCell": "'B1 Percentage of households own'!E8",
+      "mortgagedSourceCell": "'X1 Context table on population '!F13",
+      "referencePeriod": {
+        "country": "Belgium",
+        "fieldworkStart": "01/23",
+        "fieldworkEnd": "12/23",
+        "assetsAndLiabilities": "Time of interview",
+        "income": "2022"
+      }
+    },
+    {
+      "code": "HRV",
+      "sourceCountry": "HR",
+      "baselineOwnerOccupancyPctPeople": 91.2,
+      "candidateOwnerOccupancyPctHouseholds": 86.9,
+      "baselineMortgagedOwnerSharePctPeople": 7,
+      "candidateMortgagedOwnerSharePctHouseholds": 8.1,
+      "ownerSourceCell": "'B1 Percentage of households own'!M8",
+      "mortgagedSourceCell": "'X1 Context table on population '!N13",
+      "referencePeriod": {
+        "country": "Croatia",
+        "fieldworkStart": "09/23",
+        "fieldworkEnd": "03/24",
+        "assetsAndLiabilities": "Time of interview",
+        "income": "Last 12 months"
+      }
+    },
+    {
+      "code": "CYP",
+      "sourceCountry": "CY",
+      "baselineOwnerOccupancyPctPeople": 70.1,
+      "candidateOwnerOccupancyPctHouseholds": 73.5,
+      "baselineMortgagedOwnerSharePctPeople": 19.6,
+      "candidateMortgagedOwnerSharePctHouseholds": 25.3,
+      "ownerSourceCell": "'B1 Percentage of households own'!O8",
+      "mortgagedSourceCell": "'X1 Context table on population '!P13",
+      "referencePeriod": {
+        "country": "Cyprus",
+        "fieldworkStart": "04/23",
+        "fieldworkEnd": "12/23",
+        "assetsAndLiabilities": "Time of interview",
+        "income": "2022"
+      }
+    },
+    {
+      "code": "CZE",
+      "sourceCountry": "CZ",
+      "baselineOwnerOccupancyPctPeople": 76,
+      "candidateOwnerOccupancyPctHouseholds": 73.3,
+      "baselineMortgagedOwnerSharePctPeople": 20.7,
+      "candidateMortgagedOwnerSharePctHouseholds": 11.3,
+      "ownerSourceCell": "'B1 Percentage of households own'!F8",
+      "mortgagedSourceCell": "'X1 Context table on population '!G13",
+      "referencePeriod": {
+        "country": "Czech Republic",
+        "fieldworkStart": "02/22",
+        "fieldworkEnd": "02/24",
+        "assetsAndLiabilities": "Time of interview",
+        "income": "Last calendar year"
+      }
+    },
+    {
+      "code": "EST",
+      "sourceCountry": "EE",
+      "baselineOwnerOccupancyPctPeople": 80.7,
+      "candidateOwnerOccupancyPctHouseholds": 78.2,
+      "baselineMortgagedOwnerSharePctPeople": 26.4,
+      "candidateMortgagedOwnerSharePctHouseholds": 24.1,
+      "ownerSourceCell": "'B1 Percentage of households own'!H8",
+      "mortgagedSourceCell": "'X1 Context table on population '!I13",
+      "referencePeriod": {
+        "country": "Estonia",
+        "fieldworkStart": "02/24",
+        "fieldworkEnd": "07/24",
+        "assetsAndLiabilities": "Time of interview*",
+        "income": "2023"
+      }
+    },
+    {
+      "code": "FIN",
+      "sourceCountry": "FI",
+      "baselineOwnerOccupancyPctPeople": 69.2,
+      "candidateOwnerOccupancyPctHouseholds": 64.0,
+      "baselineMortgagedOwnerSharePctPeople": 39.4,
+      "candidateMortgagedOwnerSharePctHouseholds": 29.5,
+      "ownerSourceCell": "'B1 Percentage of households own'!Z8",
+      "mortgagedSourceCell": "'X1 Context table on population '!AA13",
+      "referencePeriod": {
+        "country": "Finland",
+        "fieldworkStart": "01/24",
+        "fieldworkEnd": "05/24",
+        "assetsAndLiabilities": "31-Dec-23",
+        "income": "2023"
+      }
+    },
+    {
+      "code": "FRA",
+      "sourceCountry": "FR",
+      "baselineOwnerOccupancyPctPeople": 63.1,
+      "candidateOwnerOccupancyPctHouseholds": 57.2,
+      "baselineMortgagedOwnerSharePctPeople": 31.3,
+      "candidateMortgagedOwnerSharePctHouseholds": 22.9,
+      "ownerSourceCell": "'B1 Percentage of households own'!L8",
+      "mortgagedSourceCell": "'X1 Context table on population '!M13",
+      "referencePeriod": {
+        "country": "France",
+        "fieldworkStart": "06/23",
+        "fieldworkEnd": "01/24",
+        "assetsAndLiabilities": "Time of interview",
+        "income": "2023**"
+      }
+    },
+    {
+      "code": "DEU",
+      "sourceCountry": "DE",
+      "baselineOwnerOccupancyPctPeople": 47.6,
+      "candidateOwnerOccupancyPctHouseholds": 41.8,
+      "baselineMortgagedOwnerSharePctPeople": 23.8,
+      "candidateMortgagedOwnerSharePctHouseholds": 14.8,
+      "ownerSourceCell": "'B1 Percentage of households own'!G8",
+      "mortgagedSourceCell": "'X1 Context table on population '!H13",
+      "referencePeriod": {
+        "country": "Germany",
+        "fieldworkStart": "05/23",
+        "fieldworkEnd": "02/24",
+        "assetsAndLiabilities": "Time of interview",
+        "income": "Last calendar year"
+      }
+    },
+    {
+      "code": "GRC",
+      "sourceCountry": "GR",
+      "baselineOwnerOccupancyPctPeople": 69.6,
+      "candidateOwnerOccupancyPctHouseholds": 68.2,
+      "baselineMortgagedOwnerSharePctPeople": 9.9,
+      "candidateMortgagedOwnerSharePctHouseholds": 8.0,
+      "ownerSourceCell": "'B1 Percentage of households own'!J8",
+      "mortgagedSourceCell": "'X1 Context table on population '!K13",
+      "referencePeriod": {
+        "country": "Greece",
+        "fieldworkStart": "02/25",
+        "fieldworkEnd": "07/25",
+        "assetsAndLiabilities": "Time of interview",
+        "income": "Last 12 months"
+      }
+    },
+    {
+      "code": "HUN",
+      "sourceCountry": "HU",
+      "baselineOwnerOccupancyPctPeople": 90.5,
+      "candidateOwnerOccupancyPctHouseholds": 85.6,
+      "baselineMortgagedOwnerSharePctPeople": 13.3,
+      "candidateMortgagedOwnerSharePctHouseholds": 16.8,
+      "ownerSourceCell": "'B1 Percentage of households own'!S8",
+      "mortgagedSourceCell": "'X1 Context table on population '!T13",
+      "referencePeriod": {
+        "country": "Hungary",
+        "fieldworkStart": "09/23",
+        "fieldworkEnd": "12/23",
+        "assetsAndLiabilities": "Time of interview",
+        "income": "Last 12 months"
+      }
+    },
+    {
+      "code": "IRL",
+      "sourceCountry": "IE",
+      "baselineOwnerOccupancyPctPeople": 69.4,
+      "candidateOwnerOccupancyPctHouseholds": 67.9,
+      "baselineMortgagedOwnerSharePctPeople": 36.5,
+      "candidateMortgagedOwnerSharePctHouseholds": 30.3,
+      "ownerSourceCell": "'B1 Percentage of households own'!I8",
+      "mortgagedSourceCell": "'X1 Context table on population '!J13",
+      "referencePeriod": {
+        "country": "Ireland",
+        "fieldworkStart": "07/23",
+        "fieldworkEnd": "01/24",
+        "assetsAndLiabilities": "Time of interview",
+        "income": "Last 12 months"
+      }
+    },
+    {
+      "code": "ITA",
+      "sourceCountry": "IT",
+      "baselineOwnerOccupancyPctPeople": 75.2,
+      "candidateOwnerOccupancyPctHouseholds": 74.5,
+      "baselineMortgagedOwnerSharePctPeople": 13.7,
+      "candidateMortgagedOwnerSharePctHouseholds": 11.7,
+      "ownerSourceCell": "'B1 Percentage of households own'!N8",
+      "mortgagedSourceCell": "'X1 Context table on population '!O13",
+      "referencePeriod": {
+        "country": "Italy",
+        "fieldworkStart": "01/23",
+        "fieldworkEnd": "12/23",
+        "assetsAndLiabilities": "31-Dec-22**",
+        "income": "2022"
+      }
+    },
+    {
+      "code": "LVA",
+      "sourceCountry": "LV",
+      "baselineOwnerOccupancyPctPeople": 82.8,
+      "candidateOwnerOccupancyPctHouseholds": 75.5,
+      "baselineMortgagedOwnerSharePctPeople": 13.9,
+      "candidateMortgagedOwnerSharePctHouseholds": 11.5,
+      "ownerSourceCell": "'B1 Percentage of households own'!P8",
+      "mortgagedSourceCell": "'X1 Context table on population '!Q13",
+      "referencePeriod": {
+        "country": "Latvia",
+        "fieldworkStart": "07/23",
+        "fieldworkEnd": "12/23",
+        "assetsAndLiabilities": "Time of interview",
+        "income": "2022"
+      }
+    },
+    {
+      "code": "LTU",
+      "sourceCountry": "LT",
+      "baselineOwnerOccupancyPctPeople": 88.8,
+      "candidateOwnerOccupancyPctHouseholds": 91.6,
+      "baselineMortgagedOwnerSharePctPeople": 16.8,
+      "candidateMortgagedOwnerSharePctHouseholds": 10.6,
+      "ownerSourceCell": "'B1 Percentage of households own'!Q8",
+      "mortgagedSourceCell": "'X1 Context table on population '!R13",
+      "referencePeriod": {
+        "country": "Lithuania",
+        "fieldworkStart": "09/24",
+        "fieldworkEnd": "03/25",
+        "assetsAndLiabilities": "Time of interview",
+        "income": "Last 12 months"
+      }
+    },
+    {
+      "code": "LUX",
+      "sourceCountry": "LU",
+      "baselineOwnerOccupancyPctPeople": 67.6,
+      "candidateOwnerOccupancyPctHouseholds": 61.7,
+      "baselineMortgagedOwnerSharePctPeople": 41.8,
+      "candidateMortgagedOwnerSharePctHouseholds": 26.4,
+      "ownerSourceCell": "'B1 Percentage of households own'!R8",
+      "mortgagedSourceCell": "'X1 Context table on population '!S13",
+      "referencePeriod": {
+        "country": "Luxembourg",
+        "fieldworkStart": "10/23",
+        "fieldworkEnd": "12/23",
+        "assetsAndLiabilities": "Time of interview",
+        "income": "2022"
+      }
+    },
+    {
+      "code": "MLT",
+      "sourceCountry": "MT",
+      "baselineOwnerOccupancyPctPeople": 74.7,
+      "candidateOwnerOccupancyPctHouseholds": 76.3,
+      "baselineMortgagedOwnerSharePctPeople": 23.4,
+      "candidateMortgagedOwnerSharePctHouseholds": 20.3,
+      "ownerSourceCell": "'B1 Percentage of households own'!T8",
+      "mortgagedSourceCell": "'X1 Context table on population '!U13",
+      "referencePeriod": {
+        "country": "Malta",
+        "fieldworkStart": "11/23",
+        "fieldworkEnd": "02/24",
+        "assetsAndLiabilities": "31-Dec-22",
+        "income": "2022"
+      }
+    },
+    {
+      "code": "NLD",
+      "sourceCountry": "NL",
+      "baselineOwnerOccupancyPctPeople": 69.3,
+      "candidateOwnerOccupancyPctHouseholds": 56.6,
+      "baselineMortgagedOwnerSharePctPeople": 58.3,
+      "candidateMortgagedOwnerSharePctHouseholds": 46.3,
+      "ownerSourceCell": "'B1 Percentage of households own'!U8",
+      "mortgagedSourceCell": "'X1 Context table on population '!V13",
+      "referencePeriod": {
+        "country": "Netherlands",
+        "fieldworkStart": "05/23",
+        "fieldworkEnd": "06/23",
+        "assetsAndLiabilities": "Time of interview",
+        "income": "2022"
+      }
+    },
+    {
+      "code": "PRT",
+      "sourceCountry": "PT",
+      "baselineOwnerOccupancyPctPeople": 76,
+      "candidateOwnerOccupancyPctHouseholds": 70.2,
+      "baselineMortgagedOwnerSharePctPeople": 34.5,
+      "candidateMortgagedOwnerSharePctHouseholds": 24.7,
+      "ownerSourceCell": "'B1 Percentage of households own'!W8",
+      "mortgagedSourceCell": "'X1 Context table on population '!X13",
+      "referencePeriod": {
+        "country": "Portugal",
+        "fieldworkStart": "03/24",
+        "fieldworkEnd": "06/24",
+        "assetsAndLiabilities": "Time of interview",
+        "income": "2023"
+      }
+    },
+    {
+      "code": "SVK",
+      "sourceCountry": "SK",
+      "baselineOwnerOccupancyPctPeople": 93.6,
+      "candidateOwnerOccupancyPctHouseholds": 90.4,
+      "baselineMortgagedOwnerSharePctPeople": 25,
+      "candidateMortgagedOwnerSharePctHouseholds": 27.5,
+      "ownerSourceCell": "'B1 Percentage of households own'!Y8",
+      "mortgagedSourceCell": "'X1 Context table on population '!Z13",
+      "referencePeriod": {
+        "country": "Slovakia",
+        "fieldworkStart": "10/23",
+        "fieldworkEnd": "02/24",
+        "assetsAndLiabilities": "Time of interview",
+        "income": "2022"
+      }
+    },
+    {
+      "code": "SVN",
+      "sourceCountry": "SI",
+      "baselineOwnerOccupancyPctPeople": 75.2,
+      "candidateOwnerOccupancyPctHouseholds": 76.1,
+      "baselineMortgagedOwnerSharePctPeople": 17.4,
+      "candidateMortgagedOwnerSharePctHouseholds": 8.7,
+      "ownerSourceCell": "'B1 Percentage of households own'!X8",
+      "mortgagedSourceCell": "'X1 Context table on population '!Y13",
+      "referencePeriod": {
+        "country": "Slovenia",
+        "fieldworkStart": "09/23",
+        "fieldworkEnd": "05/24",
+        "assetsAndLiabilities": "Time of interview",
+        "income": "2022"
+      }
+    },
+    {
+      "code": "ESP",
+      "sourceCountry": "ES",
+      "baselineOwnerOccupancyPctPeople": 75.3,
+      "candidateOwnerOccupancyPctHouseholds": 72.1,
+      "baselineMortgagedOwnerSharePctPeople": 30.3,
+      "candidateMortgagedOwnerSharePctHouseholds": 27.7,
+      "ownerSourceCell": "'B1 Percentage of households own'!K8",
+      "mortgagedSourceCell": "'X1 Context table on population '!L13",
+      "referencePeriod": {
+        "country": "Spain",
+        "fieldworkStart": "10/22",
+        "fieldworkEnd": "06/23",
+        "assetsAndLiabilities": "Time of interview",
+        "income": "2021"
+      }
+    }
+  ],
+  "unchangedStocks": [
+    "initialHousingGDP",
+    "initialMortgageGDP"
+  ],
+  "limitations": [
+    "Existing allocation to richest financial households and the middle income borrower band remains assumed. No full joint distribution is inferred.",
+    "Wave reference periods differ across countries and are not uniformly calendar 2023.",
+    "Existing macro housing/debt totals have different instrument and asset coverage. This candidate corrects household counts only.",
+    "Changing counts alters per-owner housing and per-borrower mortgages; run distribution and macro regression gates before implementation."
+  ]
+}

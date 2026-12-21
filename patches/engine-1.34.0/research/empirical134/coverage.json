@@ -1,0 +1,1107 @@
+{
+  "modelPresets": 30,
+  "nationalHFCSPresets": 22,
+  "nationalHFCSPresetCodes": [
+    "AUT",
+    "BEL",
+    "HRV",
+    "CYP",
+    "CZE",
+    "EST",
+    "FIN",
+    "FRA",
+    "DEU",
+    "GRC",
+    "HUN",
+    "IRL",
+    "ITA",
+    "LVA",
+    "LTU",
+    "LUX",
+    "MLT",
+    "NLD",
+    "PRT",
+    "SVK",
+    "SVN",
+    "ESP"
+  ],
+  "HFCSMissingPresetCodes": [
+    "BGR",
+    "DNK",
+    "POL",
+    "ROU",
+    "SWE",
+    "EU27",
+    "USA",
+    "CHN"
+  ],
+  "rawHFCSColumns": [
+    "euro area",
+    "BE",
+    "CZ",
+    "DE",
+    "EE",
+    "IE",
+    "GR",
+    "ES",
+    "FR",
+    "HR",
+    "IT",
+    "CY",
+    "LV",
+    "LT",
+    "LU",
+    "HU",
+    "MT",
+    "NL",
+    "AT",
+    "PT",
+    "SI",
+    "SK",
+    "FI"
+  ],
+  "euroAreaIsNotEU27": true,
+  "countries": [
+    {
+      "code": "AUT",
+      "name": "Austria",
+      "geo": "AT",
+      "nationalHFCSPresent": true,
+      "HFCSSourceCountryInCurrentWealthBenchmark": "AT",
+      "currentWealthBenchmarkFallback": false,
+      "initialIncomeGini": 0.284,
+      "initialIncomeGiniProvenance": {
+        "status": "proxy",
+        "dataset": "Eurostat ilc_di12",
+        "year": "2024 survey, generally 2023 income",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_di12/default/table?lang=en",
+        "note": "Observed equivalised disposable-income Gini / 100. Mapped to equal-sized model households. Persistent earnings heterogeneity is a modeling assumption."
+      },
+      "bdSize2023NumericObservations": 25,
+      "bdBirthDeath2023NumericObservations": 2,
+      "bdSourceAges": [
+        "TOTAL"
+      ],
+      "bdSourceNACESectors": [
+        "B-S_X_O_S94"
+      ],
+      "bdSizeClasses": [
+        "0",
+        "1-4",
+        "5-9",
+        "GE10",
+        "TOTAL"
+      ],
+      "innovationFrequencyObservedInTheseSnapshots": false,
+      "ageSpecificFirmSurvivalObservedInTheseSnapshots": false
+    },
+    {
+      "code": "BEL",
+      "name": "Belgium",
+      "geo": "BE",
+      "nationalHFCSPresent": true,
+      "HFCSSourceCountryInCurrentWealthBenchmark": "BE",
+      "currentWealthBenchmarkFallback": false,
+      "initialIncomeGini": 0.24600000000000002,
+      "initialIncomeGiniProvenance": {
+        "status": "proxy",
+        "dataset": "Eurostat ilc_di12",
+        "year": "2024 survey, generally 2023 income",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_di12/default/table?lang=en",
+        "note": "Observed equivalised disposable-income Gini / 100. Mapped to equal-sized model households. Persistent earnings heterogeneity is a modeling assumption."
+      },
+      "bdSize2023NumericObservations": 25,
+      "bdBirthDeath2023NumericObservations": 2,
+      "bdSourceAges": [
+        "TOTAL"
+      ],
+      "bdSourceNACESectors": [
+        "B-S_X_O_S94"
+      ],
+      "bdSizeClasses": [
+        "0",
+        "1-4",
+        "5-9",
+        "GE10",
+        "TOTAL"
+      ],
+      "innovationFrequencyObservedInTheseSnapshots": false,
+      "ageSpecificFirmSurvivalObservedInTheseSnapshots": false
+    },
+    {
+      "code": "BGR",
+      "name": "Bulgaria",
+      "geo": "BG",
+      "nationalHFCSPresent": false,
+      "HFCSSourceCountryInCurrentWealthBenchmark": "euro area",
+      "currentWealthBenchmarkFallback": true,
+      "initialIncomeGini": 0.384,
+      "initialIncomeGiniProvenance": {
+        "status": "proxy",
+        "dataset": "Eurostat ilc_di12",
+        "year": "2024 survey, generally 2023 income",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_di12/default/table?lang=en",
+        "note": "Observed equivalised disposable-income Gini / 100. Mapped to equal-sized model households. Persistent earnings heterogeneity is a modeling assumption."
+      },
+      "bdSize2023NumericObservations": 25,
+      "bdBirthDeath2023NumericObservations": 2,
+      "bdSourceAges": [
+        "TOTAL"
+      ],
+      "bdSourceNACESectors": [
+        "B-S_X_O_S94"
+      ],
+      "bdSizeClasses": [
+        "0",
+        "1-4",
+        "5-9",
+        "GE10",
+        "TOTAL"
+      ],
+      "innovationFrequencyObservedInTheseSnapshots": false,
+      "ageSpecificFirmSurvivalObservedInTheseSnapshots": false
+    },
+    {
+      "code": "HRV",
+      "name": "Croatia",
+      "geo": "HR",
+      "nationalHFCSPresent": true,
+      "HFCSSourceCountryInCurrentWealthBenchmark": "HR",
+      "currentWealthBenchmarkFallback": false,
+      "initialIncomeGini": 0.298,
+      "initialIncomeGiniProvenance": {
+        "status": "proxy",
+        "dataset": "Eurostat ilc_di12",
+        "year": "2024 survey, generally 2023 income",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_di12/default/table?lang=en",
+        "note": "Observed equivalised disposable-income Gini / 100. Mapped to equal-sized model households. Persistent earnings heterogeneity is a modeling assumption."
+      },
+      "bdSize2023NumericObservations": 25,
+      "bdBirthDeath2023NumericObservations": 2,
+      "bdSourceAges": [
+        "TOTAL"
+      ],
+      "bdSourceNACESectors": [
+        "B-S_X_O_S94"
+      ],
+      "bdSizeClasses": [
+        "0",
+        "1-4",
+        "5-9",
+        "GE10",
+        "TOTAL"
+      ],
+      "innovationFrequencyObservedInTheseSnapshots": false,
+      "ageSpecificFirmSurvivalObservedInTheseSnapshots": false
+    },
+    {
+      "code": "CYP",
+      "name": "Cyprus",
+      "geo": "CY",
+      "nationalHFCSPresent": true,
+      "HFCSSourceCountryInCurrentWealthBenchmark": "CY",
+      "currentWealthBenchmarkFallback": false,
+      "initialIncomeGini": 0.301,
+      "initialIncomeGiniProvenance": {
+        "status": "proxy",
+        "dataset": "Eurostat ilc_di12",
+        "year": "2024 survey, generally 2023 income",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_di12/default/table?lang=en",
+        "note": "Observed equivalised disposable-income Gini / 100. Mapped to equal-sized model households. Persistent earnings heterogeneity is a modeling assumption."
+      },
+      "bdSize2023NumericObservations": 25,
+      "bdBirthDeath2023NumericObservations": 2,
+      "bdSourceAges": [
+        "TOTAL"
+      ],
+      "bdSourceNACESectors": [
+        "B-S_X_O_S94"
+      ],
+      "bdSizeClasses": [
+        "0",
+        "1-4",
+        "5-9",
+        "GE10",
+        "TOTAL"
+      ],
+      "innovationFrequencyObservedInTheseSnapshots": false,
+      "ageSpecificFirmSurvivalObservedInTheseSnapshots": false
+    },
+    {
+      "code": "CZE",
+      "name": "Czechia",
+      "geo": "CZ",
+      "nationalHFCSPresent": true,
+      "HFCSSourceCountryInCurrentWealthBenchmark": "CZ",
+      "currentWealthBenchmarkFallback": false,
+      "initialIncomeGini": 0.237,
+      "initialIncomeGiniProvenance": {
+        "status": "proxy",
+        "dataset": "Eurostat ilc_di12",
+        "year": "2024 survey, generally 2023 income",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_di12/default/table?lang=en",
+        "note": "Observed equivalised disposable-income Gini / 100. Mapped to equal-sized model households. Persistent earnings heterogeneity is a modeling assumption."
+      },
+      "bdSize2023NumericObservations": 25,
+      "bdBirthDeath2023NumericObservations": 2,
+      "bdSourceAges": [
+        "TOTAL"
+      ],
+      "bdSourceNACESectors": [
+        "B-S_X_O_S94"
+      ],
+      "bdSizeClasses": [
+        "0",
+        "1-4",
+        "5-9",
+        "GE10",
+        "TOTAL"
+      ],
+      "innovationFrequencyObservedInTheseSnapshots": false,
+      "ageSpecificFirmSurvivalObservedInTheseSnapshots": false
+    },
+    {
+      "code": "DNK",
+      "name": "Denmark",
+      "geo": "DK",
+      "nationalHFCSPresent": false,
+      "HFCSSourceCountryInCurrentWealthBenchmark": "euro area",
+      "currentWealthBenchmarkFallback": true,
+      "initialIncomeGini": 0.28600000000000003,
+      "initialIncomeGiniProvenance": {
+        "status": "proxy",
+        "dataset": "Eurostat ilc_di12",
+        "year": "2024 survey, generally 2023 income",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_di12/default/table?lang=en",
+        "note": "Observed equivalised disposable-income Gini / 100. Mapped to equal-sized model households. Persistent earnings heterogeneity is a modeling assumption."
+      },
+      "bdSize2023NumericObservations": 25,
+      "bdBirthDeath2023NumericObservations": 2,
+      "bdSourceAges": [
+        "TOTAL"
+      ],
+      "bdSourceNACESectors": [
+        "B-S_X_O_S94"
+      ],
+      "bdSizeClasses": [
+        "0",
+        "1-4",
+        "5-9",
+        "GE10",
+        "TOTAL"
+      ],
+      "innovationFrequencyObservedInTheseSnapshots": false,
+      "ageSpecificFirmSurvivalObservedInTheseSnapshots": false
+    },
+    {
+      "code": "EST",
+      "name": "Estonia",
+      "geo": "EE",
+      "nationalHFCSPresent": true,
+      "HFCSSourceCountryInCurrentWealthBenchmark": "EE",
+      "currentWealthBenchmarkFallback": false,
+      "initialIncomeGini": 0.308,
+      "initialIncomeGiniProvenance": {
+        "status": "proxy",
+        "dataset": "Eurostat ilc_di12",
+        "year": "2024 survey, generally 2023 income",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_di12/default/table?lang=en",
+        "note": "Observed equivalised disposable-income Gini / 100. Mapped to equal-sized model households. Persistent earnings heterogeneity is a modeling assumption."
+      },
+      "bdSize2023NumericObservations": 25,
+      "bdBirthDeath2023NumericObservations": 2,
+      "bdSourceAges": [
+        "TOTAL"
+      ],
+      "bdSourceNACESectors": [
+        "B-S_X_O_S94"
+      ],
+      "bdSizeClasses": [
+        "0",
+        "1-4",
+        "5-9",
+        "GE10",
+        "TOTAL"
+      ],
+      "innovationFrequencyObservedInTheseSnapshots": false,
+      "ageSpecificFirmSurvivalObservedInTheseSnapshots": false
+    },
+    {
+      "code": "FIN",
+      "name": "Finland",
+      "geo": "FI",
+      "nationalHFCSPresent": true,
+      "HFCSSourceCountryInCurrentWealthBenchmark": "FI",
+      "currentWealthBenchmarkFallback": false,
+      "initialIncomeGini": 0.261,
+      "initialIncomeGiniProvenance": {
+        "status": "proxy",
+        "dataset": "Eurostat ilc_di12",
+        "year": "2024 survey, generally 2023 income",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_di12/default/table?lang=en",
+        "note": "Observed equivalised disposable-income Gini / 100. Mapped to equal-sized model households. Persistent earnings heterogeneity is a modeling assumption."
+      },
+      "bdSize2023NumericObservations": 25,
+      "bdBirthDeath2023NumericObservations": 2,
+      "bdSourceAges": [
+        "TOTAL"
+      ],
+      "bdSourceNACESectors": [
+        "B-S_X_O_S94"
+      ],
+      "bdSizeClasses": [
+        "0",
+        "1-4",
+        "5-9",
+        "GE10",
+        "TOTAL"
+      ],
+      "innovationFrequencyObservedInTheseSnapshots": false,
+      "ageSpecificFirmSurvivalObservedInTheseSnapshots": false
+    },
+    {
+      "code": "FRA",
+      "name": "France",
+      "geo": "FR",
+      "nationalHFCSPresent": true,
+      "HFCSSourceCountryInCurrentWealthBenchmark": "FR",
+      "currentWealthBenchmarkFallback": false,
+      "initialIncomeGini": 0.3,
+      "initialIncomeGiniProvenance": {
+        "status": "proxy",
+        "dataset": "Eurostat ilc_di12",
+        "year": "2024 survey, generally 2023 income",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_di12/default/table?lang=en",
+        "note": "Observed equivalised disposable-income Gini / 100. Mapped to equal-sized model households. Persistent earnings heterogeneity is a modeling assumption."
+      },
+      "bdSize2023NumericObservations": 25,
+      "bdBirthDeath2023NumericObservations": 2,
+      "bdSourceAges": [
+        "TOTAL"
+      ],
+      "bdSourceNACESectors": [
+        "B-S_X_O_S94"
+      ],
+      "bdSizeClasses": [
+        "0",
+        "1-4",
+        "5-9",
+        "GE10",
+        "TOTAL"
+      ],
+      "innovationFrequencyObservedInTheseSnapshots": false,
+      "ageSpecificFirmSurvivalObservedInTheseSnapshots": false
+    },
+    {
+      "code": "DEU",
+      "name": "Germany",
+      "geo": "DE",
+      "nationalHFCSPresent": true,
+      "HFCSSourceCountryInCurrentWealthBenchmark": "DE",
+      "currentWealthBenchmarkFallback": false,
+      "initialIncomeGini": 0.295,
+      "initialIncomeGiniProvenance": {
+        "status": "proxy",
+        "dataset": "Eurostat ilc_di12",
+        "year": "2024 survey, generally 2023 income",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_di12/default/table?lang=en",
+        "note": "Observed equivalised disposable-income Gini / 100. Mapped to equal-sized model households. Persistent earnings heterogeneity is a modeling assumption."
+      },
+      "bdSize2023NumericObservations": 25,
+      "bdBirthDeath2023NumericObservations": 2,
+      "bdSourceAges": [
+        "TOTAL"
+      ],
+      "bdSourceNACESectors": [
+        "B-S_X_O_S94"
+      ],
+      "bdSizeClasses": [
+        "0",
+        "1-4",
+        "5-9",
+        "GE10",
+        "TOTAL"
+      ],
+      "innovationFrequencyObservedInTheseSnapshots": false,
+      "ageSpecificFirmSurvivalObservedInTheseSnapshots": false
+    },
+    {
+      "code": "GRC",
+      "name": "Greece",
+      "geo": "EL",
+      "nationalHFCSPresent": true,
+      "HFCSSourceCountryInCurrentWealthBenchmark": "GR",
+      "currentWealthBenchmarkFallback": false,
+      "initialIncomeGini": 0.318,
+      "initialIncomeGiniProvenance": {
+        "status": "proxy",
+        "dataset": "Eurostat ilc_di12",
+        "year": "2024 survey, generally 2023 income",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_di12/default/table?lang=en",
+        "note": "Observed equivalised disposable-income Gini / 100. Mapped to equal-sized model households. Persistent earnings heterogeneity is a modeling assumption."
+      },
+      "bdSize2023NumericObservations": 25,
+      "bdBirthDeath2023NumericObservations": 2,
+      "bdSourceAges": [
+        "TOTAL"
+      ],
+      "bdSourceNACESectors": [
+        "B-S_X_O_S94"
+      ],
+      "bdSizeClasses": [
+        "0",
+        "1-4",
+        "5-9",
+        "GE10",
+        "TOTAL"
+      ],
+      "innovationFrequencyObservedInTheseSnapshots": false,
+      "ageSpecificFirmSurvivalObservedInTheseSnapshots": false
+    },
+    {
+      "code": "HUN",
+      "name": "Hungary",
+      "geo": "HU",
+      "nationalHFCSPresent": true,
+      "HFCSSourceCountryInCurrentWealthBenchmark": "HU",
+      "currentWealthBenchmarkFallback": false,
+      "initialIncomeGini": 0.28,
+      "initialIncomeGiniProvenance": {
+        "status": "proxy",
+        "dataset": "Eurostat ilc_di12",
+        "year": "2024 survey, generally 2023 income",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_di12/default/table?lang=en",
+        "note": "Observed equivalised disposable-income Gini / 100. Mapped to equal-sized model households. Persistent earnings heterogeneity is a modeling assumption."
+      },
+      "bdSize2023NumericObservations": 25,
+      "bdBirthDeath2023NumericObservations": 2,
+      "bdSourceAges": [
+        "TOTAL"
+      ],
+      "bdSourceNACESectors": [
+        "B-S_X_O_S94"
+      ],
+      "bdSizeClasses": [
+        "0",
+        "1-4",
+        "5-9",
+        "GE10",
+        "TOTAL"
+      ],
+      "innovationFrequencyObservedInTheseSnapshots": false,
+      "ageSpecificFirmSurvivalObservedInTheseSnapshots": false
+    },
+    {
+      "code": "IRL",
+      "name": "Ireland",
+      "geo": "IE",
+      "nationalHFCSPresent": true,
+      "HFCSSourceCountryInCurrentWealthBenchmark": "IE",
+      "currentWealthBenchmarkFallback": false,
+      "initialIncomeGini": 0.264,
+      "initialIncomeGiniProvenance": {
+        "status": "proxy",
+        "dataset": "Eurostat ilc_di12",
+        "year": "2024 survey, generally 2023 income",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_di12/default/table?lang=en",
+        "note": "Observed equivalised disposable-income Gini / 100. Mapped to equal-sized model households. Persistent earnings heterogeneity is a modeling assumption."
+      },
+      "bdSize2023NumericObservations": 25,
+      "bdBirthDeath2023NumericObservations": 2,
+      "bdSourceAges": [
+        "TOTAL"
+      ],
+      "bdSourceNACESectors": [
+        "B-S_X_O_S94"
+      ],
+      "bdSizeClasses": [
+        "0",
+        "1-4",
+        "5-9",
+        "GE10",
+        "TOTAL"
+      ],
+      "innovationFrequencyObservedInTheseSnapshots": false,
+      "ageSpecificFirmSurvivalObservedInTheseSnapshots": false
+    },
+    {
+      "code": "ITA",
+      "name": "Italy",
+      "geo": "IT",
+      "nationalHFCSPresent": true,
+      "HFCSSourceCountryInCurrentWealthBenchmark": "IT",
+      "currentWealthBenchmarkFallback": false,
+      "initialIncomeGini": 0.322,
+      "initialIncomeGiniProvenance": {
+        "status": "proxy",
+        "dataset": "Eurostat ilc_di12",
+        "year": "2024 survey, generally 2023 income",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_di12/default/table?lang=en",
+        "note": "Observed equivalised disposable-income Gini / 100. Mapped to equal-sized model households. Persistent earnings heterogeneity is a modeling assumption."
+      },
+      "bdSize2023NumericObservations": 25,
+      "bdBirthDeath2023NumericObservations": 2,
+      "bdSourceAges": [
+        "TOTAL"
+      ],
+      "bdSourceNACESectors": [
+        "B-S_X_O_S94"
+      ],
+      "bdSizeClasses": [
+        "0",
+        "1-4",
+        "5-9",
+        "GE10",
+        "TOTAL"
+      ],
+      "innovationFrequencyObservedInTheseSnapshots": false,
+      "ageSpecificFirmSurvivalObservedInTheseSnapshots": false
+    },
+    {
+      "code": "LVA",
+      "name": "Latvia",
+      "geo": "LV",
+      "nationalHFCSPresent": true,
+      "HFCSSourceCountryInCurrentWealthBenchmark": "LV",
+      "currentWealthBenchmarkFallback": false,
+      "initialIncomeGini": 0.342,
+      "initialIncomeGiniProvenance": {
+        "status": "proxy",
+        "dataset": "Eurostat ilc_di12",
+        "year": "2024 survey, generally 2023 income",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_di12/default/table?lang=en",
+        "note": "Observed equivalised disposable-income Gini / 100. Mapped to equal-sized model households. Persistent earnings heterogeneity is a modeling assumption."
+      },
+      "bdSize2023NumericObservations": 25,
+      "bdBirthDeath2023NumericObservations": 2,
+      "bdSourceAges": [
+        "TOTAL"
+      ],
+      "bdSourceNACESectors": [
+        "B-S_X_O_S94"
+      ],
+      "bdSizeClasses": [
+        "0",
+        "1-4",
+        "5-9",
+        "GE10",
+        "TOTAL"
+      ],
+      "innovationFrequencyObservedInTheseSnapshots": false,
+      "ageSpecificFirmSurvivalObservedInTheseSnapshots": false
+    },
+    {
+      "code": "LTU",
+      "name": "Lithuania",
+      "geo": "LT",
+      "nationalHFCSPresent": true,
+      "HFCSSourceCountryInCurrentWealthBenchmark": "LT",
+      "currentWealthBenchmarkFallback": false,
+      "initialIncomeGini": 0.353,
+      "initialIncomeGiniProvenance": {
+        "status": "proxy",
+        "dataset": "Eurostat ilc_di12",
+        "year": "2024 survey, generally 2023 income",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_di12/default/table?lang=en",
+        "note": "Observed equivalised disposable-income Gini / 100. Mapped to equal-sized model households. Persistent earnings heterogeneity is a modeling assumption."
+      },
+      "bdSize2023NumericObservations": 25,
+      "bdBirthDeath2023NumericObservations": 2,
+      "bdSourceAges": [
+        "TOTAL"
+      ],
+      "bdSourceNACESectors": [
+        "B-S_X_O_S94"
+      ],
+      "bdSizeClasses": [
+        "0",
+        "1-4",
+        "5-9",
+        "GE10",
+        "TOTAL"
+      ],
+      "innovationFrequencyObservedInTheseSnapshots": false,
+      "ageSpecificFirmSurvivalObservedInTheseSnapshots": false
+    },
+    {
+      "code": "LUX",
+      "name": "Luxembourg",
+      "geo": "LU",
+      "nationalHFCSPresent": true,
+      "HFCSSourceCountryInCurrentWealthBenchmark": "LU",
+      "currentWealthBenchmarkFallback": false,
+      "initialIncomeGini": 0.301,
+      "initialIncomeGiniProvenance": {
+        "status": "proxy",
+        "dataset": "Eurostat ilc_di12",
+        "year": "2024 survey, generally 2023 income",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_di12/default/table?lang=en",
+        "note": "Observed equivalised disposable-income Gini / 100. Mapped to equal-sized model households. Persistent earnings heterogeneity is a modeling assumption."
+      },
+      "bdSize2023NumericObservations": 25,
+      "bdBirthDeath2023NumericObservations": 2,
+      "bdSourceAges": [
+        "TOTAL"
+      ],
+      "bdSourceNACESectors": [
+        "B-S_X_O_S94"
+      ],
+      "bdSizeClasses": [
+        "0",
+        "1-4",
+        "5-9",
+        "GE10",
+        "TOTAL"
+      ],
+      "innovationFrequencyObservedInTheseSnapshots": false,
+      "ageSpecificFirmSurvivalObservedInTheseSnapshots": false
+    },
+    {
+      "code": "MLT",
+      "name": "Malta",
+      "geo": "MT",
+      "nationalHFCSPresent": true,
+      "HFCSSourceCountryInCurrentWealthBenchmark": "MT",
+      "currentWealthBenchmarkFallback": false,
+      "initialIncomeGini": 0.313,
+      "initialIncomeGiniProvenance": {
+        "status": "proxy",
+        "dataset": "Eurostat ilc_di12",
+        "year": "2024 survey, generally 2023 income",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_di12/default/table?lang=en",
+        "note": "Observed equivalised disposable-income Gini / 100. Mapped to equal-sized model households. Persistent earnings heterogeneity is a modeling assumption."
+      },
+      "bdSize2023NumericObservations": 25,
+      "bdBirthDeath2023NumericObservations": 2,
+      "bdSourceAges": [
+        "TOTAL"
+      ],
+      "bdSourceNACESectors": [
+        "B-S_X_O_S94"
+      ],
+      "bdSizeClasses": [
+        "0",
+        "1-4",
+        "5-9",
+        "GE10",
+        "TOTAL"
+      ],
+      "innovationFrequencyObservedInTheseSnapshots": false,
+      "ageSpecificFirmSurvivalObservedInTheseSnapshots": false
+    },
+    {
+      "code": "NLD",
+      "name": "Netherlands",
+      "geo": "NL",
+      "nationalHFCSPresent": true,
+      "HFCSSourceCountryInCurrentWealthBenchmark": "NL",
+      "currentWealthBenchmarkFallback": false,
+      "initialIncomeGini": 0.259,
+      "initialIncomeGiniProvenance": {
+        "status": "proxy",
+        "dataset": "Eurostat ilc_di12",
+        "year": "2024 survey, generally 2023 income",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_di12/default/table?lang=en",
+        "note": "Observed equivalised disposable-income Gini / 100. Mapped to equal-sized model households. Persistent earnings heterogeneity is a modeling assumption."
+      },
+      "bdSize2023NumericObservations": 25,
+      "bdBirthDeath2023NumericObservations": 2,
+      "bdSourceAges": [
+        "TOTAL"
+      ],
+      "bdSourceNACESectors": [
+        "B-S_X_O_S94"
+      ],
+      "bdSizeClasses": [
+        "0",
+        "1-4",
+        "5-9",
+        "GE10",
+        "TOTAL"
+      ],
+      "innovationFrequencyObservedInTheseSnapshots": false,
+      "ageSpecificFirmSurvivalObservedInTheseSnapshots": false
+    },
+    {
+      "code": "POL",
+      "name": "Poland",
+      "geo": "PL",
+      "nationalHFCSPresent": false,
+      "HFCSSourceCountryInCurrentWealthBenchmark": "euro area",
+      "currentWealthBenchmarkFallback": true,
+      "initialIncomeGini": 0.26,
+      "initialIncomeGiniProvenance": {
+        "status": "proxy",
+        "dataset": "Eurostat ilc_di12",
+        "year": "2024 survey, generally 2023 income",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_di12/default/table?lang=en",
+        "note": "Observed equivalised disposable-income Gini / 100. Mapped to equal-sized model households. Persistent earnings heterogeneity is a modeling assumption."
+      },
+      "bdSize2023NumericObservations": 25,
+      "bdBirthDeath2023NumericObservations": 2,
+      "bdSourceAges": [
+        "TOTAL"
+      ],
+      "bdSourceNACESectors": [
+        "B-S_X_O_S94"
+      ],
+      "bdSizeClasses": [
+        "0",
+        "1-4",
+        "5-9",
+        "GE10",
+        "TOTAL"
+      ],
+      "innovationFrequencyObservedInTheseSnapshots": false,
+      "ageSpecificFirmSurvivalObservedInTheseSnapshots": false
+    },
+    {
+      "code": "PRT",
+      "name": "Portugal",
+      "geo": "PT",
+      "nationalHFCSPresent": true,
+      "HFCSSourceCountryInCurrentWealthBenchmark": "PT",
+      "currentWealthBenchmarkFallback": false,
+      "initialIncomeGini": 0.319,
+      "initialIncomeGiniProvenance": {
+        "status": "proxy",
+        "dataset": "Eurostat ilc_di12",
+        "year": "2024 survey, generally 2023 income",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_di12/default/table?lang=en",
+        "note": "Observed equivalised disposable-income Gini / 100. Mapped to equal-sized model households. Persistent earnings heterogeneity is a modeling assumption."
+      },
+      "bdSize2023NumericObservations": 25,
+      "bdBirthDeath2023NumericObservations": 2,
+      "bdSourceAges": [
+        "TOTAL"
+      ],
+      "bdSourceNACESectors": [
+        "B-S_X_O_S94"
+      ],
+      "bdSizeClasses": [
+        "0",
+        "1-4",
+        "5-9",
+        "GE10",
+        "TOTAL"
+      ],
+      "innovationFrequencyObservedInTheseSnapshots": false,
+      "ageSpecificFirmSurvivalObservedInTheseSnapshots": false
+    },
+    {
+      "code": "ROU",
+      "name": "Romania",
+      "geo": "RO",
+      "nationalHFCSPresent": false,
+      "HFCSSourceCountryInCurrentWealthBenchmark": "euro area",
+      "currentWealthBenchmarkFallback": true,
+      "initialIncomeGini": 0.28,
+      "initialIncomeGiniProvenance": {
+        "status": "proxy",
+        "dataset": "Eurostat ilc_di12",
+        "year": "2024 survey, generally 2023 income",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_di12/default/table?lang=en",
+        "note": "Observed equivalised disposable-income Gini / 100. Mapped to equal-sized model households. Persistent earnings heterogeneity is a modeling assumption."
+      },
+      "bdSize2023NumericObservations": 25,
+      "bdBirthDeath2023NumericObservations": 2,
+      "bdSourceAges": [
+        "TOTAL"
+      ],
+      "bdSourceNACESectors": [
+        "B-S_X_O_S94"
+      ],
+      "bdSizeClasses": [
+        "0",
+        "1-4",
+        "5-9",
+        "GE10",
+        "TOTAL"
+      ],
+      "innovationFrequencyObservedInTheseSnapshots": false,
+      "ageSpecificFirmSurvivalObservedInTheseSnapshots": false
+    },
+    {
+      "code": "SVK",
+      "name": "Slovakia",
+      "geo": "SK",
+      "nationalHFCSPresent": true,
+      "HFCSSourceCountryInCurrentWealthBenchmark": "SK",
+      "currentWealthBenchmarkFallback": false,
+      "initialIncomeGini": 0.217,
+      "initialIncomeGiniProvenance": {
+        "status": "proxy",
+        "dataset": "Eurostat ilc_di12",
+        "year": "2024 survey, generally 2023 income",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_di12/default/table?lang=en",
+        "note": "Observed equivalised disposable-income Gini / 100. Mapped to equal-sized model households. Persistent earnings heterogeneity is a modeling assumption."
+      },
+      "bdSize2023NumericObservations": 25,
+      "bdBirthDeath2023NumericObservations": 2,
+      "bdSourceAges": [
+        "TOTAL"
+      ],
+      "bdSourceNACESectors": [
+        "B-S_X_O_S94"
+      ],
+      "bdSizeClasses": [
+        "0",
+        "1-4",
+        "5-9",
+        "GE10",
+        "TOTAL"
+      ],
+      "innovationFrequencyObservedInTheseSnapshots": false,
+      "ageSpecificFirmSurvivalObservedInTheseSnapshots": false
+    },
+    {
+      "code": "SVN",
+      "name": "Slovenia",
+      "geo": "SI",
+      "nationalHFCSPresent": true,
+      "HFCSSourceCountryInCurrentWealthBenchmark": "SI",
+      "currentWealthBenchmarkFallback": false,
+      "initialIncomeGini": 0.23800000000000002,
+      "initialIncomeGiniProvenance": {
+        "status": "proxy",
+        "dataset": "Eurostat ilc_di12",
+        "year": "2024 survey, generally 2023 income",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_di12/default/table?lang=en",
+        "note": "Observed equivalised disposable-income Gini / 100. Mapped to equal-sized model households. Persistent earnings heterogeneity is a modeling assumption."
+      },
+      "bdSize2023NumericObservations": 25,
+      "bdBirthDeath2023NumericObservations": 2,
+      "bdSourceAges": [
+        "TOTAL"
+      ],
+      "bdSourceNACESectors": [
+        "B-S_X_O_S94"
+      ],
+      "bdSizeClasses": [
+        "0",
+        "1-4",
+        "5-9",
+        "GE10",
+        "TOTAL"
+      ],
+      "innovationFrequencyObservedInTheseSnapshots": false,
+      "ageSpecificFirmSurvivalObservedInTheseSnapshots": false
+    },
+    {
+      "code": "ESP",
+      "name": "Spain",
+      "geo": "ES",
+      "nationalHFCSPresent": true,
+      "HFCSSourceCountryInCurrentWealthBenchmark": "ES",
+      "currentWealthBenchmarkFallback": false,
+      "initialIncomeGini": 0.312,
+      "initialIncomeGiniProvenance": {
+        "status": "proxy",
+        "dataset": "Eurostat ilc_di12",
+        "year": "2024 survey, generally 2023 income",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_di12/default/table?lang=en",
+        "note": "Observed equivalised disposable-income Gini / 100. Mapped to equal-sized model households. Persistent earnings heterogeneity is a modeling assumption."
+      },
+      "bdSize2023NumericObservations": 25,
+      "bdBirthDeath2023NumericObservations": 2,
+      "bdSourceAges": [
+        "TOTAL"
+      ],
+      "bdSourceNACESectors": [
+        "B-S_X_O_S94"
+      ],
+      "bdSizeClasses": [
+        "0",
+        "1-4",
+        "5-9",
+        "GE10",
+        "TOTAL"
+      ],
+      "innovationFrequencyObservedInTheseSnapshots": false,
+      "ageSpecificFirmSurvivalObservedInTheseSnapshots": false
+    },
+    {
+      "code": "SWE",
+      "name": "Sweden",
+      "geo": "SE",
+      "nationalHFCSPresent": false,
+      "HFCSSourceCountryInCurrentWealthBenchmark": "euro area",
+      "currentWealthBenchmarkFallback": true,
+      "initialIncomeGini": 0.276,
+      "initialIncomeGiniProvenance": {
+        "status": "proxy",
+        "dataset": "Eurostat ilc_di12",
+        "year": "2024 survey, generally 2023 income",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_di12/default/table?lang=en",
+        "note": "Observed equivalised disposable-income Gini / 100. Mapped to equal-sized model households. Persistent earnings heterogeneity is a modeling assumption."
+      },
+      "bdSize2023NumericObservations": 25,
+      "bdBirthDeath2023NumericObservations": 2,
+      "bdSourceAges": [
+        "TOTAL"
+      ],
+      "bdSourceNACESectors": [
+        "B-S_X_O_S94"
+      ],
+      "bdSizeClasses": [
+        "0",
+        "1-4",
+        "5-9",
+        "GE10",
+        "TOTAL"
+      ],
+      "innovationFrequencyObservedInTheseSnapshots": false,
+      "ageSpecificFirmSurvivalObservedInTheseSnapshots": false
+    },
+    {
+      "code": "EU27",
+      "name": "European Union (EU27)",
+      "geo": "EU27_2020",
+      "nationalHFCSPresent": false,
+      "HFCSSourceCountryInCurrentWealthBenchmark": "euro area",
+      "currentWealthBenchmarkFallback": true,
+      "initialIncomeGini": 0.294,
+      "initialIncomeGiniProvenance": {
+        "status": "proxy",
+        "dataset": "Eurostat ilc_di12",
+        "year": "2024 survey, generally 2023 income",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_di12/default/table?lang=en",
+        "note": "Observed equivalised disposable-income Gini / 100. Mapped to equal-sized model households. Persistent earnings heterogeneity is a modeling assumption."
+      },
+      "bdSize2023NumericObservations": 25,
+      "bdBirthDeath2023NumericObservations": 2,
+      "bdSourceAges": [
+        "TOTAL"
+      ],
+      "bdSourceNACESectors": [
+        "B-S_X_O_S94"
+      ],
+      "bdSizeClasses": [
+        "0",
+        "1-4",
+        "5-9",
+        "GE10",
+        "TOTAL"
+      ],
+      "innovationFrequencyObservedInTheseSnapshots": false,
+      "ageSpecificFirmSurvivalObservedInTheseSnapshots": false
+    },
+    {
+      "code": "USA",
+      "name": "United States",
+      "geo": "US",
+      "nationalHFCSPresent": false,
+      "HFCSSourceCountryInCurrentWealthBenchmark": null,
+      "currentWealthBenchmarkFallback": null,
+      "initialIncomeGini": 0.3944025,
+      "initialIncomeGiniProvenance": {
+        "status": "proxy",
+        "dataset": "National2023 gap-fill",
+        "year": 2023,
+        "url": "https://sdmx.oecd.org/public/rest/v1/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0/USA.A.INC_DISP_GINI..._T.METH2012.D_CUR.?startPeriod=2023&endPeriod=2023&format=csvfilewithlabels",
+        "note": "OECDexact2023 .3944025; displayrounded.394. Modelsynthetichouseholds approximatestatistic, notmicrodata. ",
+        "parameterValue": 0.3944025,
+        "parameterUnit": "Gini",
+        "observations": [
+          {
+            "value": 0.3944025,
+            "unit": "0–1 Gini",
+            "year": 2023,
+            "source_key": "oecd_gini",
+            "source_url": "https://sdmx.oecd.org/public/rest/v1/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0/USA.A.INC_DISP_GINI..._T.METH2012.D_CUR.?startPeriod=2023&endPeriod=2023&format=csvfilewithlabels",
+            "definition": "OECD IDD disposable income Gini, total ages, income-definition-since2012, currentdefinition. Equivalised household disposable income; closer to European baseline than US pretaxmoneyincome Gini.",
+            "status": "observed",
+            "selection": {
+              "REF_AREA": "USA",
+              "FREQ": "A",
+              "MEASURE": "INC_DISP_GINI",
+              "STATISTICAL_OPERATION": "_Z",
+              "UNIT_MEASURE": "0_TO_1",
+              "AGE": "_T",
+              "METHODOLOGY": "METH2012",
+              "DEFINITION": "D_CUR",
+              "TIME_PERIOD": "2023",
+              "OBS_STATUS": "A",
+              "DECIMALS": "3"
+            },
+            "frozen_csv_row": {
+              "STRUCTURE": "DATAFLOW",
+              "STRUCTURE_ID": "OECD.WISE.INE:DSD_WISE_IDD@DF_IDD(1.0)",
+              "STRUCTURE_NAME": "Income distribution database",
+              "ACTION": "I",
+              "REF_AREA": "USA",
+              "Reference area": "United States",
+              "FREQ": "A",
+              "Frequency of observation": "Annual",
+              "MEASURE": "INC_DISP_GINI",
+              "Measure": "Gini (disposable income)",
+              "STATISTICAL_OPERATION": "_Z",
+              "Statistical operation": "Not applicable​​",
+              "UNIT_MEASURE": "0_TO_1",
+              "Unit of measure": "0-1 scale",
+              "AGE": "_T",
+              "Age": "Total",
+              "METHODOLOGY": "METH2012",
+              "Methodology": "Income definition since 2012",
+              "DEFINITION": "D_CUR",
+              "Definition": "Current definition",
+              "POVERTY_LINE": "_Z",
+              "Poverty line": "Not applicable",
+              "TIME_PERIOD": "2023",
+              "Time period": "",
+              "OBS_VALUE": "0.3944025",
+              "Observation value": "",
+              "OBS_STATUS": "A",
+              "Observation status": "Normal value",
+              "UNIT_MULT": "",
+              "Unit multiplier": "",
+              "CURRENCY": "",
+              "Currency": "",
+              "DECIMALS": "3",
+              "Decimals": "Three",
+              "PRICE_BASE": "",
+              "Price base": "",
+              "BASE_PER": "",
+              "Base period": "",
+              "CONF_STATUS": "",
+              "Confidentiality status": ""
+            }
+          }
+        ]
+      },
+      "bdSize2023NumericObservations": 0,
+      "bdBirthDeath2023NumericObservations": 0,
+      "bdSourceAges": [],
+      "bdSourceNACESectors": [],
+      "bdSizeClasses": [],
+      "innovationFrequencyObservedInTheseSnapshots": false,
+      "ageSpecificFirmSurvivalObservedInTheseSnapshots": false
+    },
+    {
+      "code": "CHN",
+      "name": "China",
+      "geo": "CN",
+      "nationalHFCSPresent": false,
+      "HFCSSourceCountryInCurrentWealthBenchmark": null,
+      "currentWealthBenchmarkFallback": null,
+      "initialIncomeGini": 0.465,
+      "initialIncomeGiniProvenance": {
+        "status": "proxy",
+        "dataset": "China gini",
+        "year": 2023,
+        "url": "https://www.unicef.cn/media/28801/file/%E4%B8%AD%E5%9B%BD%E5%84%BF%E7%AB%A5%E5%8F%91%E5%B1%95%E6%8C%87%E6%A0%87%E5%9B%BE%E9%9B%862024.pdf",
+        "note": "NBS per-capita disposable-income Gini reproduced by UNICEF. Different equivalence/weighting definition from OECD/EU-SILC. Synthetic equal-sized households are a proxy.",
+        "parameterValue": 0.465,
+        "parameterUnit": "Gini",
+        "sourceVintage": "2024ChinaAtlasofChildDevelopmentIndicators, NBSunderlyingdata"
+      },
+      "bdSize2023NumericObservations": 0,
+      "bdBirthDeath2023NumericObservations": 0,
+      "bdSourceAges": [],
+      "bdSourceNACESectors": [],
+      "bdSizeClasses": [],
+      "innovationFrequencyObservedInTheseSnapshots": false,
+      "ageSpecificFirmSurvivalObservedInTheseSnapshots": false
+    }
+  ]
+}

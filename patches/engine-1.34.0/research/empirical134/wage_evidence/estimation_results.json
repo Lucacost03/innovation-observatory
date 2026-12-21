@@ -1,0 +1,512 @@
+{
+  "status": "Research candidate only; no engine or input edits. Do not replace model wageAdjustment with these measured-productivity associations.",
+  "split": {
+    "train": [
+      1998,
+      2018
+    ],
+    "validation": [
+      2019,
+      2023
+    ],
+    "later_diagnostic": [
+      2024,
+      2025
+    ],
+    "no_overlap": "EU27 excluded from all national pooled estimation and metrics",
+    "no_interpolation": true,
+    "break_and_definition_rules": "Exclude growth into a break-flag year and definition-differs endpoints, including corresponding lagged productivity intervals. Estimated/provisional retained and disclosed."
+  },
+  "fit_lag1": {
+    "coefficients": {
+      "productivity_growth_lag1": 0.543885278047835
+    },
+    "two_way_cluster_se": {
+      "productivity_growth_lag1": 0.11019727494835595
+    },
+    "approx95_ci": {
+      "productivity_growth_lag1": [
+        0.31401779051725826,
+        0.7737527655784118
+      ]
+    },
+    "n": 527,
+    "countries": 27,
+    "years": 21,
+    "ci_df": 20,
+    "fit_year_min": 1998,
+    "fit_year_max": 2018
+  },
+  "fit_lag12": {
+    "coefficients": {
+      "productivity_growth_lag1": 0.3370915931916771,
+      "productivity_growth_lag2": 0.4161323029077906
+    },
+    "two_way_cluster_se": {
+      "productivity_growth_lag1": 0.0801451156349638,
+      "productivity_growth_lag2": 0.045115994001155346
+    },
+    "approx95_ci": {
+      "productivity_growth_lag1": [
+        0.1699118115002467,
+        0.5042713748831075
+      ],
+      "productivity_growth_lag2": [
+        0.3220219885343145,
+        0.5102426172812666
+      ]
+    },
+    "n": 527,
+    "countries": 27,
+    "years": 21,
+    "ci_df": 20,
+    "fit_year_min": 1998,
+    "fit_year_max": 2018
+  },
+  "fit_lag12_nonnegative_sum_le1": {
+    "coefficients": [
+      0.3370915931884377,
+      0.41613230290455117
+    ],
+    "sum": 0.7532238960929889,
+    "optimizer_success": true
+  },
+  "bootstrap_country_2000": {
+    "lag1": {
+      "p2_5": 0.35277810828318634,
+      "median": 0.5419543239706284,
+      "p97_5": 0.7199451719469238
+    },
+    "lag1_from_lag12": {
+      "p2_5": 0.20145901829270826,
+      "median": 0.3377304780593836,
+      "p97_5": 0.4811425863268326
+    },
+    "lag2_from_lag12": {
+      "p2_5": 0.3005046375411758,
+      "median": 0.404549157884437,
+      "p97_5": 0.5213141279973748
+    },
+    "lag12_total": {
+      "p2_5": 0.5865810967489281,
+      "median": 0.7503288685886284,
+      "p97_5": 0.888188465932661
+    },
+    "validation_rmse_change_fitted_lag1_minus_0.8": {
+      "p2_5": -0.701056098307408,
+      "median": -0.24819389843715034,
+      "p97_5": -0.03270330205758859
+    },
+    "validation_mae_change_fitted_lag1_minus_0.8": {
+      "p2_5": -0.4824470631266218,
+      "median": -0.1519826517134042,
+      "p97_5": -0.011214970769736642
+    }
+  },
+  "bootstrap_limit": "Country resampling retains within-country time paths but does not include common calendar-shock sampling uncertainty; 2019\u20132023 is only five years. Two-way country/year clustered coefficient intervals also supplied. These are associations, not causal elasticities.",
+  "scores": [
+    {
+      "split": "train_1998_2018",
+      "model": "zero_real_growth",
+      "n": 527,
+      "countries": 27,
+      "rmse_logpp": 3.801322322031669,
+      "mae_logpp": 2.6272641914418617,
+      "bias_logpp": -1.8821851912316723
+    },
+    {
+      "split": "train_1998_2018",
+      "model": "baseline_0.8_prior_productivity_growth",
+      "n": 527,
+      "countries": 27,
+      "rmse_logpp": 3.444055024667096,
+      "mae_logpp": 2.257887091419863,
+      "bias_logpp": -0.3030909284618092
+    },
+    {
+      "split": "train_1998_2018",
+      "model": "fitted_lag1_unconstrained",
+      "n": 527,
+      "countries": 27,
+      "rmse_logpp": 3.3352619943200494,
+      "mae_logpp": 2.170409009800531,
+      "bias_logpp": -0.8086275385187622
+    },
+    {
+      "split": "train_1998_2018",
+      "model": "fitted_lag1_0to1",
+      "n": 527,
+      "countries": 27,
+      "rmse_logpp": 3.3352619943200494,
+      "mae_logpp": 2.170409009800531,
+      "bias_logpp": -0.8086275385187622
+    },
+    {
+      "split": "train_1998_2018",
+      "model": "fitted_lag12_unconstrained",
+      "n": 527,
+      "countries": 27,
+      "rmse_logpp": 3.10589266883867,
+      "mae_logpp": 2.078865335055071,
+      "bias_logpp": -0.39339008841299367
+    },
+    {
+      "split": "train_1998_2018",
+      "model": "fitted_lag12_nonnegative_sum_le1",
+      "n": 527,
+      "countries": 27,
+      "rmse_logpp": 3.10589266883867,
+      "mae_logpp": 2.0788653350549993,
+      "bias_logpp": -0.39339008842579776
+    },
+    {
+      "split": "train_1998_2018",
+      "model": "country_mean_train_growth",
+      "n": 527,
+      "countries": 27,
+      "rmse_logpp": 2.8961080062843725,
+      "mae_logpp": 1.9259125385255524,
+      "bias_logpp": -9.269414247344761e-18
+    },
+    {
+      "split": "validation_2019_2023",
+      "model": "zero_real_growth",
+      "n": 132,
+      "countries": 27,
+      "rmse_logpp": 4.384901885819852,
+      "mae_logpp": 3.04702071657603,
+      "bias_logpp": -1.2231498695617122
+    },
+    {
+      "split": "validation_2019_2023",
+      "model": "baseline_0.8_prior_productivity_growth",
+      "n": 132,
+      "countries": 27,
+      "rmse_logpp": 4.637309322760546,
+      "mae_logpp": 3.1353437991862156,
+      "bias_logpp": -0.02653321636636503
+    },
+    {
+      "split": "validation_2019_2023",
+      "model": "fitted_lag1_unconstrained",
+      "n": 132,
+      "countries": 27,
+      "rmse_logpp": 4.378566579597271,
+      "mae_logpp": 2.966599201509791,
+      "bias_logpp": -0.40962214313693573
+    },
+    {
+      "split": "validation_2019_2023",
+      "model": "fitted_lag1_0to1",
+      "n": 132,
+      "countries": 27,
+      "rmse_logpp": 4.378566579597271,
+      "mae_logpp": 2.966599201509791,
+      "bias_logpp": -0.40962214313693573
+    },
+    {
+      "split": "validation_2019_2023",
+      "model": "fitted_lag12_unconstrained",
+      "n": 132,
+      "countries": 27,
+      "rmse_logpp": 4.464726808325384,
+      "mae_logpp": 3.105045203325411,
+      "bias_logpp": 0.09855185420109142
+    },
+    {
+      "split": "validation_2019_2023",
+      "model": "fitted_lag12_nonnegative_sum_le1",
+      "n": 132,
+      "countries": 27,
+      "rmse_logpp": 4.464726808320435,
+      "mae_logpp": 3.1050452033210156,
+      "bias_logpp": 0.09855185418988222
+    },
+    {
+      "split": "validation_2019_2023",
+      "model": "country_mean_train_growth",
+      "n": 132,
+      "countries": 27,
+      "rmse_logpp": 4.197928997772945,
+      "mae_logpp": 2.932264558380503,
+      "bias_logpp": 0.7023727532138428
+    },
+    {
+      "split": "later_2024_2025",
+      "model": "zero_real_growth",
+      "n": 54,
+      "countries": 27,
+      "rmse_logpp": 3.163238726801911,
+      "mae_logpp": 2.472046951722698,
+      "bias_logpp": -2.1911224754701797
+    },
+    {
+      "split": "later_2024_2025",
+      "model": "baseline_0.8_prior_productivity_growth",
+      "n": 54,
+      "countries": 27,
+      "rmse_logpp": 3.355123987551221,
+      "mae_logpp": 2.5187600204051455,
+      "bias_logpp": -1.9636125864271308
+    },
+    {
+      "split": "later_2024_2025",
+      "model": "fitted_lag1_unconstrained",
+      "n": 54,
+      "countries": 27,
+      "rmse_logpp": 3.2041057959846486,
+      "mae_logpp": 2.465175407534549,
+      "bias_logpp": -2.036448376394166
+    },
+    {
+      "split": "later_2024_2025",
+      "model": "fitted_lag1_0to1",
+      "n": 54,
+      "countries": 27,
+      "rmse_logpp": 3.2041057959846486,
+      "mae_logpp": 2.465175407534549,
+      "bias_logpp": -2.036448376394166
+    },
+    {
+      "split": "later_2024_2025",
+      "model": "fitted_lag12_unconstrained",
+      "n": 54,
+      "countries": 27,
+      "rmse_logpp": 3.2428906430416036,
+      "mae_logpp": 2.614709977784651,
+      "bias_logpp": -2.1847983347602953
+    },
+    {
+      "split": "later_2024_2025",
+      "model": "fitted_lag12_nonnegative_sum_le1",
+      "n": 54,
+      "countries": 27,
+      "rmse_logpp": 3.2428906430386952,
+      "mae_logpp": 2.614709977781958,
+      "bias_logpp": -2.1847983347605195
+    },
+    {
+      "split": "later_2024_2025",
+      "model": "country_mean_train_growth",
+      "n": 54,
+      "countries": 27,
+      "rmse_logpp": 2.6244708739313505,
+      "mae_logpp": 1.9502935258357252,
+      "bias_logpp": -0.23270694113698503
+    }
+  ],
+  "US_auxiliary": {
+    "definition": "BLS nonfarm-business all-worker hourly compensation including benefits and imputed proprietors, deflated by its own output price deflator. AUXILIARY ONLY; not gross employee wages and not the whole economy.",
+    "coefficient_lag1_through_origin": 0.7036956959669765,
+    "train_n": 21,
+    "validation_n": 5,
+    "scores": {
+      "0.8": {
+        "n": 5,
+        "countries": 1,
+        "rmse_logpp": 4.1031224661628665,
+        "mae_logpp": 3.6597178652768,
+        "bias_logpp": 0.14998367948679997
+      },
+      "US_fitted": {
+        "n": 5,
+        "countries": 1,
+        "rmse_logpp": 4.008999625372764,
+        "mae_logpp": 3.5532401739183337,
+        "bias_logpp": -0.03296147256369042
+      },
+      "EU_fitted": {
+        "n": 5,
+        "countries": 1,
+        "rmse_logpp": 3.8912453699862235,
+        "mae_logpp": 3.376547714262254,
+        "bias_logpp": -0.33654646286115764
+      }
+    }
+  },
+  "PWT_proxy_sensitivity": {
+    "definition": "PWT rtfpna \u00d7 hc national productivity-capacity proxy. Not a measurement of model firm technology or a causal technological shock.",
+    "fit": {
+      "coefficients": {
+        "pwt_tfp_hc_growth_lag1": 0.43092981259284424
+      },
+      "two_way_cluster_se": {
+        "pwt_tfp_hc_growth_lag1": 0.2504178198781415
+      },
+      "approx95_ci": {
+        "pwt_tfp_hc_growth_lag1": [
+          -0.09143260621696592,
+          0.9532922314026544
+        ]
+      },
+      "n": 527,
+      "countries": 27,
+      "years": 21,
+      "ci_df": 20,
+      "fit_year_min": 1998,
+      "fit_year_max": 2018
+    },
+    "scores": {
+      "0.8": {
+        "n": 132,
+        "countries": 27,
+        "rmse_logpp": 4.785917735255578,
+        "mae_logpp": 3.283643354178796,
+        "bias_logpp": -0.34007141126838947
+      },
+      "fitted": {
+        "n": 132,
+        "countries": 27,
+        "rmse_logpp": 4.436479079952017,
+        "mae_logpp": 3.0158045814584087,
+        "bias_logpp": -0.747468826390313
+      }
+    }
+  },
+  "other_sensitivities": [
+    {
+      "target": "compensation_producer_growth",
+      "coefficient_lag1": 0.5079279863169349,
+      "scores": {
+        "0.8": {
+          "n": 132,
+          "countries": 27,
+          "rmse_logpp": 4.0751479394976355,
+          "mae_logpp": 3.059239209069309,
+          "bias_logpp": 0.19823660043993957
+        },
+        "fitted": {
+          "n": 132,
+          "countries": 27,
+          "rmse_logpp": 3.7094270902733584,
+          "mae_logpp": 2.833696184977101,
+          "bias_logpp": -0.23863619394187918
+        }
+      }
+    },
+    {
+      "target": "wage_consumer_growth",
+      "coefficient_lag1": 0.5609725780874107,
+      "scores": {
+        "0.8": {
+          "n": 132,
+          "countries": 27,
+          "rmse_logpp": 5.421171540664608,
+          "mae_logpp": 3.9465172975388794,
+          "bias_logpp": -0.17285075528544755
+        },
+        "fitted": {
+          "n": 132,
+          "countries": 27,
+          "rmse_logpp": 5.213427316263929,
+          "mae_logpp": 3.8738256394095703,
+          "bias_logpp": -0.530380997324141
+        }
+      }
+    },
+    {
+      "target": "gross producer wage; exclude provisional inputs",
+      "n": 130,
+      "scores": {
+        "zero_real_growth": {
+          "n": 130,
+          "countries": 27,
+          "rmse_logpp": 4.4096939326189935,
+          "mae_logpp": 3.066848653634923,
+          "bias_logpp": -1.2690168645972462
+        },
+        "baseline_0.8_prior_productivity_growth": {
+          "n": 130,
+          "countries": 27,
+          "rmse_logpp": 4.6649610226103,
+          "mae_logpp": 3.156880826489434,
+          "bias_logpp": -0.0536404508408789
+        },
+        "fitted_lag1_unconstrained": {
+          "n": 130,
+          "countries": 27,
+          "rmse_logpp": 4.403619911572678,
+          "mae_logpp": 2.9854280203010277,
+          "bias_logpp": -0.44273519118641824
+        },
+        "fitted_lag1_0to1": {
+          "n": 130,
+          "countries": 27,
+          "rmse_logpp": 4.403619911572678,
+          "mae_logpp": 2.9854280203010277,
+          "bias_logpp": -0.44273519118641824
+        },
+        "fitted_lag12_unconstrained": {
+          "n": 130,
+          "countries": 27,
+          "rmse_logpp": 4.49533024954311,
+          "mae_logpp": 3.131135953461506,
+          "bias_logpp": 0.07838886050450422
+        },
+        "fitted_lag12_nonnegative_sum_le1": {
+          "n": 130,
+          "countries": 27,
+          "rmse_logpp": 4.495330249538096,
+          "mae_logpp": 3.1311359534570005,
+          "bias_logpp": 0.07838886049308048
+        },
+        "country_mean_train_growth": {
+          "n": 130,
+          "countries": 27,
+          "rmse_logpp": 4.219102619043466,
+          "mae_logpp": 2.9421635970880606,
+          "bias_logpp": 0.6779657641496053
+        }
+      }
+    }
+  ],
+  "EU27_separate": {
+    "definition": "EU27 aggregate held out of pooled national training and scoring.",
+    "scores": {
+      "zero_real_growth": {
+        "n": 5,
+        "countries": 1,
+        "rmse_logpp": 1.6799494340335115,
+        "mae_logpp": 1.4546762053059998,
+        "bias_logpp": -0.23621447721399996
+      },
+      "baseline_0.8_prior_productivity_growth": {
+        "n": 5,
+        "countries": 1,
+        "rmse_logpp": 1.7710637042259088,
+        "mae_logpp": 1.57845960706456,
+        "bias_logpp": 0.4064314523599199
+      },
+      "fitted_lag1_unconstrained": {
+        "n": 5,
+        "countries": 1,
+        "rmse_logpp": 1.7116779938065767,
+        "mae_logpp": 1.5388311676599518,
+        "bias_logpp": 0.20069259790177604
+      },
+      "fitted_lag1_0to1": {
+        "n": 5,
+        "countries": 1,
+        "rmse_logpp": 1.7116779938065767,
+        "mae_logpp": 1.5388311676599518,
+        "bias_logpp": 0.20069259790177604
+      },
+      "fitted_lag12_unconstrained": {
+        "n": 5,
+        "countries": 1,
+        "rmse_logpp": 1.755958586791091,
+        "mae_logpp": 1.532141622725392,
+        "bias_logpp": 0.48676434061186324
+      },
+      "fitted_lag12_nonnegative_sum_le1": {
+        "n": 5,
+        "countries": 1,
+        "rmse_logpp": 1.7559585867890763,
+        "mae_logpp": 1.532141622724694,
+        "bias_logpp": 0.4867643406057408
+      }
+    }
+  },
+  "information_set": "Predictors use annual growth in t\u22121 or t\u22122 only. The target is realised producer-deflated annual hourly gross wage growth in t. All observations are revised vintages retrieved in Dec2026, so this is a temporal holdout, NOT an as-of-2018 information-set forecast. Annual release-calendar availability is not simulated. GDP/hour is not the engine technology\u00d7human-capital capacity driver.",
+  "baseline_comparison_limit": "The 0.8 measured-labour-productivity comparator is a benchmark, not an engine backtest. The engine already uses last completed technology."
+}

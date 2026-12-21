@@ -1,0 +1,992 @@
+[
+  {
+    "code": "AUT",
+    "country": "Austria",
+    "primary_definition": "D11 gross wages and salaries per domestic employee hour / GDP deflator",
+    "employee_gross_hour_wage": {
+      "n": 31,
+      "first": 1995,
+      "last": 2025
+    },
+    "productivity_hour": {
+      "n": 31,
+      "first": 1995,
+      "last": 2025
+    },
+    "pwt_tfp_hc_proxy": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "pwt_productivity_hour": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "us_nonfarm_compensation_auxiliary": {
+      "n": 0,
+      "first": null,
+      "last": null
+    },
+    "training_complete_lag12_rows": 21,
+    "validation_complete_lag12_rows": 5,
+    "note": "Official total-economy domestic-concept national accounts; full status flags retained."
+  },
+  {
+    "code": "BEL",
+    "country": "Belgium",
+    "primary_definition": "D11 gross wages and salaries per domestic employee hour / GDP deflator",
+    "employee_gross_hour_wage": {
+      "n": 31,
+      "first": 1995,
+      "last": 2025
+    },
+    "productivity_hour": {
+      "n": 31,
+      "first": 1995,
+      "last": 2025
+    },
+    "pwt_tfp_hc_proxy": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "pwt_productivity_hour": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "us_nonfarm_compensation_auxiliary": {
+      "n": 0,
+      "first": null,
+      "last": null
+    },
+    "training_complete_lag12_rows": 21,
+    "validation_complete_lag12_rows": 5,
+    "note": "Official total-economy domestic-concept national accounts; full status flags retained."
+  },
+  {
+    "code": "BGR",
+    "country": "Bulgaria",
+    "primary_definition": "D11 gross wages and salaries per domestic employee hour / GDP deflator",
+    "employee_gross_hour_wage": {
+      "n": 31,
+      "first": 1995,
+      "last": 2025
+    },
+    "productivity_hour": {
+      "n": 31,
+      "first": 1995,
+      "last": 2025
+    },
+    "pwt_tfp_hc_proxy": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "pwt_productivity_hour": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "us_nonfarm_compensation_auxiliary": {
+      "n": 0,
+      "first": null,
+      "last": null
+    },
+    "training_complete_lag12_rows": 21,
+    "validation_complete_lag12_rows": 5,
+    "note": "Official total-economy domestic-concept national accounts; full status flags retained."
+  },
+  {
+    "code": "HRV",
+    "country": "Croatia",
+    "primary_definition": "D11 gross wages and salaries per domestic employee hour / GDP deflator",
+    "employee_gross_hour_wage": {
+      "n": 31,
+      "first": 1995,
+      "last": 2025
+    },
+    "productivity_hour": {
+      "n": 31,
+      "first": 1995,
+      "last": 2025
+    },
+    "pwt_tfp_hc_proxy": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "pwt_productivity_hour": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "us_nonfarm_compensation_auxiliary": {
+      "n": 0,
+      "first": null,
+      "last": null
+    },
+    "training_complete_lag12_rows": 21,
+    "validation_complete_lag12_rows": 5,
+    "note": "Official total-economy domestic-concept national accounts; full status flags retained."
+  },
+  {
+    "code": "CYP",
+    "country": "Cyprus",
+    "primary_definition": "D11 gross wages and salaries per domestic employee hour / GDP deflator",
+    "employee_gross_hour_wage": {
+      "n": 31,
+      "first": 1995,
+      "last": 2025
+    },
+    "productivity_hour": {
+      "n": 31,
+      "first": 1995,
+      "last": 2025
+    },
+    "pwt_tfp_hc_proxy": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "pwt_productivity_hour": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "us_nonfarm_compensation_auxiliary": {
+      "n": 0,
+      "first": null,
+      "last": null
+    },
+    "training_complete_lag12_rows": 21,
+    "validation_complete_lag12_rows": 5,
+    "note": "Official total-economy domestic-concept national accounts; full status flags retained."
+  },
+  {
+    "code": "CZE",
+    "country": "Czechia",
+    "primary_definition": "D11 gross wages and salaries per domestic employee hour / GDP deflator",
+    "employee_gross_hour_wage": {
+      "n": 31,
+      "first": 1995,
+      "last": 2025
+    },
+    "productivity_hour": {
+      "n": 31,
+      "first": 1995,
+      "last": 2025
+    },
+    "pwt_tfp_hc_proxy": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "pwt_productivity_hour": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "us_nonfarm_compensation_auxiliary": {
+      "n": 0,
+      "first": null,
+      "last": null
+    },
+    "training_complete_lag12_rows": 21,
+    "validation_complete_lag12_rows": 5,
+    "note": "Official total-economy domestic-concept national accounts; full status flags retained."
+  },
+  {
+    "code": "DNK",
+    "country": "Denmark",
+    "primary_definition": "D11 gross wages and salaries per domestic employee hour / GDP deflator",
+    "employee_gross_hour_wage": {
+      "n": 31,
+      "first": 1995,
+      "last": 2025
+    },
+    "productivity_hour": {
+      "n": 31,
+      "first": 1995,
+      "last": 2025
+    },
+    "pwt_tfp_hc_proxy": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "pwt_productivity_hour": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "us_nonfarm_compensation_auxiliary": {
+      "n": 0,
+      "first": null,
+      "last": null
+    },
+    "training_complete_lag12_rows": 21,
+    "validation_complete_lag12_rows": 5,
+    "note": "Official total-economy domestic-concept national accounts; full status flags retained."
+  },
+  {
+    "code": "EST",
+    "country": "Estonia",
+    "primary_definition": "D11 gross wages and salaries per domestic employee hour / GDP deflator",
+    "employee_gross_hour_wage": {
+      "n": 26,
+      "first": 2000,
+      "last": 2025
+    },
+    "productivity_hour": {
+      "n": 26,
+      "first": 2000,
+      "last": 2025
+    },
+    "pwt_tfp_hc_proxy": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "pwt_productivity_hour": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "us_nonfarm_compensation_auxiliary": {
+      "n": 0,
+      "first": null,
+      "last": null
+    },
+    "training_complete_lag12_rows": 16,
+    "validation_complete_lag12_rows": 5,
+    "note": "Official total-economy domestic-concept national accounts; full status flags retained."
+  },
+  {
+    "code": "FIN",
+    "country": "Finland",
+    "primary_definition": "D11 gross wages and salaries per domestic employee hour / GDP deflator",
+    "employee_gross_hour_wage": {
+      "n": 31,
+      "first": 1995,
+      "last": 2025
+    },
+    "productivity_hour": {
+      "n": 31,
+      "first": 1995,
+      "last": 2025
+    },
+    "pwt_tfp_hc_proxy": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "pwt_productivity_hour": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "us_nonfarm_compensation_auxiliary": {
+      "n": 0,
+      "first": null,
+      "last": null
+    },
+    "training_complete_lag12_rows": 21,
+    "validation_complete_lag12_rows": 5,
+    "note": "Official total-economy domestic-concept national accounts; full status flags retained."
+  },
+  {
+    "code": "FRA",
+    "country": "France",
+    "primary_definition": "D11 gross wages and salaries per domestic employee hour / GDP deflator",
+    "employee_gross_hour_wage": {
+      "n": 31,
+      "first": 1995,
+      "last": 2025
+    },
+    "productivity_hour": {
+      "n": 31,
+      "first": 1995,
+      "last": 2025
+    },
+    "pwt_tfp_hc_proxy": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "pwt_productivity_hour": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "us_nonfarm_compensation_auxiliary": {
+      "n": 0,
+      "first": null,
+      "last": null
+    },
+    "training_complete_lag12_rows": 21,
+    "validation_complete_lag12_rows": 5,
+    "note": "Official total-economy domestic-concept national accounts; full status flags retained."
+  },
+  {
+    "code": "DEU",
+    "country": "Germany",
+    "primary_definition": "D11 gross wages and salaries per domestic employee hour / GDP deflator",
+    "employee_gross_hour_wage": {
+      "n": 31,
+      "first": 1995,
+      "last": 2025
+    },
+    "productivity_hour": {
+      "n": 31,
+      "first": 1995,
+      "last": 2025
+    },
+    "pwt_tfp_hc_proxy": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "pwt_productivity_hour": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "us_nonfarm_compensation_auxiliary": {
+      "n": 0,
+      "first": null,
+      "last": null
+    },
+    "training_complete_lag12_rows": 21,
+    "validation_complete_lag12_rows": 5,
+    "note": "Official total-economy domestic-concept national accounts; full status flags retained."
+  },
+  {
+    "code": "GRC",
+    "country": "Greece",
+    "primary_definition": "D11 gross wages and salaries per domestic employee hour / GDP deflator",
+    "employee_gross_hour_wage": {
+      "n": 31,
+      "first": 1995,
+      "last": 2025
+    },
+    "productivity_hour": {
+      "n": 31,
+      "first": 1995,
+      "last": 2025
+    },
+    "pwt_tfp_hc_proxy": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "pwt_productivity_hour": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "us_nonfarm_compensation_auxiliary": {
+      "n": 0,
+      "first": null,
+      "last": null
+    },
+    "training_complete_lag12_rows": 21,
+    "validation_complete_lag12_rows": 5,
+    "note": "Official total-economy domestic-concept national accounts; full status flags retained."
+  },
+  {
+    "code": "HUN",
+    "country": "Hungary",
+    "primary_definition": "D11 gross wages and salaries per domestic employee hour / GDP deflator",
+    "employee_gross_hour_wage": {
+      "n": 31,
+      "first": 1995,
+      "last": 2025
+    },
+    "productivity_hour": {
+      "n": 31,
+      "first": 1995,
+      "last": 2025
+    },
+    "pwt_tfp_hc_proxy": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "pwt_productivity_hour": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "us_nonfarm_compensation_auxiliary": {
+      "n": 0,
+      "first": null,
+      "last": null
+    },
+    "training_complete_lag12_rows": 21,
+    "validation_complete_lag12_rows": 5,
+    "note": "Official total-economy domestic-concept national accounts; full status flags retained."
+  },
+  {
+    "code": "IRL",
+    "country": "Ireland",
+    "primary_definition": "D11 gross wages and salaries per domestic employee hour / GDP deflator",
+    "employee_gross_hour_wage": {
+      "n": 31,
+      "first": 1995,
+      "last": 2025
+    },
+    "productivity_hour": {
+      "n": 31,
+      "first": 1995,
+      "last": 2025
+    },
+    "pwt_tfp_hc_proxy": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "pwt_productivity_hour": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "us_nonfarm_compensation_auxiliary": {
+      "n": 0,
+      "first": null,
+      "last": null
+    },
+    "training_complete_lag12_rows": 21,
+    "validation_complete_lag12_rows": 5,
+    "note": "Official total-economy domestic-concept national accounts; full status flags retained."
+  },
+  {
+    "code": "ITA",
+    "country": "Italy",
+    "primary_definition": "D11 gross wages and salaries per domestic employee hour / GDP deflator",
+    "employee_gross_hour_wage": {
+      "n": 31,
+      "first": 1995,
+      "last": 2025
+    },
+    "productivity_hour": {
+      "n": 31,
+      "first": 1995,
+      "last": 2025
+    },
+    "pwt_tfp_hc_proxy": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "pwt_productivity_hour": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "us_nonfarm_compensation_auxiliary": {
+      "n": 0,
+      "first": null,
+      "last": null
+    },
+    "training_complete_lag12_rows": 21,
+    "validation_complete_lag12_rows": 5,
+    "note": "Official total-economy domestic-concept national accounts; full status flags retained."
+  },
+  {
+    "code": "LVA",
+    "country": "Latvia",
+    "primary_definition": "D11 gross wages and salaries per domestic employee hour / GDP deflator",
+    "employee_gross_hour_wage": {
+      "n": 31,
+      "first": 1995,
+      "last": 2025
+    },
+    "productivity_hour": {
+      "n": 31,
+      "first": 1995,
+      "last": 2025
+    },
+    "pwt_tfp_hc_proxy": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "pwt_productivity_hour": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "us_nonfarm_compensation_auxiliary": {
+      "n": 0,
+      "first": null,
+      "last": null
+    },
+    "training_complete_lag12_rows": 21,
+    "validation_complete_lag12_rows": 5,
+    "note": "Official total-economy domestic-concept national accounts; full status flags retained."
+  },
+  {
+    "code": "LTU",
+    "country": "Lithuania",
+    "primary_definition": "D11 gross wages and salaries per domestic employee hour / GDP deflator",
+    "employee_gross_hour_wage": {
+      "n": 31,
+      "first": 1995,
+      "last": 2025
+    },
+    "productivity_hour": {
+      "n": 31,
+      "first": 1995,
+      "last": 2025
+    },
+    "pwt_tfp_hc_proxy": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "pwt_productivity_hour": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "us_nonfarm_compensation_auxiliary": {
+      "n": 0,
+      "first": null,
+      "last": null
+    },
+    "training_complete_lag12_rows": 21,
+    "validation_complete_lag12_rows": 5,
+    "note": "Official total-economy domestic-concept national accounts; full status flags retained."
+  },
+  {
+    "code": "LUX",
+    "country": "Luxembourg",
+    "primary_definition": "D11 gross wages and salaries per domestic employee hour / GDP deflator",
+    "employee_gross_hour_wage": {
+      "n": 31,
+      "first": 1995,
+      "last": 2025
+    },
+    "productivity_hour": {
+      "n": 31,
+      "first": 1995,
+      "last": 2025
+    },
+    "pwt_tfp_hc_proxy": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "pwt_productivity_hour": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "us_nonfarm_compensation_auxiliary": {
+      "n": 0,
+      "first": null,
+      "last": null
+    },
+    "training_complete_lag12_rows": 21,
+    "validation_complete_lag12_rows": 5,
+    "note": "Official total-economy domestic-concept national accounts; full status flags retained."
+  },
+  {
+    "code": "MLT",
+    "country": "Malta",
+    "primary_definition": "D11 gross wages and salaries per domestic employee hour / GDP deflator",
+    "employee_gross_hour_wage": {
+      "n": 26,
+      "first": 2000,
+      "last": 2025
+    },
+    "productivity_hour": {
+      "n": 26,
+      "first": 2000,
+      "last": 2025
+    },
+    "pwt_tfp_hc_proxy": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "pwt_productivity_hour": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "us_nonfarm_compensation_auxiliary": {
+      "n": 0,
+      "first": null,
+      "last": null
+    },
+    "training_complete_lag12_rows": 16,
+    "validation_complete_lag12_rows": 5,
+    "note": "Official total-economy domestic-concept national accounts; full status flags retained."
+  },
+  {
+    "code": "NLD",
+    "country": "Netherlands",
+    "primary_definition": "D11 gross wages and salaries per domestic employee hour / GDP deflator",
+    "employee_gross_hour_wage": {
+      "n": 31,
+      "first": 1995,
+      "last": 2025
+    },
+    "productivity_hour": {
+      "n": 31,
+      "first": 1995,
+      "last": 2025
+    },
+    "pwt_tfp_hc_proxy": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "pwt_productivity_hour": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "us_nonfarm_compensation_auxiliary": {
+      "n": 0,
+      "first": null,
+      "last": null
+    },
+    "training_complete_lag12_rows": 21,
+    "validation_complete_lag12_rows": 5,
+    "note": "Official total-economy domestic-concept national accounts; full status flags retained."
+  },
+  {
+    "code": "POL",
+    "country": "Poland",
+    "primary_definition": "D11 gross wages and salaries per domestic employee hour / GDP deflator",
+    "employee_gross_hour_wage": {
+      "n": 31,
+      "first": 1995,
+      "last": 2025
+    },
+    "productivity_hour": {
+      "n": 31,
+      "first": 1995,
+      "last": 2025
+    },
+    "pwt_tfp_hc_proxy": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "pwt_productivity_hour": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "us_nonfarm_compensation_auxiliary": {
+      "n": 0,
+      "first": null,
+      "last": null
+    },
+    "training_complete_lag12_rows": 21,
+    "validation_complete_lag12_rows": 5,
+    "note": "Official total-economy domestic-concept national accounts; full status flags retained."
+  },
+  {
+    "code": "PRT",
+    "country": "Portugal",
+    "primary_definition": "D11 gross wages and salaries per domestic employee hour / GDP deflator",
+    "employee_gross_hour_wage": {
+      "n": 31,
+      "first": 1995,
+      "last": 2025
+    },
+    "productivity_hour": {
+      "n": 31,
+      "first": 1995,
+      "last": 2025
+    },
+    "pwt_tfp_hc_proxy": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "pwt_productivity_hour": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "us_nonfarm_compensation_auxiliary": {
+      "n": 0,
+      "first": null,
+      "last": null
+    },
+    "training_complete_lag12_rows": 21,
+    "validation_complete_lag12_rows": 5,
+    "note": "Official total-economy domestic-concept national accounts; full status flags retained."
+  },
+  {
+    "code": "ROU",
+    "country": "Romania",
+    "primary_definition": "D11 gross wages and salaries per domestic employee hour / GDP deflator",
+    "employee_gross_hour_wage": {
+      "n": 31,
+      "first": 1995,
+      "last": 2025
+    },
+    "productivity_hour": {
+      "n": 31,
+      "first": 1995,
+      "last": 2025
+    },
+    "pwt_tfp_hc_proxy": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "pwt_productivity_hour": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "us_nonfarm_compensation_auxiliary": {
+      "n": 0,
+      "first": null,
+      "last": null
+    },
+    "training_complete_lag12_rows": 21,
+    "validation_complete_lag12_rows": 5,
+    "note": "Official total-economy domestic-concept national accounts; full status flags retained."
+  },
+  {
+    "code": "SVK",
+    "country": "Slovakia",
+    "primary_definition": "D11 gross wages and salaries per domestic employee hour / GDP deflator",
+    "employee_gross_hour_wage": {
+      "n": 31,
+      "first": 1995,
+      "last": 2025
+    },
+    "productivity_hour": {
+      "n": 31,
+      "first": 1995,
+      "last": 2025
+    },
+    "pwt_tfp_hc_proxy": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "pwt_productivity_hour": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "us_nonfarm_compensation_auxiliary": {
+      "n": 0,
+      "first": null,
+      "last": null
+    },
+    "training_complete_lag12_rows": 21,
+    "validation_complete_lag12_rows": 5,
+    "note": "Official total-economy domestic-concept national accounts; full status flags retained."
+  },
+  {
+    "code": "SVN",
+    "country": "Slovenia",
+    "primary_definition": "D11 gross wages and salaries per domestic employee hour / GDP deflator",
+    "employee_gross_hour_wage": {
+      "n": 31,
+      "first": 1995,
+      "last": 2025
+    },
+    "productivity_hour": {
+      "n": 31,
+      "first": 1995,
+      "last": 2025
+    },
+    "pwt_tfp_hc_proxy": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "pwt_productivity_hour": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "us_nonfarm_compensation_auxiliary": {
+      "n": 0,
+      "first": null,
+      "last": null
+    },
+    "training_complete_lag12_rows": 21,
+    "validation_complete_lag12_rows": 5,
+    "note": "Official total-economy domestic-concept national accounts; full status flags retained."
+  },
+  {
+    "code": "ESP",
+    "country": "Spain",
+    "primary_definition": "D11 gross wages and salaries per domestic employee hour / GDP deflator",
+    "employee_gross_hour_wage": {
+      "n": 31,
+      "first": 1995,
+      "last": 2025
+    },
+    "productivity_hour": {
+      "n": 31,
+      "first": 1995,
+      "last": 2025
+    },
+    "pwt_tfp_hc_proxy": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "pwt_productivity_hour": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "us_nonfarm_compensation_auxiliary": {
+      "n": 0,
+      "first": null,
+      "last": null
+    },
+    "training_complete_lag12_rows": 21,
+    "validation_complete_lag12_rows": 5,
+    "note": "Official total-economy domestic-concept national accounts; full status flags retained."
+  },
+  {
+    "code": "SWE",
+    "country": "Sweden",
+    "primary_definition": "D11 gross wages and salaries per domestic employee hour / GDP deflator",
+    "employee_gross_hour_wage": {
+      "n": 31,
+      "first": 1995,
+      "last": 2025
+    },
+    "productivity_hour": {
+      "n": 31,
+      "first": 1995,
+      "last": 2025
+    },
+    "pwt_tfp_hc_proxy": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "pwt_productivity_hour": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "us_nonfarm_compensation_auxiliary": {
+      "n": 0,
+      "first": null,
+      "last": null
+    },
+    "training_complete_lag12_rows": 21,
+    "validation_complete_lag12_rows": 5,
+    "note": "Official total-economy domestic-concept national accounts; full status flags retained."
+  },
+  {
+    "code": "EU27",
+    "country": "European Union (EU27)",
+    "primary_definition": "D11 gross wages and salaries per domestic employee hour / GDP deflator",
+    "employee_gross_hour_wage": {
+      "n": 31,
+      "first": 1995,
+      "last": 2025
+    },
+    "productivity_hour": {
+      "n": 31,
+      "first": 1995,
+      "last": 2025
+    },
+    "pwt_tfp_hc_proxy": {
+      "n": 0,
+      "first": null,
+      "last": null
+    },
+    "pwt_productivity_hour": {
+      "n": 0,
+      "first": null,
+      "last": null
+    },
+    "us_nonfarm_compensation_auxiliary": {
+      "n": 0,
+      "first": null,
+      "last": null
+    },
+    "training_complete_lag12_rows": 21,
+    "validation_complete_lag12_rows": 5,
+    "note": "Aggregate not pooled with members."
+  },
+  {
+    "code": "USA",
+    "country": "United States",
+    "primary_definition": null,
+    "employee_gross_hour_wage": {
+      "n": 0,
+      "first": null,
+      "last": null
+    },
+    "productivity_hour": {
+      "n": 0,
+      "first": null,
+      "last": null
+    },
+    "pwt_tfp_hc_proxy": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "pwt_productivity_hour": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "us_nonfarm_compensation_auxiliary": {
+      "n": 31,
+      "first": 1995,
+      "last": 2025
+    },
+    "training_complete_lag12_rows": 0,
+    "validation_complete_lag12_rows": 0,
+    "note": "Auxiliary compensation includes benefits and imputed proprietor compensation; not employee gross wages, nonfarm sector only."
+  },
+  {
+    "code": "CHN",
+    "country": "China",
+    "primary_definition": null,
+    "employee_gross_hour_wage": {
+      "n": 0,
+      "first": null,
+      "last": null
+    },
+    "productivity_hour": {
+      "n": 0,
+      "first": null,
+      "last": null
+    },
+    "pwt_tfp_hc_proxy": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "pwt_productivity_hour": {
+      "n": 29,
+      "first": 1995,
+      "last": 2023
+    },
+    "us_nonfarm_compensation_auxiliary": {
+      "n": 0,
+      "first": null,
+      "last": null
+    },
+    "training_complete_lag12_rows": 0,
+    "validation_complete_lag12_rows": 0,
+    "note": "PWT labour shares do not identify employee wages. NBS urban-unit annual wages exclude non-unit workers and lack matched employee-hours/total-economy scope here."
+  }
+]

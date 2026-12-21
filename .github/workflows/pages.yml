@@ -93,6 +93,36 @@ jobs:
         run: |
           node scripts/build_revision131_summary.mjs
           node scripts/build_audit.mjs
+      - name: Preserve 1.33 and apply the screened empirical mappings
+        run: |
+          python3 patches/engine-1.34.0/scripts/freeze_engine133.py restored/innovation_observatory
+          cp -a patches/engine-1.34.0/. restored/innovation_observatory/
+          python3 restored/innovation_observatory/scripts/unpack_empirical134.py
+          python3 restored/innovation_observatory/scripts/apply_release134.py restored/innovation_observatory
+      - name: Reproduce the final all-country empirical comparison and guards
+        working-directory: restored/innovation_observatory
+        run: |
+          python3 scripts/build_empirical134_observations.py
+          node research/empirical134/compare.mjs baseline,current > research/empirical134/ci_comparison.log
+          node tests/empirical-validation.mjs
+          node tests/empirical134.mjs
+          node scripts/build_empirical134_report.mjs
+          node scripts/build_empirical134_forecasts.mjs
+          node scripts/build_audit.mjs
+      - name: Verify the current wage, accounting, credit and saved-setting behaviour
+        working-directory: restored/innovation_observatory
+        run: |
+          node tests/wages.mjs
+          node tests/aggregate-productivity.mjs
+          node tests/configuration.mjs
+          node tests/full-reset.mjs
+          node tests/chart-intervals.mjs
+          node tests/credit-policy.mjs
+          node tests/retirement-pensions.mjs
+          node tests/inference.mjs
+          node --check dist/app.mjs
+          node --check dist/society.mjs
+          node --check dist/empirical-review-view.mjs
       - name: Verify startup and country wage controls without automatic simulations
         working-directory: restored/innovation_observatory
         run: |
@@ -108,6 +138,8 @@ jobs:
           touch dist/.nojekyll
           test -s dist/data/profiles.json
           test -s dist/data/revision131_validation.json
+          test -s dist/data/empirical134_validation.json
+          test -s dist/data/empirical134_review.json
           test -s dist/data/innovation_observatory_source.zip
       - name: Configure Pages
         uses: actions/configure-pages@v5

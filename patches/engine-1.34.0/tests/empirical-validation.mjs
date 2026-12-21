@@ -1,0 +1,13 @@
+import assert from'node:assert/strict';
+import{historicalOpeningReadiness,HISTORICAL_OPENING_KEYS,deteriorationGate}from'../dist/empirical-validation.mjs';
+const snapshot={year:2018,inputs:Object.fromEntries(HISTORICAL_OPENING_KEYS.map(key=>[key,{value:1,status:'proxy',referenceYear:2018,publishedAt:'2019-06-01',url:'https://example.test/dated-official-snapshot'}]))};
+assert(historicalOpeningReadiness(snapshot,'2019-12-31').ready);
+const future=structuredClone(snapshot);future.inputs.initialPublicDebt.publishedAt='2026-01-01';assert(!historicalOpeningReadiness(future,'2019-12-31').ready);
+const incomplete=structuredClone(snapshot);delete incomplete.inputs.householdWealth;assert(!historicalOpeningReadiness(incomplete,'2019-12-31').ready);
+const mismatched=structuredClone(snapshot);mismatched.inputs.initialInflation.referenceYear=2017;assert(!historicalOpeningReadiness(mismatched,'2019-12-31').ready);mismatched.inputs.initialInflation.carryForwardAssumption='Dated2017 observation carried to2018; sensitivity required.';assert(historicalOpeningReadiness(mismatched,'2019-12-31').ready);
+assert.equal(historicalOpeningReadiness(null,'2019-12-31').ready,false);
+assert.throws(()=>historicalOpeningReadiness(snapshot,'unknown'));
+assert.equal(deteriorationGate({n:20,RMSE:2},{n:20,RMSE:2.2}).passed,false);
+assert.equal(deteriorationGate({n:20,RMSE:2},{n:19,RMSE:1}).comparable,false);
+assert.equal(deteriorationGate({n:20,RMSE:2},{n:20,RMSE:1.9}).passed,true);
+console.log(JSON.stringify({status:'PASS',scope:'Dated historical inputs, missingness, future leakage, source-year carry-forward and fixed evaluation samples.'}));

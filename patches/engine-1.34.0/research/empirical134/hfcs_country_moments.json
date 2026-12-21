@@ -1,0 +1,2156 @@
+{
+  "source": {
+    "file": "research/source_snapshots/HFCS_Statistical_Tables_Wave_2023_October_2026.xlsx",
+    "bytes": 3780824,
+    "sha256": "b50223c0d9deae3f62178e7bae7a09a01b9708d49eaaf5aa81664fb96e7b5890",
+    "manifestHashVerified": true,
+    "manifestEntries": [
+      {
+        "path": "research/source_snapshots/HFCS_Statistical_Tables_Wave_2023_October_2026.xlsx",
+        "zipMember": "HFCS_Statistical_Tables_Wave_2023_October_2026.xlsx",
+        "url": "https://www.ecb.europa.eu/home/pdf/research/hfcn/HFCS_Statistical_Tables_Wave_2023_October_2026.zip",
+        "retrievedAt": "2026-11-07T13:19:04.752320+00:00",
+        "bytes": 3780824,
+        "sha256": "b50223c0d9deae3f62178e7bae7a09a01b9708d49eaaf5aa81664fb96e7b5890"
+      }
+    ]
+  },
+  "countries": [
+    {
+      "country": "euro area",
+      "isNationalObservation": false,
+      "wave": 2023,
+      "referencePeriod": {
+        "country": "euro area",
+        "note": "Pooled national surveys; not EU27."
+      },
+      "ownerHouseholdSharePct": 60.1,
+      "ownerHouseholdShareCell": "'B1 Percentage of households own'!D8",
+      "mortgagedOwnerHouseholdSharePct": 20.5,
+      "mortgagedOwnerHouseholdShareCell": "'X1 Context table on population '!E13",
+      "outrightOwnerHouseholdSharePct": 39.6,
+      "renterOtherHouseholdSharePct": 39.9,
+      "hasHMRMortgageDebtHouseholdSharePct": 20.5,
+      "hasAnyMortgageDebtHouseholdSharePct": 23.3,
+      "hasAnyDebtHouseholdSharePct": 41.5,
+      "incomeBins": [
+        "Bottom 20%",
+        "20-40%",
+        "40-60%",
+        "60-80%",
+        "80-90%",
+        "90-100%"
+      ],
+      "incomeBinPopulationFractions": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.1,
+        0.1
+      ],
+      "ownerHouseholdSharePctByGrossIncomeBin": [
+        46.3,
+        54.1,
+        58.1,
+        65.8,
+        73.8,
+        78.6
+      ],
+      "anyDebtHouseholdSharePctByGrossIncomeBin": [
+        24.3,
+        32.7,
+        41.2,
+        50.8,
+        57.4,
+        60.0
+      ],
+      "annualGrossHouseholdIncomeConditionalMeansByGrossIncomeBinThousandEUR": [
+        11.1,
+        24.3,
+        37.4,
+        57.4,
+        84.6,
+        181.9
+      ],
+      "annualGrossHouseholdIncomeMeanThousandEUR": 52.7,
+      "annualGrossHouseholdIncomeDecilesThousandEUR": [
+        12.0,
+        18.3,
+        24.3,
+        30.4,
+        37.0,
+        45.6,
+        56.6,
+        72.2,
+        100.9
+      ],
+      "annualGrossHouseholdIncomeMeanByHousingStatusThousandEUR": {
+        "ownerOutright": 52.3,
+        "ownerWithMortgage": 76.7,
+        "renterOther": 40.7
+      },
+      "netWealthGini": 0.685,
+      "derivedGrossHouseholdBetweenIncomeBinGiniLowerBound": 0.4396469918390587,
+      "definitionNotes": [
+        "Gross household income sums labor and non-labor income across household members, including pensions, transfers and capital income. It is not employee earnings or equivalised disposable income.",
+        "Any-debt incidence includes mortgage and non-mortgage debt. It cannot be substituted for mortgage incidence by income.",
+        "The between-bin Gini treats all households in each published income group as having that group mean; it omits within-bin inequality and is not an official published Gini.",
+        "Housing status refers to the household main residence. Housing structures, land and other-property loan coverage differ from the model stocks."
+      ],
+      "checks": {
+        "ownerIncomeBinWeightedSharePct": 60.1,
+        "anyDebtIncomeBinWeightedSharePct": 41.54,
+        "incomeMeanFromBinsThousandEUR": 52.690000000000005,
+        "tenureShareSumPct": 100.0,
+        "HMRMortgageShareEqualsTenureShare": true
+      }
+    },
+    {
+      "country": "BE",
+      "isNationalObservation": true,
+      "wave": 2023,
+      "referencePeriod": {
+        "country": "Belgium",
+        "fieldworkStart": "01/23",
+        "fieldworkEnd": "12/23",
+        "assetsAndLiabilities": "Time of interview",
+        "income": "2022"
+      },
+      "ownerHouseholdSharePct": 66.7,
+      "ownerHouseholdShareCell": "'B1 Percentage of households own'!E8",
+      "mortgagedOwnerHouseholdSharePct": 33.9,
+      "mortgagedOwnerHouseholdShareCell": "'X1 Context table on population '!F13",
+      "outrightOwnerHouseholdSharePct": 32.8,
+      "renterOtherHouseholdSharePct": 33.3,
+      "hasHMRMortgageDebtHouseholdSharePct": 33.9,
+      "hasAnyMortgageDebtHouseholdSharePct": 36.7,
+      "hasAnyDebtHouseholdSharePct": 48.8,
+      "incomeBins": [
+        "Bottom 20%",
+        "20-40%",
+        "40-60%",
+        "60-80%",
+        "80-90%",
+        "90-100%"
+      ],
+      "incomeBinPopulationFractions": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.1,
+        0.1
+      ],
+      "ownerHouseholdSharePctByGrossIncomeBin": [
+        40.7,
+        59.4,
+        62.2,
+        81.1,
+        85.4,
+        94.9
+      ],
+      "anyDebtHouseholdSharePctByGrossIncomeBin": [
+        24.4,
+        35.7,
+        46.0,
+        64.4,
+        72.8,
+        74.7
+      ],
+      "annualGrossHouseholdIncomeConditionalMeansByGrossIncomeBinThousandEUR": [
+        17.9,
+        34.8,
+        52.7,
+        77.3,
+        107.4,
+        181.2
+      ],
+      "annualGrossHouseholdIncomeMeanThousandEUR": 65.3,
+      "annualGrossHouseholdIncomeDecilesThousandEUR": [
+        19.5,
+        26.7,
+        35.5,
+        42.8,
+        52.5,
+        64.3,
+        75.8,
+        94.9,
+        124.3
+      ],
+      "annualGrossHouseholdIncomeMeanByHousingStatusThousandEUR": {
+        "ownerOutright": 66.6,
+        "ownerWithMortgage": 86.6,
+        "renterOther": 42.4
+      },
+      "netWealthGini": 0.604,
+      "derivedGrossHouseholdBetweenIncomeBinGiniLowerBound": 0.37250764525993896,
+      "definitionNotes": [
+        "Gross household income sums labor and non-labor income across household members, including pensions, transfers and capital income. It is not employee earnings or equivalised disposable income.",
+        "Any-debt incidence includes mortgage and non-mortgage debt. It cannot be substituted for mortgage incidence by income.",
+        "The between-bin Gini treats all households in each published income group as having that group mean; it omits within-bin inequality and is not an official published Gini.",
+        "Housing status refers to the household main residence. Housing structures, land and other-property loan coverage differ from the model stocks."
+      ],
+      "checks": {
+        "ownerIncomeBinWeightedSharePct": 66.71000000000001,
+        "anyDebtIncomeBinWeightedSharePct": 48.85000000000001,
+        "incomeMeanFromBinsThousandEUR": 65.4,
+        "tenureShareSumPct": 100.0,
+        "HMRMortgageShareEqualsTenureShare": true
+      }
+    },
+    {
+      "country": "CZ",
+      "isNationalObservation": true,
+      "wave": 2023,
+      "referencePeriod": {
+        "country": "Czech Republic",
+        "fieldworkStart": "02/22",
+        "fieldworkEnd": "02/24",
+        "assetsAndLiabilities": "Time of interview",
+        "income": "Last calendar year"
+      },
+      "ownerHouseholdSharePct": 73.3,
+      "ownerHouseholdShareCell": "'B1 Percentage of households own'!F8",
+      "mortgagedOwnerHouseholdSharePct": 11.3,
+      "mortgagedOwnerHouseholdShareCell": "'X1 Context table on population '!G13",
+      "outrightOwnerHouseholdSharePct": 62.0,
+      "renterOtherHouseholdSharePct": 26.7,
+      "hasHMRMortgageDebtHouseholdSharePct": 11.3,
+      "hasAnyMortgageDebtHouseholdSharePct": 12.8,
+      "hasAnyDebtHouseholdSharePct": 22.0,
+      "incomeBins": [
+        "Bottom 20%",
+        "20-40%",
+        "40-60%",
+        "60-80%",
+        "80-90%",
+        "90-100%"
+      ],
+      "incomeBinPopulationFractions": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.1,
+        0.1
+      ],
+      "ownerHouseholdSharePctByGrossIncomeBin": [
+        58.3,
+        64.7,
+        74.3,
+        81.4,
+        84.8,
+        90.8
+      ],
+      "anyDebtHouseholdSharePctByGrossIncomeBin": [
+        8.5,
+        14.5,
+        20.3,
+        30.5,
+        35.1,
+        37.6
+      ],
+      "annualGrossHouseholdIncomeConditionalMeansByGrossIncomeBinThousandEUR": [
+        8.6,
+        15.3,
+        22.4,
+        32.2,
+        42.6,
+        64.6
+      ],
+      "annualGrossHouseholdIncomeMeanThousandEUR": 26.4,
+      "annualGrossHouseholdIncomeDecilesThousandEUR": [
+        8.8,
+        11.7,
+        15.5,
+        18.7,
+        22.4,
+        26.7,
+        31.9,
+        38.3,
+        48.5
+      ],
+      "annualGrossHouseholdIncomeMeanByHousingStatusThousandEUR": {
+        "ownerOutright": 27.2,
+        "ownerWithMortgage": 37.3,
+        "renterOther": 20.0
+      },
+      "netWealthGini": 0.529,
+      "derivedGrossHouseholdBetweenIncomeBinGiniLowerBound": 0.3320211960635883,
+      "definitionNotes": [
+        "Gross household income sums labor and non-labor income across household members, including pensions, transfers and capital income. It is not employee earnings or equivalised disposable income.",
+        "Any-debt incidence includes mortgage and non-mortgage debt. It cannot be substituted for mortgage incidence by income.",
+        "The between-bin Gini treats all households in each published income group as having that group mean; it omits within-bin inequality and is not an official published Gini.",
+        "Housing status refers to the household main residence. Housing structures, land and other-property loan coverage differ from the model stocks."
+      ],
+      "checks": {
+        "ownerIncomeBinWeightedSharePct": 73.3,
+        "anyDebtIncomeBinWeightedSharePct": 22.03,
+        "incomeMeanFromBinsThousandEUR": 26.42,
+        "tenureShareSumPct": 100.0,
+        "HMRMortgageShareEqualsTenureShare": true
+      }
+    },
+    {
+      "country": "DE",
+      "isNationalObservation": true,
+      "wave": 2023,
+      "referencePeriod": {
+        "country": "Germany",
+        "fieldworkStart": "05/23",
+        "fieldworkEnd": "02/24",
+        "assetsAndLiabilities": "Time of interview",
+        "income": "Last calendar year"
+      },
+      "ownerHouseholdSharePct": 41.8,
+      "ownerHouseholdShareCell": "'B1 Percentage of households own'!G8",
+      "mortgagedOwnerHouseholdSharePct": 14.8,
+      "mortgagedOwnerHouseholdShareCell": "'X1 Context table on population '!H13",
+      "outrightOwnerHouseholdSharePct": 27.0,
+      "renterOtherHouseholdSharePct": 58.2,
+      "hasHMRMortgageDebtHouseholdSharePct": 14.8,
+      "hasAnyMortgageDebtHouseholdSharePct": 17.8,
+      "hasAnyDebtHouseholdSharePct": 39.3,
+      "incomeBins": [
+        "Bottom 20%",
+        "20-40%",
+        "40-60%",
+        "60-80%",
+        "80-90%",
+        "90-100%"
+      ],
+      "incomeBinPopulationFractions": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.1,
+        0.1
+      ],
+      "ownerHouseholdSharePctByGrossIncomeBin": [
+        21.6,
+        30.1,
+        37.0,
+        52.9,
+        61.5,
+        73.6
+      ],
+      "anyDebtHouseholdSharePctByGrossIncomeBin": [
+        24.5,
+        30.7,
+        40.4,
+        45.3,
+        56.8,
+        54.5
+      ],
+      "annualGrossHouseholdIncomeConditionalMeansByGrossIncomeBinThousandEUR": [
+        15.9,
+        33.3,
+        51.1,
+        76.3,
+        110.1,
+        258.5
+      ],
+      "annualGrossHouseholdIncomeMeanThousandEUR": 72.0,
+      "annualGrossHouseholdIncomeDecilesThousandEUR": [
+        17.0,
+        26.4,
+        33.1,
+        40.9,
+        50.4,
+        62.7,
+        75.0,
+        93.8,
+        133.2
+      ],
+      "annualGrossHouseholdIncomeMeanByHousingStatusThousandEUR": {
+        "ownerOutright": 81.9,
+        "ownerWithMortgage": 125.6,
+        "renterOther": 53.8
+      },
+      "netWealthGini": 0.725,
+      "derivedGrossHouseholdBetweenIncomeBinGiniLowerBound": 0.44150734275422565,
+      "definitionNotes": [
+        "Gross household income sums labor and non-labor income across household members, including pensions, transfers and capital income. It is not employee earnings or equivalised disposable income.",
+        "Any-debt incidence includes mortgage and non-mortgage debt. It cannot be substituted for mortgage incidence by income.",
+        "The between-bin Gini treats all households in each published income group as having that group mean; it omits within-bin inequality and is not an official published Gini.",
+        "Housing status refers to the household main residence. Housing structures, land and other-property loan coverage differ from the model stocks."
+      ],
+      "checks": {
+        "ownerIncomeBinWeightedSharePct": 41.83,
+        "anyDebtIncomeBinWeightedSharePct": 39.31,
+        "incomeMeanFromBinsThousandEUR": 72.18,
+        "tenureShareSumPct": 100.0,
+        "HMRMortgageShareEqualsTenureShare": true
+      }
+    },
+    {
+      "country": "EE",
+      "isNationalObservation": true,
+      "wave": 2023,
+      "referencePeriod": {
+        "country": "Estonia",
+        "fieldworkStart": "02/24",
+        "fieldworkEnd": "07/24",
+        "assetsAndLiabilities": "Time of interview*",
+        "income": "2023"
+      },
+      "ownerHouseholdSharePct": 78.2,
+      "ownerHouseholdShareCell": "'B1 Percentage of households own'!H8",
+      "mortgagedOwnerHouseholdSharePct": 24.1,
+      "mortgagedOwnerHouseholdShareCell": "'X1 Context table on population '!I13",
+      "outrightOwnerHouseholdSharePct": 54.1,
+      "renterOtherHouseholdSharePct": 21.8,
+      "hasHMRMortgageDebtHouseholdSharePct": 24.1,
+      "hasAnyMortgageDebtHouseholdSharePct": 27.5,
+      "hasAnyDebtHouseholdSharePct": 52.1,
+      "incomeBins": [
+        "Bottom 20%",
+        "20-40%",
+        "40-60%",
+        "60-80%",
+        "80-90%",
+        "90-100%"
+      ],
+      "incomeBinPopulationFractions": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.1,
+        0.1
+      ],
+      "ownerHouseholdSharePctByGrossIncomeBin": [
+        64.2,
+        74.5,
+        76.3,
+        82.4,
+        91.1,
+        96.5
+      ],
+      "anyDebtHouseholdSharePctByGrossIncomeBin": [
+        20.8,
+        37.6,
+        54.4,
+        69.4,
+        76.9,
+        80.3
+      ],
+      "annualGrossHouseholdIncomeConditionalMeansByGrossIncomeBinThousandEUR": [
+        7.1,
+        14.2,
+        25.0,
+        40.2,
+        59.1,
+        103.4
+      ],
+      "annualGrossHouseholdIncomeMeanThousandEUR": 33.5,
+      "annualGrossHouseholdIncomeDecilesThousandEUR": [
+        7.9,
+        9.4,
+        14.2,
+        19.1,
+        24.8,
+        31.5,
+        39.2,
+        51.2,
+        68.9
+      ],
+      "annualGrossHouseholdIncomeMeanByHousingStatusThousandEUR": {
+        "ownerOutright": 30.5,
+        "ownerWithMortgage": 51.5,
+        "renterOther": 21.1
+      },
+      "netWealthGini": 0.655,
+      "derivedGrossHouseholdBetweenIncomeBinGiniLowerBound": 0.4288226527570791,
+      "definitionNotes": [
+        "Gross household income sums labor and non-labor income across household members, including pensions, transfers and capital income. It is not employee earnings or equivalised disposable income.",
+        "Any-debt incidence includes mortgage and non-mortgage debt. It cannot be substituted for mortgage incidence by income.",
+        "The between-bin Gini treats all households in each published income group as having that group mean; it omits within-bin inequality and is not an official published Gini.",
+        "Housing status refers to the household main residence. Housing structures, land and other-property loan coverage differ from the model stocks."
+      ],
+      "checks": {
+        "ownerIncomeBinWeightedSharePct": 78.24000000000001,
+        "anyDebtIncomeBinWeightedSharePct": 52.160000000000004,
+        "incomeMeanFromBinsThousandEUR": 33.550000000000004,
+        "tenureShareSumPct": 100.0,
+        "HMRMortgageShareEqualsTenureShare": true
+      }
+    },
+    {
+      "country": "IE",
+      "isNationalObservation": true,
+      "wave": 2023,
+      "referencePeriod": {
+        "country": "Ireland",
+        "fieldworkStart": "07/23",
+        "fieldworkEnd": "01/24",
+        "assetsAndLiabilities": "Time of interview",
+        "income": "Last 12 months"
+      },
+      "ownerHouseholdSharePct": 67.9,
+      "ownerHouseholdShareCell": "'B1 Percentage of households own'!I8",
+      "mortgagedOwnerHouseholdSharePct": 30.3,
+      "mortgagedOwnerHouseholdShareCell": "'X1 Context table on population '!J13",
+      "outrightOwnerHouseholdSharePct": 37.7,
+      "renterOtherHouseholdSharePct": 32.1,
+      "hasHMRMortgageDebtHouseholdSharePct": 30.3,
+      "hasAnyMortgageDebtHouseholdSharePct": 33.6,
+      "hasAnyDebtHouseholdSharePct": 65.6,
+      "incomeBins": [
+        "Bottom 20%",
+        "20-40%",
+        "40-60%",
+        "60-80%",
+        "80-90%",
+        "90-100%"
+      ],
+      "incomeBinPopulationFractions": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.1,
+        0.1
+      ],
+      "ownerHouseholdSharePctByGrossIncomeBin": [
+        57.9,
+        56.1,
+        61.9,
+        75.7,
+        84.4,
+        91.9
+      ],
+      "anyDebtHouseholdSharePctByGrossIncomeBin": [
+        37.9,
+        59.0,
+        70.7,
+        77.6,
+        82.1,
+        83.9
+      ],
+      "annualGrossHouseholdIncomeConditionalMeansByGrossIncomeBinThousandEUR": [
+        21.3,
+        44.6,
+        69.1,
+        102.4,
+        140.7,
+        252.6
+      ],
+      "annualGrossHouseholdIncomeMeanThousandEUR": 86.7,
+      "annualGrossHouseholdIncomeDecilesThousandEUR": [
+        21.3,
+        32.7,
+        44.7,
+        56.0,
+        68.5,
+        83.9,
+        101.9,
+        123.2,
+        164.2
+      ],
+      "annualGrossHouseholdIncomeMeanByHousingStatusThousandEUR": {
+        "ownerOutright": 79.5,
+        "ownerWithMortgage": 121.3,
+        "renterOther": 62.5
+      },
+      "netWealthGini": 0.66,
+      "derivedGrossHouseholdBetweenIncomeBinGiniLowerBound": 0.38934454555926745,
+      "definitionNotes": [
+        "Gross household income sums labor and non-labor income across household members, including pensions, transfers and capital income. It is not employee earnings or equivalised disposable income.",
+        "Any-debt incidence includes mortgage and non-mortgage debt. It cannot be substituted for mortgage incidence by income.",
+        "The between-bin Gini treats all households in each published income group as having that group mean; it omits within-bin inequality and is not an official published Gini.",
+        "Housing status refers to the household main residence. Housing structures, land and other-property loan coverage differ from the model stocks."
+      ],
+      "checks": {
+        "ownerIncomeBinWeightedSharePct": 67.95,
+        "anyDebtIncomeBinWeightedSharePct": 65.64,
+        "incomeMeanFromBinsThousandEUR": 86.81,
+        "tenureShareSumPct": 100.10000000000001,
+        "HMRMortgageShareEqualsTenureShare": true
+      }
+    },
+    {
+      "country": "GR",
+      "isNationalObservation": true,
+      "wave": 2023,
+      "referencePeriod": {
+        "country": "Greece",
+        "fieldworkStart": "02/25",
+        "fieldworkEnd": "07/25",
+        "assetsAndLiabilities": "Time of interview",
+        "income": "Last 12 months"
+      },
+      "ownerHouseholdSharePct": 68.2,
+      "ownerHouseholdShareCell": "'B1 Percentage of households own'!J8",
+      "mortgagedOwnerHouseholdSharePct": 8.0,
+      "mortgagedOwnerHouseholdShareCell": "'X1 Context table on population '!K13",
+      "outrightOwnerHouseholdSharePct": 60.2,
+      "renterOtherHouseholdSharePct": 31.8,
+      "hasHMRMortgageDebtHouseholdSharePct": 8.0,
+      "hasAnyMortgageDebtHouseholdSharePct": 9.4,
+      "hasAnyDebtHouseholdSharePct": 19.3,
+      "incomeBins": [
+        "Bottom 20%",
+        "20-40%",
+        "40-60%",
+        "60-80%",
+        "80-90%",
+        "90-100%"
+      ],
+      "incomeBinPopulationFractions": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.1,
+        0.1
+      ],
+      "ownerHouseholdSharePctByGrossIncomeBin": [
+        69.9,
+        62.3,
+        68.0,
+        67.5,
+        69.2,
+        77.7
+      ],
+      "anyDebtHouseholdSharePctByGrossIncomeBin": [
+        9.1,
+        13.1,
+        19.3,
+        21.3,
+        33.5,
+        34.5
+      ],
+      "annualGrossHouseholdIncomeConditionalMeansByGrossIncomeBinThousandEUR": [
+        8.9,
+        16.9,
+        24.2,
+        34.7,
+        46.1,
+        76.5
+      ],
+      "annualGrossHouseholdIncomeMeanThousandEUR": 29.2,
+      "annualGrossHouseholdIncomeDecilesThousandEUR": [
+        9.9,
+        13.6,
+        17.0,
+        20.1,
+        24.0,
+        28.9,
+        34.5,
+        41.4,
+        52.4
+      ],
+      "annualGrossHouseholdIncomeMeanByHousingStatusThousandEUR": {
+        "ownerOutright": 29.3,
+        "ownerWithMortgage": 36.9,
+        "renterOther": 27.1
+      },
+      "netWealthGini": 0.586,
+      "derivedGrossHouseholdBetweenIncomeBinGiniLowerBound": 0.34630136986301385,
+      "definitionNotes": [
+        "Gross household income sums labor and non-labor income across household members, including pensions, transfers and capital income. It is not employee earnings or equivalised disposable income.",
+        "Any-debt incidence includes mortgage and non-mortgage debt. It cannot be substituted for mortgage incidence by income.",
+        "The between-bin Gini treats all households in each published income group as having that group mean; it omits within-bin inequality and is not an official published Gini.",
+        "Housing status refers to the household main residence. Housing structures, land and other-property loan coverage differ from the model stocks."
+      ],
+      "checks": {
+        "ownerIncomeBinWeightedSharePct": 68.23,
+        "anyDebtIncomeBinWeightedSharePct": 19.360000000000003,
+        "incomeMeanFromBinsThousandEUR": 29.200000000000003,
+        "tenureShareSumPct": 100.0,
+        "HMRMortgageShareEqualsTenureShare": true
+      }
+    },
+    {
+      "country": "ES",
+      "isNationalObservation": true,
+      "wave": 2023,
+      "referencePeriod": {
+        "country": "Spain",
+        "fieldworkStart": "10/22",
+        "fieldworkEnd": "06/23",
+        "assetsAndLiabilities": "Time of interview",
+        "income": "2021"
+      },
+      "ownerHouseholdSharePct": 72.1,
+      "ownerHouseholdShareCell": "'B1 Percentage of households own'!K8",
+      "mortgagedOwnerHouseholdSharePct": 27.7,
+      "mortgagedOwnerHouseholdShareCell": "'X1 Context table on population '!L13",
+      "outrightOwnerHouseholdSharePct": 44.4,
+      "renterOtherHouseholdSharePct": 27.9,
+      "hasHMRMortgageDebtHouseholdSharePct": 27.7,
+      "hasAnyMortgageDebtHouseholdSharePct": 32.7,
+      "hasAnyDebtHouseholdSharePct": 56.7,
+      "incomeBins": [
+        "Bottom 20%",
+        "20-40%",
+        "40-60%",
+        "60-80%",
+        "80-90%",
+        "90-100%"
+      ],
+      "incomeBinPopulationFractions": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.1,
+        0.1
+      ],
+      "ownerHouseholdSharePctByGrossIncomeBin": [
+        55.5,
+        61.5,
+        75.8,
+        78.7,
+        89.6,
+        88.8
+      ],
+      "anyDebtHouseholdSharePctByGrossIncomeBin": [
+        41.5,
+        50.0,
+        57.9,
+        65.9,
+        68.7,
+        67.5
+      ],
+      "annualGrossHouseholdIncomeConditionalMeansByGrossIncomeBinThousandEUR": [
+        9.3,
+        18.9,
+        29.3,
+        43.5,
+        63.2,
+        113.5
+      ],
+      "annualGrossHouseholdIncomeMeanThousandEUR": 37.9,
+      "annualGrossHouseholdIncomeDecilesThousandEUR": [
+        10.0,
+        14.1,
+        19.0,
+        23.9,
+        29.2,
+        35.5,
+        42.9,
+        54.4,
+        74.2
+      ],
+      "annualGrossHouseholdIncomeMeanByHousingStatusThousandEUR": {
+        "ownerOutright": 38.8,
+        "ownerWithMortgage": 48.1,
+        "renterOther": 26.3
+      },
+      "netWealthGini": 0.674,
+      "derivedGrossHouseholdBetweenIncomeBinGiniLowerBound": 0.3992342223395829,
+      "definitionNotes": [
+        "Gross household income sums labor and non-labor income across household members, including pensions, transfers and capital income. It is not employee earnings or equivalised disposable income.",
+        "Any-debt incidence includes mortgage and non-mortgage debt. It cannot be substituted for mortgage incidence by income.",
+        "The between-bin Gini treats all households in each published income group as having that group mean; it omits within-bin inequality and is not an official published Gini.",
+        "Housing status refers to the household main residence. Housing structures, land and other-property loan coverage differ from the model stocks."
+      ],
+      "checks": {
+        "ownerIncomeBinWeightedSharePct": 72.14,
+        "anyDebtIncomeBinWeightedSharePct": 56.68000000000001,
+        "incomeMeanFromBinsThousandEUR": 37.870000000000005,
+        "tenureShareSumPct": 100.0,
+        "HMRMortgageShareEqualsTenureShare": true
+      }
+    },
+    {
+      "country": "FR",
+      "isNationalObservation": true,
+      "wave": 2023,
+      "referencePeriod": {
+        "country": "France",
+        "fieldworkStart": "06/23",
+        "fieldworkEnd": "01/24",
+        "assetsAndLiabilities": "Time of interview",
+        "income": "2023**"
+      },
+      "ownerHouseholdSharePct": 57.2,
+      "ownerHouseholdShareCell": "'B1 Percentage of households own'!L8",
+      "mortgagedOwnerHouseholdSharePct": 22.9,
+      "mortgagedOwnerHouseholdShareCell": "'X1 Context table on population '!M13",
+      "outrightOwnerHouseholdSharePct": 34.3,
+      "renterOtherHouseholdSharePct": 42.8,
+      "hasHMRMortgageDebtHouseholdSharePct": 22.9,
+      "hasAnyMortgageDebtHouseholdSharePct": 27.2,
+      "hasAnyDebtHouseholdSharePct": 45.9,
+      "incomeBins": [
+        "Bottom 20%",
+        "20-40%",
+        "40-60%",
+        "60-80%",
+        "80-90%",
+        "90-100%"
+      ],
+      "incomeBinPopulationFractions": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.1,
+        0.1
+      ],
+      "ownerHouseholdSharePctByGrossIncomeBin": [
+        28.2,
+        43.5,
+        55.9,
+        71.7,
+        84.5,
+        88.9
+      ],
+      "anyDebtHouseholdSharePctByGrossIncomeBin": [
+        22.5,
+        35.8,
+        45.3,
+        59.3,
+        68.1,
+        65.4
+      ],
+      "annualGrossHouseholdIncomeConditionalMeansByGrossIncomeBinThousandEUR": [
+        12.5,
+        24.9,
+        36.4,
+        52.3,
+        73.3,
+        158.8
+      ],
+      "annualGrossHouseholdIncomeMeanThousandEUR": 48.4,
+      "annualGrossHouseholdIncomeDecilesThousandEUR": [
+        14.3,
+        19.8,
+        24.9,
+        30.0,
+        36.2,
+        43.3,
+        51.7,
+        63.2,
+        86.2
+      ],
+      "annualGrossHouseholdIncomeMeanByHousingStatusThousandEUR": {
+        "ownerOutright": 56.8,
+        "ownerWithMortgage": 67.8,
+        "renterOther": 31.2
+      },
+      "netWealthGini": 0.679,
+      "derivedGrossHouseholdBetweenIncomeBinGiniLowerBound": 0.4050175511046873,
+      "definitionNotes": [
+        "Gross household income sums labor and non-labor income across household members, including pensions, transfers and capital income. It is not employee earnings or equivalised disposable income.",
+        "Any-debt incidence includes mortgage and non-mortgage debt. It cannot be substituted for mortgage incidence by income.",
+        "The between-bin Gini treats all households in each published income group as having that group mean; it omits within-bin inequality and is not an official published Gini.",
+        "Housing status refers to the household main residence. Housing structures, land and other-property loan coverage differ from the model stocks."
+      ],
+      "checks": {
+        "ownerIncomeBinWeightedSharePct": 57.2,
+        "anyDebtIncomeBinWeightedSharePct": 45.93,
+        "incomeMeanFromBinsThousandEUR": 48.43000000000001,
+        "tenureShareSumPct": 100.0,
+        "HMRMortgageShareEqualsTenureShare": true
+      }
+    },
+    {
+      "country": "HR",
+      "isNationalObservation": true,
+      "wave": 2023,
+      "referencePeriod": {
+        "country": "Croatia",
+        "fieldworkStart": "09/23",
+        "fieldworkEnd": "03/24",
+        "assetsAndLiabilities": "Time of interview",
+        "income": "Last 12 months"
+      },
+      "ownerHouseholdSharePct": 86.9,
+      "ownerHouseholdShareCell": "'B1 Percentage of households own'!M8",
+      "mortgagedOwnerHouseholdSharePct": 8.1,
+      "mortgagedOwnerHouseholdShareCell": "'X1 Context table on population '!N13",
+      "outrightOwnerHouseholdSharePct": 78.8,
+      "renterOtherHouseholdSharePct": 13.1,
+      "hasHMRMortgageDebtHouseholdSharePct": 8.1,
+      "hasAnyMortgageDebtHouseholdSharePct": 9.2,
+      "hasAnyDebtHouseholdSharePct": 30.3,
+      "incomeBins": [
+        "Bottom 20%",
+        "20-40%",
+        "40-60%",
+        "60-80%",
+        "80-90%",
+        "90-100%"
+      ],
+      "incomeBinPopulationFractions": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.1,
+        0.1
+      ],
+      "ownerHouseholdSharePctByGrossIncomeBin": [
+        85.4,
+        84.9,
+        87.0,
+        86.0,
+        90.7,
+        92.3
+      ],
+      "anyDebtHouseholdSharePctByGrossIncomeBin": [
+        9.5,
+        19.6,
+        36.4,
+        42.7,
+        42.8,
+        44.5
+      ],
+      "annualGrossHouseholdIncomeConditionalMeansByGrossIncomeBinThousandEUR": [
+        4.9,
+        12.5,
+        22.1,
+        34.4,
+        48.1,
+        70.7
+      ],
+      "annualGrossHouseholdIncomeMeanThousandEUR": 26.6,
+      "annualGrossHouseholdIncomeDecilesThousandEUR": [
+        5.0,
+        8.4,
+        12.1,
+        16.8,
+        21.9,
+        27.8,
+        34.2,
+        42.0,
+        54.1
+      ],
+      "annualGrossHouseholdIncomeMeanByHousingStatusThousandEUR": {
+        "ownerOutright": 25.7,
+        "ownerWithMortgage": 40.6,
+        "renterOther": 23.1
+      },
+      "netWealthGini": 0.539,
+      "derivedGrossHouseholdBetweenIncomeBinGiniLowerBound": 0.4012753188297076,
+      "definitionNotes": [
+        "Gross household income sums labor and non-labor income across household members, including pensions, transfers and capital income. It is not employee earnings or equivalised disposable income.",
+        "Any-debt incidence includes mortgage and non-mortgage debt. It cannot be substituted for mortgage incidence by income.",
+        "The between-bin Gini treats all households in each published income group as having that group mean; it omits within-bin inequality and is not an official published Gini.",
+        "Housing status refers to the household main residence. Housing structures, land and other-property loan coverage differ from the model stocks."
+      ],
+      "checks": {
+        "ownerIncomeBinWeightedSharePct": 86.96000000000001,
+        "anyDebtIncomeBinWeightedSharePct": 30.37,
+        "incomeMeanFromBinsThousandEUR": 26.66,
+        "tenureShareSumPct": 100.0,
+        "HMRMortgageShareEqualsTenureShare": true
+      }
+    },
+    {
+      "country": "IT",
+      "isNationalObservation": true,
+      "wave": 2023,
+      "referencePeriod": {
+        "country": "Italy",
+        "fieldworkStart": "01/23",
+        "fieldworkEnd": "12/23",
+        "assetsAndLiabilities": "31-Dec-22**",
+        "income": "2022"
+      },
+      "ownerHouseholdSharePct": 74.5,
+      "ownerHouseholdShareCell": "'B1 Percentage of households own'!N8",
+      "mortgagedOwnerHouseholdSharePct": 11.7,
+      "mortgagedOwnerHouseholdShareCell": "'X1 Context table on population '!O13",
+      "outrightOwnerHouseholdSharePct": 62.8,
+      "renterOtherHouseholdSharePct": 25.5,
+      "hasHMRMortgageDebtHouseholdSharePct": 11.7,
+      "hasAnyMortgageDebtHouseholdSharePct": 12.4,
+      "hasAnyDebtHouseholdSharePct": 26.1,
+      "incomeBins": [
+        "Bottom 20%",
+        "20-40%",
+        "40-60%",
+        "60-80%",
+        "80-90%",
+        "90-100%"
+      ],
+      "incomeBinPopulationFractions": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.1,
+        0.1
+      ],
+      "ownerHouseholdSharePctByGrossIncomeBin": [
+        55.7,
+        66.7,
+        77.9,
+        81.0,
+        92.1,
+        90.9
+      ],
+      "anyDebtHouseholdSharePctByGrossIncomeBin": [
+        9.3,
+        18.5,
+        27.7,
+        36.5,
+        37.3,
+        40.1
+      ],
+      "annualGrossHouseholdIncomeConditionalMeansByGrossIncomeBinThousandEUR": [
+        9.4,
+        20.0,
+        29.9,
+        44.8,
+        65.6,
+        141.5
+      ],
+      "annualGrossHouseholdIncomeMeanThousandEUR": 41.5,
+      "annualGrossHouseholdIncomeDecilesThousandEUR": [
+        10.2,
+        15.6,
+        20.0,
+        24.4,
+        29.7,
+        35.8,
+        44.0,
+        56.0,
+        78.0
+      ],
+      "annualGrossHouseholdIncomeMeanByHousingStatusThousandEUR": {
+        "ownerOutright": 44.3,
+        "ownerWithMortgage": 57.5,
+        "renterOther": 27.2
+      },
+      "netWealthGini": 0.646,
+      "derivedGrossHouseholdBetweenIncomeBinGiniLowerBound": 0.4287743799662895,
+      "definitionNotes": [
+        "Gross household income sums labor and non-labor income across household members, including pensions, transfers and capital income. It is not employee earnings or equivalised disposable income.",
+        "Any-debt incidence includes mortgage and non-mortgage debt. It cannot be substituted for mortgage incidence by income.",
+        "The between-bin Gini treats all households in each published income group as having that group mean; it omits within-bin inequality and is not an official published Gini.",
+        "Housing status refers to the household main residence. Housing structures, land and other-property loan coverage differ from the model stocks."
+      ],
+      "checks": {
+        "ownerIncomeBinWeightedSharePct": 74.56,
+        "anyDebtIncomeBinWeightedSharePct": 26.14,
+        "incomeMeanFromBinsThousandEUR": 41.53,
+        "tenureShareSumPct": 100.0,
+        "HMRMortgageShareEqualsTenureShare": true
+      }
+    },
+    {
+      "country": "CY",
+      "isNationalObservation": true,
+      "wave": 2023,
+      "referencePeriod": {
+        "country": "Cyprus",
+        "fieldworkStart": "04/23",
+        "fieldworkEnd": "12/23",
+        "assetsAndLiabilities": "Time of interview",
+        "income": "2022"
+      },
+      "ownerHouseholdSharePct": 73.5,
+      "ownerHouseholdShareCell": "'B1 Percentage of households own'!O8",
+      "mortgagedOwnerHouseholdSharePct": 25.3,
+      "mortgagedOwnerHouseholdShareCell": "'X1 Context table on population '!P13",
+      "outrightOwnerHouseholdSharePct": 48.2,
+      "renterOtherHouseholdSharePct": 26.5,
+      "hasHMRMortgageDebtHouseholdSharePct": 25.3,
+      "hasAnyMortgageDebtHouseholdSharePct": 30.0,
+      "hasAnyDebtHouseholdSharePct": 44.0,
+      "incomeBins": [
+        "Bottom 20%",
+        "20-40%",
+        "40-60%",
+        "60-80%",
+        "80-90%",
+        "90-100%"
+      ],
+      "incomeBinPopulationFractions": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.1,
+        0.1
+      ],
+      "ownerHouseholdSharePctByGrossIncomeBin": [
+        56.6,
+        60.8,
+        77.4,
+        85.1,
+        88.2,
+        87.6
+      ],
+      "anyDebtHouseholdSharePctByGrossIncomeBin": [
+        23.9,
+        27.5,
+        51.3,
+        57.5,
+        56.3,
+        64.3
+      ],
+      "annualGrossHouseholdIncomeConditionalMeansByGrossIncomeBinThousandEUR": [
+        10.0,
+        19.7,
+        31.0,
+        46.7,
+        66.1,
+        111.5
+      ],
+      "annualGrossHouseholdIncomeMeanThousandEUR": 39.1,
+      "annualGrossHouseholdIncomeDecilesThousandEUR": [
+        10.2,
+        15.0,
+        19.6,
+        24.7,
+        30.9,
+        37.7,
+        47.1,
+        57.4,
+        78.4
+      ],
+      "annualGrossHouseholdIncomeMeanByHousingStatusThousandEUR": {
+        "ownerOutright": 40.9,
+        "ownerWithMortgage": 48.1,
+        "renterOther": 27.3
+      },
+      "netWealthGini": 0.61,
+      "derivedGrossHouseholdBetweenIncomeBinGiniLowerBound": 0.3879204892966362,
+      "definitionNotes": [
+        "Gross household income sums labor and non-labor income across household members, including pensions, transfers and capital income. It is not employee earnings or equivalised disposable income.",
+        "Any-debt incidence includes mortgage and non-mortgage debt. It cannot be substituted for mortgage incidence by income.",
+        "The between-bin Gini treats all households in each published income group as having that group mean; it omits within-bin inequality and is not an official published Gini.",
+        "Housing status refers to the household main residence. Housing structures, land and other-property loan coverage differ from the model stocks."
+      ],
+      "checks": {
+        "ownerIncomeBinWeightedSharePct": 73.56,
+        "anyDebtIncomeBinWeightedSharePct": 44.1,
+        "incomeMeanFromBinsThousandEUR": 39.24,
+        "tenureShareSumPct": 100.0,
+        "HMRMortgageShareEqualsTenureShare": true
+      }
+    },
+    {
+      "country": "LV",
+      "isNationalObservation": true,
+      "wave": 2023,
+      "referencePeriod": {
+        "country": "Latvia",
+        "fieldworkStart": "07/23",
+        "fieldworkEnd": "12/23",
+        "assetsAndLiabilities": "Time of interview",
+        "income": "2022"
+      },
+      "ownerHouseholdSharePct": 75.5,
+      "ownerHouseholdShareCell": "'B1 Percentage of households own'!P8",
+      "mortgagedOwnerHouseholdSharePct": 11.5,
+      "mortgagedOwnerHouseholdShareCell": "'X1 Context table on population '!Q13",
+      "outrightOwnerHouseholdSharePct": 63.9,
+      "renterOtherHouseholdSharePct": 24.5,
+      "hasHMRMortgageDebtHouseholdSharePct": 11.5,
+      "hasAnyMortgageDebtHouseholdSharePct": 13.5,
+      "hasAnyDebtHouseholdSharePct": 36.3,
+      "incomeBins": [
+        "Bottom 20%",
+        "20-40%",
+        "40-60%",
+        "60-80%",
+        "80-90%",
+        "90-100%"
+      ],
+      "incomeBinPopulationFractions": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.1,
+        0.1
+      ],
+      "ownerHouseholdSharePctByGrossIncomeBin": [
+        64.0,
+        76.4,
+        70.8,
+        75.2,
+        87.6,
+        94.7
+      ],
+      "anyDebtHouseholdSharePctByGrossIncomeBin": [
+        14.2,
+        20.3,
+        32.5,
+        52.4,
+        53.8,
+        71.3
+      ],
+      "annualGrossHouseholdIncomeConditionalMeansByGrossIncomeBinThousandEUR": [
+        3.8,
+        8.9,
+        16.9,
+        29.9,
+        44.9,
+        78.2
+      ],
+      "annualGrossHouseholdIncomeMeanThousandEUR": 24.2,
+      "annualGrossHouseholdIncomeDecilesThousandEUR": [
+        4.2,
+        5.9,
+        8.8,
+        12.2,
+        16.4,
+        23.1,
+        29.3,
+        37.2,
+        52.8
+      ],
+      "annualGrossHouseholdIncomeMeanByHousingStatusThousandEUR": {
+        "ownerOutright": 23.4,
+        "ownerWithMortgage": 45.2,
+        "renterOther": 16.2
+      },
+      "netWealthGini": 0.69,
+      "derivedGrossHouseholdBetweenIncomeBinGiniLowerBound": 0.4648079306071872,
+      "definitionNotes": [
+        "Gross household income sums labor and non-labor income across household members, including pensions, transfers and capital income. It is not employee earnings or equivalised disposable income.",
+        "Any-debt incidence includes mortgage and non-mortgage debt. It cannot be substituted for mortgage incidence by income.",
+        "The between-bin Gini treats all households in each published income group as having that group mean; it omits within-bin inequality and is not an official published Gini.",
+        "Housing status refers to the household main residence. Housing structures, land and other-property loan coverage differ from the model stocks."
+      ],
+      "checks": {
+        "ownerIncomeBinWeightedSharePct": 75.51,
+        "anyDebtIncomeBinWeightedSharePct": 36.39,
+        "incomeMeanFromBinsThousandEUR": 24.21,
+        "tenureShareSumPct": 99.9,
+        "HMRMortgageShareEqualsTenureShare": true
+      }
+    },
+    {
+      "country": "LT",
+      "isNationalObservation": true,
+      "wave": 2023,
+      "referencePeriod": {
+        "country": "Lithuania",
+        "fieldworkStart": "09/24",
+        "fieldworkEnd": "03/25",
+        "assetsAndLiabilities": "Time of interview",
+        "income": "Last 12 months"
+      },
+      "ownerHouseholdSharePct": 91.6,
+      "ownerHouseholdShareCell": "'B1 Percentage of households own'!Q8",
+      "mortgagedOwnerHouseholdSharePct": 10.6,
+      "mortgagedOwnerHouseholdShareCell": "'X1 Context table on population '!R13",
+      "outrightOwnerHouseholdSharePct": 81.0,
+      "renterOtherHouseholdSharePct": 8.4,
+      "hasHMRMortgageDebtHouseholdSharePct": 10.6,
+      "hasAnyMortgageDebtHouseholdSharePct": 11.3,
+      "hasAnyDebtHouseholdSharePct": 16.5,
+      "incomeBins": [
+        "Bottom 20%",
+        "20-40%",
+        "40-60%",
+        "60-80%",
+        "80-90%",
+        "90-100%"
+      ],
+      "incomeBinPopulationFractions": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.1,
+        0.1
+      ],
+      "ownerHouseholdSharePctByGrossIncomeBin": [
+        91.9,
+        96.6,
+        87.7,
+        88.7,
+        93.8,
+        92.8
+      ],
+      "anyDebtHouseholdSharePctByGrossIncomeBin": [
+        4.3,
+        2.7,
+        13.6,
+        19.2,
+        40.8,
+        44.5
+      ],
+      "annualGrossHouseholdIncomeConditionalMeansByGrossIncomeBinThousandEUR": [
+        4.3,
+        9.6,
+        19.1,
+        32.1,
+        48.4,
+        95.4
+      ],
+      "annualGrossHouseholdIncomeMeanThousandEUR": 27.3,
+      "annualGrossHouseholdIncomeDecilesThousandEUR": [
+        5.3,
+        7.3,
+        9.0,
+        13.8,
+        18.5,
+        25.5,
+        31.4,
+        40.8,
+        58.6
+      ],
+      "annualGrossHouseholdIncomeMeanByHousingStatusThousandEUR": {
+        "ownerOutright": 23.7,
+        "ownerWithMortgage": 55.2,
+        "renterOther": 27.3
+      },
+      "netWealthGini": 0.582,
+      "derivedGrossHouseholdBetweenIncomeBinGiniLowerBound": 0.47759124087591254,
+      "definitionNotes": [
+        "Gross household income sums labor and non-labor income across household members, including pensions, transfers and capital income. It is not employee earnings or equivalised disposable income.",
+        "Any-debt incidence includes mortgage and non-mortgage debt. It cannot be substituted for mortgage incidence by income.",
+        "The between-bin Gini treats all households in each published income group as having that group mean; it omits within-bin inequality and is not an official published Gini.",
+        "Housing status refers to the household main residence. Housing structures, land and other-property loan coverage differ from the model stocks."
+      ],
+      "checks": {
+        "ownerIncomeBinWeightedSharePct": 91.64000000000001,
+        "anyDebtIncomeBinWeightedSharePct": 16.490000000000002,
+        "incomeMeanFromBinsThousandEUR": 27.400000000000002,
+        "tenureShareSumPct": 100.0,
+        "HMRMortgageShareEqualsTenureShare": true
+      }
+    },
+    {
+      "country": "LU",
+      "isNationalObservation": true,
+      "wave": 2023,
+      "referencePeriod": {
+        "country": "Luxembourg",
+        "fieldworkStart": "10/23",
+        "fieldworkEnd": "12/23",
+        "assetsAndLiabilities": "Time of interview",
+        "income": "2022"
+      },
+      "ownerHouseholdSharePct": 61.7,
+      "ownerHouseholdShareCell": "'B1 Percentage of households own'!R8",
+      "mortgagedOwnerHouseholdSharePct": 26.4,
+      "mortgagedOwnerHouseholdShareCell": "'X1 Context table on population '!S13",
+      "outrightOwnerHouseholdSharePct": 35.3,
+      "renterOtherHouseholdSharePct": 38.3,
+      "hasHMRMortgageDebtHouseholdSharePct": 26.4,
+      "hasAnyMortgageDebtHouseholdSharePct": 32.8,
+      "hasAnyDebtHouseholdSharePct": 50.4,
+      "incomeBins": [
+        "Bottom 20%",
+        "20-40%",
+        "40-60%",
+        "60-80%",
+        "80-90%",
+        "90-100%"
+      ],
+      "incomeBinPopulationFractions": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.1,
+        0.1
+      ],
+      "ownerHouseholdSharePctByGrossIncomeBin": [
+        38.0,
+        53.3,
+        65.0,
+        73.1,
+        78.4,
+        80.1
+      ],
+      "anyDebtHouseholdSharePctByGrossIncomeBin": [
+        33.9,
+        46.0,
+        53.5,
+        58.3,
+        63.6,
+        58.1
+      ],
+      "annualGrossHouseholdIncomeConditionalMeansByGrossIncomeBinThousandEUR": [
+        32.0,
+        65.4,
+        98.4,
+        147.2,
+        208.3,
+        361.5
+      ],
+      "annualGrossHouseholdIncomeMeanThousandEUR": 125.2,
+      "annualGrossHouseholdIncomeDecilesThousandEUR": [
+        33.9,
+        48.6,
+        65.2,
+        79.6,
+        96.6,
+        119.8,
+        145.3,
+        181.3,
+        244.2
+      ],
+      "annualGrossHouseholdIncomeMeanByHousingStatusThousandEUR": {
+        "ownerOutright": 138.0,
+        "ownerWithMortgage": 153.0,
+        "renterOther": 94.4
+      },
+      "netWealthGini": 0.631,
+      "derivedGrossHouseholdBetweenIncomeBinGiniLowerBound": 0.3865265169612997,
+      "definitionNotes": [
+        "Gross household income sums labor and non-labor income across household members, including pensions, transfers and capital income. It is not employee earnings or equivalised disposable income.",
+        "Any-debt incidence includes mortgage and non-mortgage debt. It cannot be substituted for mortgage incidence by income.",
+        "The between-bin Gini treats all households in each published income group as having that group mean; it omits within-bin inequality and is not an official published Gini.",
+        "Housing status refers to the household main residence. Housing structures, land and other-property loan coverage differ from the model stocks."
+      ],
+      "checks": {
+        "ownerIncomeBinWeightedSharePct": 61.730000000000004,
+        "anyDebtIncomeBinWeightedSharePct": 50.510000000000005,
+        "incomeMeanFromBinsThousandEUR": 125.58,
+        "tenureShareSumPct": 100.0,
+        "HMRMortgageShareEqualsTenureShare": true
+      }
+    },
+    {
+      "country": "HU",
+      "isNationalObservation": true,
+      "wave": 2023,
+      "referencePeriod": {
+        "country": "Hungary",
+        "fieldworkStart": "09/23",
+        "fieldworkEnd": "12/23",
+        "assetsAndLiabilities": "Time of interview",
+        "income": "Last 12 months"
+      },
+      "ownerHouseholdSharePct": 85.6,
+      "ownerHouseholdShareCell": "'B1 Percentage of households own'!S8",
+      "mortgagedOwnerHouseholdSharePct": 16.8,
+      "mortgagedOwnerHouseholdShareCell": "'X1 Context table on population '!T13",
+      "outrightOwnerHouseholdSharePct": 68.8,
+      "renterOtherHouseholdSharePct": 14.4,
+      "hasHMRMortgageDebtHouseholdSharePct": 16.8,
+      "hasAnyMortgageDebtHouseholdSharePct": 18.7,
+      "hasAnyDebtHouseholdSharePct": 44.7,
+      "incomeBins": [
+        "Bottom 20%",
+        "20-40%",
+        "40-60%",
+        "60-80%",
+        "80-90%",
+        "90-100%"
+      ],
+      "incomeBinPopulationFractions": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.1,
+        0.1
+      ],
+      "ownerHouseholdSharePctByGrossIncomeBin": [
+        84.7,
+        82.9,
+        83.0,
+        85.7,
+        90.2,
+        93.3
+      ],
+      "anyDebtHouseholdSharePctByGrossIncomeBin": [
+        22.7,
+        35.5,
+        48.2,
+        54.7,
+        64.4,
+        61.0
+      ],
+      "annualGrossHouseholdIncomeConditionalMeansByGrossIncomeBinThousandEUR": [
+        4.0,
+        10.6,
+        18.5,
+        28.7,
+        40.6,
+        69.2
+      ],
+      "annualGrossHouseholdIncomeMeanThousandEUR": 23.3,
+      "annualGrossHouseholdIncomeDecilesThousandEUR": [
+        4.3,
+        7.1,
+        10.4,
+        14.4,
+        18.3,
+        23.0,
+        28.3,
+        35.8,
+        47.3
+      ],
+      "annualGrossHouseholdIncomeMeanByHousingStatusThousandEUR": {
+        "ownerOutright": 22.3,
+        "ownerWithMortgage": 31.0,
+        "renterOther": 19.2
+      },
+      "netWealthGini": 0.598,
+      "derivedGrossHouseholdBetweenIncomeBinGiniLowerBound": 0.42322193658954593,
+      "definitionNotes": [
+        "Gross household income sums labor and non-labor income across household members, including pensions, transfers and capital income. It is not employee earnings or equivalised disposable income.",
+        "Any-debt incidence includes mortgage and non-mortgage debt. It cannot be substituted for mortgage incidence by income.",
+        "The between-bin Gini treats all households in each published income group as having that group mean; it omits within-bin inequality and is not an official published Gini.",
+        "Housing status refers to the household main residence. Housing structures, land and other-property loan coverage differ from the model stocks."
+      ],
+      "checks": {
+        "ownerIncomeBinWeightedSharePct": 85.61000000000001,
+        "anyDebtIncomeBinWeightedSharePct": 44.760000000000005,
+        "incomeMeanFromBinsThousandEUR": 23.340000000000003,
+        "tenureShareSumPct": 100.0,
+        "HMRMortgageShareEqualsTenureShare": true
+      }
+    },
+    {
+      "country": "MT",
+      "isNationalObservation": true,
+      "wave": 2023,
+      "referencePeriod": {
+        "country": "Malta",
+        "fieldworkStart": "11/23",
+        "fieldworkEnd": "02/24",
+        "assetsAndLiabilities": "31-Dec-22",
+        "income": "2022"
+      },
+      "ownerHouseholdSharePct": 76.3,
+      "ownerHouseholdShareCell": "'B1 Percentage of households own'!T8",
+      "mortgagedOwnerHouseholdSharePct": 20.3,
+      "mortgagedOwnerHouseholdShareCell": "'X1 Context table on population '!U13",
+      "outrightOwnerHouseholdSharePct": 56.0,
+      "renterOtherHouseholdSharePct": 23.7,
+      "hasHMRMortgageDebtHouseholdSharePct": 20.3,
+      "hasAnyMortgageDebtHouseholdSharePct": 23.1,
+      "hasAnyDebtHouseholdSharePct": 33.2,
+      "incomeBins": [
+        "Bottom 20%",
+        "20-40%",
+        "40-60%",
+        "60-80%",
+        "80-90%",
+        "90-100%"
+      ],
+      "incomeBinPopulationFractions": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.1,
+        0.1
+      ],
+      "ownerHouseholdSharePctByGrossIncomeBin": [
+        63.2,
+        73.9,
+        76.5,
+        82.8,
+        78.1,
+        92.2
+      ],
+      "anyDebtHouseholdSharePctByGrossIncomeBin": [
+        4.3,
+        24.7,
+        40.9,
+        44.1,
+        49.1,
+        55.5
+      ],
+      "annualGrossHouseholdIncomeConditionalMeansByGrossIncomeBinThousandEUR": [
+        11.3,
+        23.1,
+        37.6,
+        55.3,
+        78.8,
+        127.7
+      ],
+      "annualGrossHouseholdIncomeMeanThousandEUR": 46.0,
+      "annualGrossHouseholdIncomeDecilesThousandEUR": [
+        11.1,
+        16.1,
+        23.0,
+        30.7,
+        36.9,
+        44.5,
+        55.1,
+        69.5,
+        89.3
+      ],
+      "annualGrossHouseholdIncomeMeanByHousingStatusThousandEUR": {
+        "ownerOutright": 45.2,
+        "ownerWithMortgage": 61.2,
+        "renterOther": 34.8
+      },
+      "netWealthGini": 0.517,
+      "derivedGrossHouseholdBetweenIncomeBinGiniLowerBound": 0.38553459119496863,
+      "definitionNotes": [
+        "Gross household income sums labor and non-labor income across household members, including pensions, transfers and capital income. It is not employee earnings or equivalised disposable income.",
+        "Any-debt incidence includes mortgage and non-mortgage debt. It cannot be substituted for mortgage incidence by income.",
+        "The between-bin Gini treats all households in each published income group as having that group mean; it omits within-bin inequality and is not an official published Gini.",
+        "Housing status refers to the household main residence. Housing structures, land and other-property loan coverage differ from the model stocks."
+      ],
+      "checks": {
+        "ownerIncomeBinWeightedSharePct": 76.31,
+        "anyDebtIncomeBinWeightedSharePct": 33.26,
+        "incomeMeanFromBinsThousandEUR": 46.11,
+        "tenureShareSumPct": 100.0,
+        "HMRMortgageShareEqualsTenureShare": true
+      }
+    },
+    {
+      "country": "NL",
+      "isNationalObservation": true,
+      "wave": 2023,
+      "referencePeriod": {
+        "country": "Netherlands",
+        "fieldworkStart": "05/23",
+        "fieldworkEnd": "06/23",
+        "assetsAndLiabilities": "Time of interview",
+        "income": "2022"
+      },
+      "ownerHouseholdSharePct": 56.6,
+      "ownerHouseholdShareCell": "'B1 Percentage of households own'!U8",
+      "mortgagedOwnerHouseholdSharePct": 46.3,
+      "mortgagedOwnerHouseholdShareCell": "'X1 Context table on population '!V13",
+      "outrightOwnerHouseholdSharePct": 10.3,
+      "renterOtherHouseholdSharePct": 43.4,
+      "hasHMRMortgageDebtHouseholdSharePct": 46.3,
+      "hasAnyMortgageDebtHouseholdSharePct": 47.0,
+      "hasAnyDebtHouseholdSharePct": 56.6,
+      "incomeBins": [
+        "Bottom 20%",
+        "20-40%",
+        "40-60%",
+        "60-80%",
+        "80-90%",
+        "90-100%"
+      ],
+      "incomeBinPopulationFractions": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.1,
+        0.1
+      ],
+      "ownerHouseholdSharePctByGrossIncomeBin": [
+        33.8,
+        41.1,
+        55.8,
+        72.2,
+        78.6,
+        81.6
+      ],
+      "anyDebtHouseholdSharePctByGrossIncomeBin": [
+        40.1,
+        41.9,
+        56.4,
+        70.3,
+        75.3,
+        73.1
+      ],
+      "annualGrossHouseholdIncomeConditionalMeansByGrossIncomeBinThousandEUR": [
+        9.3,
+        30.5,
+        49.2,
+        75.2,
+        105.4,
+        187.1
+      ],
+      "annualGrossHouseholdIncomeMeanThousandEUR": 62.1,
+      "annualGrossHouseholdIncomeDecilesThousandEUR": [
+        8.9,
+        20.8,
+        30.7,
+        39.5,
+        48.9,
+        60.2,
+        74.9,
+        92.7,
+        123.2
+      ],
+      "annualGrossHouseholdIncomeMeanByHousingStatusThousandEUR": {
+        "ownerOutright": 73.1,
+        "ownerWithMortgage": 77.2,
+        "renterOther": 43.3
+      },
+      "netWealthGini": 0.652,
+      "derivedGrossHouseholdBetweenIncomeBinGiniLowerBound": 0.42365920438073773,
+      "definitionNotes": [
+        "Gross household income sums labor and non-labor income across household members, including pensions, transfers and capital income. It is not employee earnings or equivalised disposable income.",
+        "Any-debt incidence includes mortgage and non-mortgage debt. It cannot be substituted for mortgage incidence by income.",
+        "The between-bin Gini treats all households in each published income group as having that group mean; it omits within-bin inequality and is not an official published Gini.",
+        "Housing status refers to the household main residence. Housing structures, land and other-property loan coverage differ from the model stocks."
+      ],
+      "checks": {
+        "ownerIncomeBinWeightedSharePct": 56.6,
+        "anyDebtIncomeBinWeightedSharePct": 56.580000000000005,
+        "incomeMeanFromBinsThousandEUR": 62.09,
+        "tenureShareSumPct": 100.0,
+        "HMRMortgageShareEqualsTenureShare": true
+      }
+    },
+    {
+      "country": "AT",
+      "isNationalObservation": true,
+      "wave": 2023,
+      "referencePeriod": {
+        "country": "Austria",
+        "fieldworkStart": "03/23",
+        "fieldworkEnd": "02/24",
+        "assetsAndLiabilities": "Time of interview",
+        "income": "2022"
+      },
+      "ownerHouseholdSharePct": 48.2,
+      "ownerHouseholdShareCell": "'B1 Percentage of households own'!V8",
+      "mortgagedOwnerHouseholdSharePct": 14.0,
+      "mortgagedOwnerHouseholdShareCell": "'X1 Context table on population '!W13",
+      "outrightOwnerHouseholdSharePct": 34.2,
+      "renterOtherHouseholdSharePct": 51.8,
+      "hasHMRMortgageDebtHouseholdSharePct": 14.0,
+      "hasAnyMortgageDebtHouseholdSharePct": 15.1,
+      "hasAnyDebtHouseholdSharePct": 30.2,
+      "incomeBins": [
+        "Bottom 20%",
+        "20-40%",
+        "40-60%",
+        "60-80%",
+        "80-90%",
+        "90-100%"
+      ],
+      "incomeBinPopulationFractions": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.1,
+        0.1
+      ],
+      "ownerHouseholdSharePctByGrossIncomeBin": [
+        29.6,
+        31.3,
+        47.8,
+        58.2,
+        70.8,
+        77.3
+      ],
+      "anyDebtHouseholdSharePctByGrossIncomeBin": [
+        21.1,
+        23.6,
+        26.3,
+        38.1,
+        38.9,
+        45.3
+      ],
+      "annualGrossHouseholdIncomeConditionalMeansByGrossIncomeBinThousandEUR": [
+        19.0,
+        32.9,
+        47.9,
+        65.9,
+        87.2,
+        144.5
+      ],
+      "annualGrossHouseholdIncomeMeanThousandEUR": 56.2,
+      "annualGrossHouseholdIncomeDecilesThousandEUR": [
+        19.8,
+        25.8,
+        32.7,
+        40.3,
+        47.8,
+        55.5,
+        65.7,
+        78.0,
+        99.2
+      ],
+      "annualGrossHouseholdIncomeMeanByHousingStatusThousandEUR": {
+        "ownerOutright": 62.9,
+        "ownerWithMortgage": 83.4,
+        "renterOther": 44.5
+      },
+      "netWealthGini": 0.701,
+      "derivedGrossHouseholdBetweenIncomeBinGiniLowerBound": 0.33225004439708766,
+      "definitionNotes": [
+        "Gross household income sums labor and non-labor income across household members, including pensions, transfers and capital income. It is not employee earnings or equivalised disposable income.",
+        "Any-debt incidence includes mortgage and non-mortgage debt. It cannot be substituted for mortgage incidence by income.",
+        "The between-bin Gini treats all households in each published income group as having that group mean; it omits within-bin inequality and is not an official published Gini.",
+        "Housing status refers to the household main residence. Housing structures, land and other-property loan coverage differ from the model stocks."
+      ],
+      "checks": {
+        "ownerIncomeBinWeightedSharePct": 48.190000000000005,
+        "anyDebtIncomeBinWeightedSharePct": 30.240000000000002,
+        "incomeMeanFromBinsThousandEUR": 56.31,
+        "tenureShareSumPct": 100.0,
+        "HMRMortgageShareEqualsTenureShare": true
+      }
+    },
+    {
+      "country": "PT",
+      "isNationalObservation": true,
+      "wave": 2023,
+      "referencePeriod": {
+        "country": "Portugal",
+        "fieldworkStart": "03/24",
+        "fieldworkEnd": "06/24",
+        "assetsAndLiabilities": "Time of interview",
+        "income": "2023"
+      },
+      "ownerHouseholdSharePct": 70.2,
+      "ownerHouseholdShareCell": "'B1 Percentage of households own'!W8",
+      "mortgagedOwnerHouseholdSharePct": 24.7,
+      "mortgagedOwnerHouseholdShareCell": "'X1 Context table on population '!X13",
+      "outrightOwnerHouseholdSharePct": 45.5,
+      "renterOtherHouseholdSharePct": 29.8,
+      "hasHMRMortgageDebtHouseholdSharePct": 24.7,
+      "hasAnyMortgageDebtHouseholdSharePct": 27.1,
+      "hasAnyDebtHouseholdSharePct": 41.7,
+      "incomeBins": [
+        "Bottom 20%",
+        "20-40%",
+        "40-60%",
+        "60-80%",
+        "80-90%",
+        "90-100%"
+      ],
+      "incomeBinPopulationFractions": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.1,
+        0.1
+      ],
+      "ownerHouseholdSharePctByGrossIncomeBin": [
+        58.5,
+        64.0,
+        68.8,
+        75.5,
+        80.8,
+        87.4
+      ],
+      "anyDebtHouseholdSharePctByGrossIncomeBin": [
+        18.5,
+        34.4,
+        43.6,
+        56.1,
+        56.3,
+        55.3
+      ],
+      "annualGrossHouseholdIncomeConditionalMeansByGrossIncomeBinThousandEUR": [
+        7.8,
+        15.6,
+        24.9,
+        37.6,
+        55.0,
+        106.8
+      ],
+      "annualGrossHouseholdIncomeMeanThousandEUR": 33.3,
+      "annualGrossHouseholdIncomeDecilesThousandEUR": [
+        8.1,
+        11.9,
+        15.5,
+        19.6,
+        24.9,
+        30.1,
+        37.0,
+        47.2,
+        66.3
+      ],
+      "annualGrossHouseholdIncomeMeanByHousingStatusThousandEUR": {
+        "ownerOutright": 32.8,
+        "ownerWithMortgage": 43.9,
+        "renterOther": 25.4
+      },
+      "netWealthGini": 0.649,
+      "derivedGrossHouseholdBetweenIncomeBinGiniLowerBound": 0.41888489208633106,
+      "definitionNotes": [
+        "Gross household income sums labor and non-labor income across household members, including pensions, transfers and capital income. It is not employee earnings or equivalised disposable income.",
+        "Any-debt incidence includes mortgage and non-mortgage debt. It cannot be substituted for mortgage incidence by income.",
+        "The between-bin Gini treats all households in each published income group as having that group mean; it omits within-bin inequality and is not an official published Gini.",
+        "Housing status refers to the household main residence. Housing structures, land and other-property loan coverage differ from the model stocks."
+      ],
+      "checks": {
+        "ownerIncomeBinWeightedSharePct": 70.18,
+        "anyDebtIncomeBinWeightedSharePct": 41.68,
+        "incomeMeanFromBinsThousandEUR": 33.36,
+        "tenureShareSumPct": 100.0,
+        "HMRMortgageShareEqualsTenureShare": true
+      }
+    },
+    {
+      "country": "SI",
+      "isNationalObservation": true,
+      "wave": 2023,
+      "referencePeriod": {
+        "country": "Slovenia",
+        "fieldworkStart": "09/23",
+        "fieldworkEnd": "05/24",
+        "assetsAndLiabilities": "Time of interview",
+        "income": "2022"
+      },
+      "ownerHouseholdSharePct": 76.1,
+      "ownerHouseholdShareCell": "'B1 Percentage of households own'!X8",
+      "mortgagedOwnerHouseholdSharePct": 8.7,
+      "mortgagedOwnerHouseholdShareCell": "'X1 Context table on population '!Y13",
+      "outrightOwnerHouseholdSharePct": 67.4,
+      "renterOtherHouseholdSharePct": 23.9,
+      "hasHMRMortgageDebtHouseholdSharePct": 8.7,
+      "hasAnyMortgageDebtHouseholdSharePct": 9.3,
+      "hasAnyDebtHouseholdSharePct": 26.7,
+      "incomeBins": [
+        "Bottom 20%",
+        "20-40%",
+        "40-60%",
+        "60-80%",
+        "80-90%",
+        "90-100%"
+      ],
+      "incomeBinPopulationFractions": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.1,
+        0.1
+      ],
+      "ownerHouseholdSharePctByGrossIncomeBin": [
+        70.6,
+        73.9,
+        72.4,
+        76.7,
+        83.9,
+        90.4
+      ],
+      "anyDebtHouseholdSharePctByGrossIncomeBin": [
+        9.5,
+        18.3,
+        25.5,
+        37.9,
+        41.7,
+        43.0
+      ],
+      "annualGrossHouseholdIncomeConditionalMeansByGrossIncomeBinThousandEUR": [
+        6.5,
+        16.6,
+        28.3,
+        46.0,
+        62.9,
+        98.5
+      ],
+      "annualGrossHouseholdIncomeMeanThousandEUR": 35.6,
+      "annualGrossHouseholdIncomeDecilesThousandEUR": [
+        7.4,
+        11.3,
+        16.8,
+        21.9,
+        28.0,
+        36.1,
+        46.3,
+        55.9,
+        70.9
+      ],
+      "annualGrossHouseholdIncomeMeanByHousingStatusThousandEUR": {
+        "ownerOutright": 35.6,
+        "ownerWithMortgage": 55.4,
+        "renterOther": 28.4
+      },
+      "netWealthGini": 0.566,
+      "derivedGrossHouseholdBetweenIncomeBinGiniLowerBound": 0.40932060640089846,
+      "definitionNotes": [
+        "Gross household income sums labor and non-labor income across household members, including pensions, transfers and capital income. It is not employee earnings or equivalised disposable income.",
+        "Any-debt incidence includes mortgage and non-mortgage debt. It cannot be substituted for mortgage incidence by income.",
+        "The between-bin Gini treats all households in each published income group as having that group mean; it omits within-bin inequality and is not an official published Gini.",
+        "Housing status refers to the household main residence. Housing structures, land and other-property loan coverage differ from the model stocks."
+      ],
+      "checks": {
+        "ownerIncomeBinWeightedSharePct": 76.15,
+        "anyDebtIncomeBinWeightedSharePct": 26.71,
+        "incomeMeanFromBinsThousandEUR": 35.620000000000005,
+        "tenureShareSumPct": 100.0,
+        "HMRMortgageShareEqualsTenureShare": true
+      }
+    },
+    {
+      "country": "SK",
+      "isNationalObservation": true,
+      "wave": 2023,
+      "referencePeriod": {
+        "country": "Slovakia",
+        "fieldworkStart": "10/23",
+        "fieldworkEnd": "02/24",
+        "assetsAndLiabilities": "Time of interview",
+        "income": "2022"
+      },
+      "ownerHouseholdSharePct": 90.4,
+      "ownerHouseholdShareCell": "'B1 Percentage of households own'!Y8",
+      "mortgagedOwnerHouseholdSharePct": 27.5,
+      "mortgagedOwnerHouseholdShareCell": "'X1 Context table on population '!Z13",
+      "outrightOwnerHouseholdSharePct": 62.9,
+      "renterOtherHouseholdSharePct": 9.6,
+      "hasHMRMortgageDebtHouseholdSharePct": 27.5,
+      "hasAnyMortgageDebtHouseholdSharePct": 29.5,
+      "hasAnyDebtHouseholdSharePct": 40.3,
+      "incomeBins": [
+        "Bottom 20%",
+        "20-40%",
+        "40-60%",
+        "60-80%",
+        "80-90%",
+        "90-100%"
+      ],
+      "incomeBinPopulationFractions": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.1,
+        0.1
+      ],
+      "ownerHouseholdSharePctByGrossIncomeBin": [
+        86.9,
+        85.9,
+        93.6,
+        91.3,
+        92.4,
+        96.2
+      ],
+      "anyDebtHouseholdSharePctByGrossIncomeBin": [
+        18.0,
+        34.0,
+        45.2,
+        47.4,
+        56.3,
+        57.3
+      ],
+      "annualGrossHouseholdIncomeConditionalMeansByGrossIncomeBinThousandEUR": [
+        9.5,
+        18.4,
+        26.9,
+        37.3,
+        49.2,
+        78.2
+      ],
+      "annualGrossHouseholdIncomeMeanThousandEUR": 31.1,
+      "annualGrossHouseholdIncomeDecilesThousandEUR": [
+        10.2,
+        14.2,
+        18.3,
+        22.9,
+        26.8,
+        31.6,
+        36.9,
+        44.4,
+        55.5
+      ],
+      "annualGrossHouseholdIncomeMeanByHousingStatusThousandEUR": {
+        "ownerOutright": 29.1,
+        "ownerWithMortgage": 38.0,
+        "renterOther": 24.9
+      },
+      "netWealthGini": 0.473,
+      "derivedGrossHouseholdBetweenIncomeBinGiniLowerBound": 0.33613607188703476,
+      "definitionNotes": [
+        "Gross household income sums labor and non-labor income across household members, including pensions, transfers and capital income. It is not employee earnings or equivalised disposable income.",
+        "Any-debt incidence includes mortgage and non-mortgage debt. It cannot be substituted for mortgage incidence by income.",
+        "The between-bin Gini treats all households in each published income group as having that group mean; it omits within-bin inequality and is not an official published Gini.",
+        "Housing status refers to the household main residence. Housing structures, land and other-property loan coverage differ from the model stocks."
+      ],
+      "checks": {
+        "ownerIncomeBinWeightedSharePct": 90.4,
+        "anyDebtIncomeBinWeightedSharePct": 40.28,
+        "incomeMeanFromBinsThousandEUR": 31.16,
+        "tenureShareSumPct": 100.0,
+        "HMRMortgageShareEqualsTenureShare": true
+      }
+    },
+    {
+      "country": "FI",
+      "isNationalObservation": true,
+      "wave": 2023,
+      "referencePeriod": {
+        "country": "Finland",
+        "fieldworkStart": "01/24",
+        "fieldworkEnd": "05/24",
+        "assetsAndLiabilities": "31-Dec-23",
+        "income": "2023"
+      },
+      "ownerHouseholdSharePct": 64.0,
+      "ownerHouseholdShareCell": "'B1 Percentage of households own'!Z8",
+      "mortgagedOwnerHouseholdSharePct": 29.5,
+      "mortgagedOwnerHouseholdShareCell": "'X1 Context table on population '!AA13",
+      "outrightOwnerHouseholdSharePct": 34.5,
+      "renterOtherHouseholdSharePct": 36.0,
+      "hasHMRMortgageDebtHouseholdSharePct": 29.5,
+      "hasAnyMortgageDebtHouseholdSharePct": 31.9,
+      "hasAnyDebtHouseholdSharePct": 58.6,
+      "incomeBins": [
+        "Bottom 20%",
+        "20-40%",
+        "40-60%",
+        "60-80%",
+        "80-90%",
+        "90-100%"
+      ],
+      "incomeBinPopulationFractions": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.1,
+        0.1
+      ],
+      "ownerHouseholdSharePctByGrossIncomeBin": [
+        29.6,
+        53.1,
+        66.2,
+        78.5,
+        89.7,
+        95.4
+      ],
+      "anyDebtHouseholdSharePctByGrossIncomeBin": [
+        39.7,
+        44.9,
+        58.3,
+        70.5,
+        78.2,
+        80.9
+      ],
+      "annualGrossHouseholdIncomeConditionalMeansByGrossIncomeBinThousandEUR": [
+        15.8,
+        29.4,
+        45.7,
+        69.1,
+        97.2,
+        168.0
+      ],
+      "annualGrossHouseholdIncomeMeanThousandEUR": 58.5,
+      "annualGrossHouseholdIncomeDecilesThousandEUR": [
+        16.6,
+        22.3,
+        29.3,
+        37.0,
+        45.7,
+        55.0,
+        68.6,
+        85.4,
+        112.7
+      ],
+      "annualGrossHouseholdIncomeMeanByHousingStatusThousandEUR": {
+        "ownerOutright": 60.5,
+        "ownerWithMortgage": 85.5,
+        "renterOther": 34.6
+      },
+      "netWealthGini": 0.707,
+      "derivedGrossHouseholdBetweenIncomeBinGiniLowerBound": 0.3857142857142858,
+      "definitionNotes": [
+        "Gross household income sums labor and non-labor income across household members, including pensions, transfers and capital income. It is not employee earnings or equivalised disposable income.",
+        "Any-debt incidence includes mortgage and non-mortgage debt. It cannot be substituted for mortgage incidence by income.",
+        "The between-bin Gini treats all households in each published income group as having that group mean; it omits within-bin inequality and is not an official published Gini.",
+        "Housing status refers to the household main residence. Housing structures, land and other-property loan coverage differ from the model stocks."
+      ],
+      "checks": {
+        "ownerIncomeBinWeightedSharePct": 63.99000000000001,
+        "anyDebtIncomeBinWeightedSharePct": 58.59,
+        "incomeMeanFromBinsThousandEUR": 58.52,
+        "tenureShareSumPct": 100.0,
+        "HMRMortgageShareEqualsTenureShare": true
+      }
+    }
+  ]
+}

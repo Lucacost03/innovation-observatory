@@ -1,0 +1,13 @@
+{
+  "BEL": {
+    "candidate": {
+      "ownerOccupancy": 66.7,
+      "mortgagedOwnerShare": 33.9,
+      "initialHousingConcentration": 0.5249459997228205
+    },
+    "reason": "Income-Gini RMSE .038549301858941176 -> .04817793608445681 in repeatedly examined2024/25 diagnostics; >20% and >.005 Gini deterioration. Entire country household vector retained at1.33 defaults.",
+    "coefficientRefit": false,
+    "selectionUsesValidationOutcomes": true,
+    "limitation": "Release eligibility is selected on these diagnostic outcomes. They cannot subsequently count as untouched forecast validation."
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "declaredBeforeCandidateMacroResults": true,
+  "baseline": "Published engine 1.33.0, GitHub main 736a3ea7099c976d6ff75fba2c086e5d38927a66",
+  "openingYear": 2023,
+  "calibrationSeeds": [
+    2026,
+    9945,
+    17864
+  ],
+  "evaluationSeeds": [
+    25783,
+    33702,
+    41621,
+    49540,
+    57459
+  ],
+  "macroYears": [
+    2024,
+    2025
+  ],
+  "longRunYears": 40,
+  "structuralCalibration": "Only matched opening source moments or pre-2019 estimation samples. No calibration to the 2024/25 macro errors.",
+  "candidates": [
+    "firm-size exit-employment source mapping",
+    "gross earnings versus disposable household-income distribution",
+    "annual wage-response association and legal minimum indexation",
+    "quality-adjusted aggregate productivity reporting",
+    "historically estimated credit-rate response",
+    "imported-input exposure and trade-response calibration"
+  ],
+  "empiricalGate": {
+    "maximumPooledRMSEIncreasePerOutcome": 0.05,
+    "maximumCountryRMSEIncrease": 0.2,
+    "minimumAbsoluteDeteriorationForCountryGatePP": 0.5,
+    "minimumTargetMomentImprovement": 0.01
+  },
+  "mechanicalGate": {
+    "maximumRelativeAccountingResidual": 1e-08,
+    "finiteAllExistingNumericOutputs": true,
+    "nonnegativeStocksExceptExplicitEquity": true,
+    "matchedOpeningSourceValues": true
+  },
+  "scope": "2024/25 are repeatedly examined revised-data diagnostics, not untouched forecast holdouts. More seeds are not additional historical observations. EU27 is reported separately from its members. A genuine historical or real-time validation claim requires dated, complete opening snapshots and no future information; incomplete cases must be blocked and listed.",
+  "interpretation": "Thresholds are predeclared engineering tolerances, not statistical laws. Economic trade-offs are allowed; requiring all variables to rise would be invalid. Missing empirical outcomes remain unvalidated and receive numerical/stress checks, not invented accuracy scores. Reject unsupported mappings and materially harmful candidates; retain rejection evidence.",
+  "additionalOpeningWealthGuard": {
+    "declaredBeforeNewCoupledCandidateMacroResults": true,
+    "maximumPooledRMSEIncrease": 0.05,
+    "maximumMaterialCountryIncrease": 0.2,
+    "minimumAbsoluteCountryGiniDeterioration": 0.005,
+    "amendmentReason": "Directly observed opening net-wealth Gini is another requested outcome; tenure-only failed despite passing macro checks. A combined tenure/concentration candidate is calibrated only to existing opening source moments."
+  }
+}

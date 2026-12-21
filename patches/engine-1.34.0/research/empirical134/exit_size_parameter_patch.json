@@ -1,0 +1,86 @@
+{
+  "AUT": {
+    "exitSizeSensitivity": 1.3901086128944482
+  },
+  "BEL": {
+    "exitSizeSensitivity": 1.7960967334607436
+  },
+  "BGR": {
+    "exitSizeSensitivity": 1.3923821344658829
+  },
+  "HRV": {
+    "exitSizeSensitivity": 1.5243117379649056
+  },
+  "CYP": {
+    "exitSizeSensitivity": 2.270057470948234
+  },
+  "CZE": {
+    "exitSizeSensitivity": 1.8315102383808521
+  },
+  "DNK": {
+    "exitSizeSensitivity": 1.2687229577816548
+  },
+  "EST": {
+    "exitSizeSensitivity": 1.7166235223281547
+  },
+  "FIN": {
+    "exitSizeSensitivity": 1.6307618468325678
+  },
+  "FRA": {
+    "exitSizeSensitivity": 3.300366260176791
+  },
+  "DEU": {
+    "exitSizeSensitivity": 1.3159731649602802
+  },
+  "GRC": {
+    "exitSizeSensitivity": 1.1426593544517467
+  },
+  "HUN": {
+    "exitSizeSensitivity": 1.7504228060980522
+  },
+  "IRL": {
+    "exitSizeSensitivity": 1.4903374587984026
+  },
+  "ITA": {
+    "exitSizeSensitivity": 1.479670136542476
+  },
+  "LVA": {
+    "exitSizeSensitivity": 1.7403530813486632
+  },
+  "LTU": {
+    "exitSizeSensitivity": 2.5707286120849626
+  },
+  "LUX": {
+    "exitSizeSensitivity": 1.4586860026949267
+  },
+  "MLT": {
+    "exitSizeSensitivity": 1.5779518795126752
+  },
+  "NLD": {
+    "exitSizeSensitivity": 3.0385869027049446
+  },
+  "POL": {
+    "exitSizeSensitivity": 1.6513464528623358
+  },
+  "PRT": {
+    "exitSizeSensitivity": 1.8029943326313194
+  },
+  "ROU": {
+    "exitSizeSensitivity": 1.6326739863041078
+  },
+  "SVK": {
+    "exitSizeSensitivity": 2.0232494638702376
+  },
+  "SVN": {
+    "exitSizeSensitivity": 1.7707461931834314
+  },
+  "ESP": {
+    "exitSizeSensitivity": 1.508636368962566
+  },
+  "SWE": {
+    "exitSizeSensitivity": 1.308289884774403
+  },
+  "EU27": {
+    "exitSizeSensitivity": 1.6166199401972672
+  }
+}

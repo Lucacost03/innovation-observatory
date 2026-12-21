@@ -1,0 +1,1577 @@
+{
+  "metadata": {
+    "createdAt": "2026-12-20T13:57:01.353310+00:00",
+    "sourceFile": "/workspace/scratch/c0ff494fd03f/innovation-empirical/patches/engine-1.34.0/research/empirical134/sources/earnings_hourly.gz",
+    "compressedBytes": 944452,
+    "compressedSha256": "ded4bdeea5a5bac2542f5f0e16c82aeeea83e55c70b73cf513cffef3544dd6ae",
+    "uncompressedSha256": "9534608ef139e81282c7c08dbb87813175ddcb887c20333c72892a1339293885",
+    "dataset": "Structure of earnings survey - hourly earnings",
+    "datasetCode": "EARN_SES_HOURLY",
+    "source": "ESTAT",
+    "updated": "2026-02-09T23:00:00+0100",
+    "selectionURL": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/earn_ses_hourly?lang=en&freq=A&nace_r2=B-S_X_O&isco08=TOTAL&worktime=TOTAL&age=TOTAL&sex=T&time=2022&indic_se=D1_E_EUR&indic_se=MED_E_EUR&indic_se=D9_E_EUR",
+    "retrievalNote": "Official frozen dataset was supplied by the parent task. Its file hash is recorded; no earnings entry was present in the parent source manifest at extraction time, so that entry must be added by the retrieving task before release.",
+    "methodologyURL": "https://ec.europa.eu/eurostat/cache/metadata/en/earn_ses_main_esms.htm",
+    "selection": {
+      "freq": "A",
+      "nace_r2": "B-S_X_O",
+      "isco08": "TOTAL",
+      "worktime": "TOTAL",
+      "age": "TOTAL",
+      "sex": "T",
+      "time": "2022"
+    },
+    "indicators": [
+      "D1_E_EUR",
+      "MED_E_EUR",
+      "D9_E_EUR"
+    ],
+    "quantileZ90": 1.2815515655446004,
+    "formula": "sigma = ln(D9 / D1) / (2 * PhiInverse(0.9)); impliedLognormalEarningsGini = 2 * Phi(sigma / sqrt(2)) - 1 = erf(sigma / 2). The observed median is reported as a log-symmetry diagnostic, not used to fit sigma.",
+    "implementation": "Retain initialIncomeGini for the opening disposable-income distribution. Derive a separate hidden read-only initialEarningsGini for persistent hourly-pay ranks only. When the SES triplet is missing, retain the previous mapping with explicit missingness. The existing wage-floor preparation already preserves the rank target after the opening floor under equal sample weights; actual payroll inequality also depends on employment and hours.",
+    "limitations": [
+      "The source measures gross hourly employee earnings, before employee tax and social contributions, rather than total household income or disposable income.",
+      "SES population covers enterprises with at least 10 employees, NACE B–S excluding O. Small enterprises, agriculture, public administration and self-employed income are outside this selection.",
+      "The published reference month is generally October, with justified country exceptions. Hourly gross earnings equal reference-month gross remuneration divided by hours paid.",
+      "The 2022 cross-section is carried to the 2023 opening economy. No observed 2023 distribution or forecast is implied.",
+      "Two deciles identify a lognormal spread conditional on that distributional assumption. They do not identify the tails, a true population Gini, an individual wage process, or wage persistence.",
+      "A lognormal shape implies median sqrt(D1*D9); discrepancies with the observed median are retained and indicate source shape asymmetry.",
+      "The model represents household groups as pay-rank recipients. Mapping an employee distribution to these groups remains a proxy.",
+      "Observed D9/D1, the implied target Gini, latent wage ranks before the floor, floored ranks and actual funded payroll are different measurements.",
+      "No income–wealth copula or joint housing–mortgage–pay distribution can be inferred from these marginal quantiles.",
+      "No future macro outcome is used in this extraction. Run separate multi-outcome macro, distribution and accounting gates before release."
+    ]
+  },
+  "observations": [
+    {
+      "country": "AUT",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "AT",
+        "indic_se": "D1_E_EUR"
+      },
+      "value": 10.68,
+      "flag": "",
+      "flatIndex": 290
+    },
+    {
+      "country": "AUT",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "AT",
+        "indic_se": "MED_E_EUR"
+      },
+      "value": 17.39,
+      "flag": "",
+      "flatIndex": 202
+    },
+    {
+      "country": "AUT",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "AT",
+        "indic_se": "D9_E_EUR"
+      },
+      "value": 31.79,
+      "flag": "",
+      "flatIndex": 378
+    },
+    {
+      "country": "BEL",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "BE",
+        "indic_se": "D1_E_EUR"
+      },
+      "value": 12.85,
+      "flag": "",
+      "flatIndex": 271
+    },
+    {
+      "country": "BEL",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "BE",
+        "indic_se": "MED_E_EUR"
+      },
+      "value": 23.84,
+      "flag": "",
+      "flatIndex": 183
+    },
+    {
+      "country": "BEL",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "BE",
+        "indic_se": "D9_E_EUR"
+      },
+      "value": 44.24,
+      "flag": "",
+      "flatIndex": 359
+    },
+    {
+      "country": "BGR",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "BG",
+        "indic_se": "D1_E_EUR"
+      },
+      "value": 2.21,
+      "flag": "",
+      "flatIndex": 272
+    },
+    {
+      "country": "BGR",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "BG",
+        "indic_se": "MED_E_EUR"
+      },
+      "value": 4.05,
+      "flag": "",
+      "flatIndex": 184
+    },
+    {
+      "country": "BGR",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "BG",
+        "indic_se": "D9_E_EUR"
+      },
+      "value": 9.94,
+      "flag": "",
+      "flatIndex": 360
+    },
+    {
+      "country": "HRV",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "HR",
+        "indic_se": "D1_E_EUR"
+      },
+      "value": 4.01,
+      "flag": "",
+      "flatIndex": 281
+    },
+    {
+      "country": "HRV",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "HR",
+        "indic_se": "MED_E_EUR"
+      },
+      "value": 6.82,
+      "flag": "",
+      "flatIndex": 193
+    },
+    {
+      "country": "HRV",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "HR",
+        "indic_se": "D9_E_EUR"
+      },
+      "value": 13.34,
+      "flag": "",
+      "flatIndex": 369
+    },
+    {
+      "country": "CYP",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "CY",
+        "indic_se": "D1_E_EUR"
+      },
+      "value": 5.37,
+      "flag": "",
+      "flatIndex": 283
+    },
+    {
+      "country": "CYP",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "CY",
+        "indic_se": "MED_E_EUR"
+      },
+      "value": 9.31,
+      "flag": "",
+      "flatIndex": 195
+    },
+    {
+      "country": "CYP",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "CY",
+        "indic_se": "D9_E_EUR"
+      },
+      "value": 25.54,
+      "flag": "",
+      "flatIndex": 371
+    },
+    {
+      "country": "CZE",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "CZ",
+        "indic_se": "D1_E_EUR"
+      },
+      "value": 5.11,
+      "flag": "",
+      "flatIndex": 273
+    },
+    {
+      "country": "CZE",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "CZ",
+        "indic_se": "MED_E_EUR"
+      },
+      "value": 8.23,
+      "flag": "",
+      "flatIndex": 185
+    },
+    {
+      "country": "CZE",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "CZ",
+        "indic_se": "D9_E_EUR"
+      },
+      "value": 14.64,
+      "flag": "",
+      "flatIndex": 361
+    },
+    {
+      "country": "DNK",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "DK",
+        "indic_se": "D1_E_EUR"
+      },
+      "value": 19.63,
+      "flag": "",
+      "flatIndex": 274
+    },
+    {
+      "country": "DNK",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "DK",
+        "indic_se": "MED_E_EUR"
+      },
+      "value": 29.65,
+      "flag": "",
+      "flatIndex": 186
+    },
+    {
+      "country": "DNK",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "DK",
+        "indic_se": "D9_E_EUR"
+      },
+      "value": 48.49,
+      "flag": "",
+      "flatIndex": 362
+    },
+    {
+      "country": "EST",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "EE",
+        "indic_se": "D1_E_EUR"
+      },
+      "value": 5.05,
+      "flag": "",
+      "flatIndex": 276
+    },
+    {
+      "country": "EST",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "EE",
+        "indic_se": "MED_E_EUR"
+      },
+      "value": 9.38,
+      "flag": "",
+      "flatIndex": 188
+    },
+    {
+      "country": "EST",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "EE",
+        "indic_se": "D9_E_EUR"
+      },
+      "value": 17.68,
+      "flag": "",
+      "flatIndex": 364
+    },
+    {
+      "country": "FIN",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "FI",
+        "indic_se": "D1_E_EUR"
+      },
+      "value": 13.59,
+      "flag": "",
+      "flatIndex": 296
+    },
+    {
+      "country": "FIN",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "FI",
+        "indic_se": "MED_E_EUR"
+      },
+      "value": 19.33,
+      "flag": "",
+      "flatIndex": 208
+    },
+    {
+      "country": "FIN",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "FI",
+        "indic_se": "D9_E_EUR"
+      },
+      "value": 33.2,
+      "flag": "",
+      "flatIndex": 384
+    },
+    {
+      "country": "FRA",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "FR",
+        "indic_se": "D1_E_EUR"
+      },
+      "value": 10.84,
+      "flag": "",
+      "flatIndex": 280
+    },
+    {
+      "country": "FRA",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "FR",
+        "indic_se": "MED_E_EUR"
+      },
+      "value": 16.46,
+      "flag": "",
+      "flatIndex": 192
+    },
+    {
+      "country": "FRA",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "FR",
+        "indic_se": "D9_E_EUR"
+      },
+      "value": 31.95,
+      "flag": "",
+      "flatIndex": 368
+    },
+    {
+      "country": "DEU",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "DE",
+        "indic_se": "D1_E_EUR"
+      },
+      "value": 10.47,
+      "flag": "",
+      "flatIndex": 275
+    },
+    {
+      "country": "DEU",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "DE",
+        "indic_se": "MED_E_EUR"
+      },
+      "value": 18.94,
+      "flag": "",
+      "flatIndex": 187
+    },
+    {
+      "country": "DEU",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "DE",
+        "indic_se": "D9_E_EUR"
+      },
+      "value": 36.92,
+      "flag": "",
+      "flatIndex": 363
+    },
+    {
+      "country": "GRC",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "EL",
+        "indic_se": "D1_E_EUR"
+      },
+      "value": 5,
+      "flag": "",
+      "flatIndex": 278
+    },
+    {
+      "country": "GRC",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "EL",
+        "indic_se": "MED_E_EUR"
+      },
+      "value": 8,
+      "flag": "",
+      "flatIndex": 190
+    },
+    {
+      "country": "GRC",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "EL",
+        "indic_se": "D9_E_EUR"
+      },
+      "value": 15,
+      "flag": "",
+      "flatIndex": 366
+    },
+    {
+      "country": "HUN",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "HU",
+        "indic_se": "D1_E_EUR"
+      },
+      "value": 3.24,
+      "flag": "",
+      "flatIndex": 287
+    },
+    {
+      "country": "HUN",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "HU",
+        "indic_se": "MED_E_EUR"
+      },
+      "value": 5.73,
+      "flag": "",
+      "flatIndex": 199
+    },
+    {
+      "country": "HUN",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "HU",
+        "indic_se": "D9_E_EUR"
+      },
+      "value": 12.02,
+      "flag": "",
+      "flatIndex": 375
+    },
+    {
+      "country": "IRL",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "IE",
+        "indic_se": "D1_E_EUR"
+      },
+      "value": 11.82,
+      "flag": "",
+      "flatIndex": 277
+    },
+    {
+      "country": "IRL",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "IE",
+        "indic_se": "MED_E_EUR"
+      },
+      "value": 20.11,
+      "flag": "",
+      "flatIndex": 189
+    },
+    {
+      "country": "IRL",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "IE",
+        "indic_se": "D9_E_EUR"
+      },
+      "value": 49.23,
+      "flag": "",
+      "flatIndex": 365
+    },
+    {
+      "country": "ITA",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "IT",
+        "indic_se": "D1_E_EUR"
+      },
+      "value": 8.72,
+      "flag": "",
+      "flatIndex": 282
+    },
+    {
+      "country": "ITA",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "IT",
+        "indic_se": "MED_E_EUR"
+      },
+      "value": 12.89,
+      "flag": "",
+      "flatIndex": 194
+    },
+    {
+      "country": "ITA",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "IT",
+        "indic_se": "D9_E_EUR"
+      },
+      "value": 26.39,
+      "flag": "",
+      "flatIndex": 370
+    },
+    {
+      "country": "LVA",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "LV",
+        "indic_se": "D1_E_EUR"
+      },
+      "value": 3.65,
+      "flag": "",
+      "flatIndex": 284
+    },
+    {
+      "country": "LVA",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "LV",
+        "indic_se": "MED_E_EUR"
+      },
+      "value": 7.15,
+      "flag": "",
+      "flatIndex": 196
+    },
+    {
+      "country": "LVA",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "LV",
+        "indic_se": "D9_E_EUR"
+      },
+      "value": 15.57,
+      "flag": "",
+      "flatIndex": 372
+    },
+    {
+      "country": "LTU",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "LT",
+        "indic_se": "D1_E_EUR"
+      },
+      "value": 5,
+      "flag": "",
+      "flatIndex": 285
+    },
+    {
+      "country": "LTU",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "LT",
+        "indic_se": "MED_E_EUR"
+      },
+      "value": 8.82,
+      "flag": "",
+      "flatIndex": 197
+    },
+    {
+      "country": "LTU",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "LT",
+        "indic_se": "D9_E_EUR"
+      },
+      "value": 18.05,
+      "flag": "",
+      "flatIndex": 373
+    },
+    {
+      "country": "LUX",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "LU",
+        "indic_se": "D1_E_EUR"
+      },
+      "value": 14.71,
+      "flag": "",
+      "flatIndex": 286
+    },
+    {
+      "country": "LUX",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "LU",
+        "indic_se": "MED_E_EUR"
+      },
+      "value": 23.83,
+      "flag": "",
+      "flatIndex": 198
+    },
+    {
+      "country": "LUX",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "LU",
+        "indic_se": "D9_E_EUR"
+      },
+      "value": 53.78,
+      "flag": "",
+      "flatIndex": 374
+    },
+    {
+      "country": "MLT",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "MT",
+        "indic_se": "D1_E_EUR"
+      },
+      "value": 5.97,
+      "flag": "",
+      "flatIndex": 288
+    },
+    {
+      "country": "MLT",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "MT",
+        "indic_se": "MED_E_EUR"
+      },
+      "value": 10.31,
+      "flag": "",
+      "flatIndex": 200
+    },
+    {
+      "country": "MLT",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "MT",
+        "indic_se": "D9_E_EUR"
+      },
+      "value": 19.73,
+      "flag": "",
+      "flatIndex": 376
+    },
+    {
+      "country": "NLD",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "NL",
+        "indic_se": "D1_E_EUR"
+      },
+      "value": 10.89,
+      "flag": "",
+      "flatIndex": 289
+    },
+    {
+      "country": "NLD",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "NL",
+        "indic_se": "MED_E_EUR"
+      },
+      "value": 18.78,
+      "flag": "",
+      "flatIndex": 201
+    },
+    {
+      "country": "NLD",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "NL",
+        "indic_se": "D9_E_EUR"
+      },
+      "value": 33.42,
+      "flag": "",
+      "flatIndex": 377
+    },
+    {
+      "country": "POL",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "PL",
+        "indic_se": "D1_E_EUR"
+      },
+      "value": 4.06,
+      "flag": "",
+      "flatIndex": 291
+    },
+    {
+      "country": "POL",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "PL",
+        "indic_se": "MED_E_EUR"
+      },
+      "value": 6.9,
+      "flag": "",
+      "flatIndex": 203
+    },
+    {
+      "country": "POL",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "PL",
+        "indic_se": "D9_E_EUR"
+      },
+      "value": 14.61,
+      "flag": "",
+      "flatIndex": 379
+    },
+    {
+      "country": "PRT",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "PT",
+        "indic_se": "D1_E_EUR"
+      },
+      "value": 4.71,
+      "flag": "",
+      "flatIndex": 292
+    },
+    {
+      "country": "PRT",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "PT",
+        "indic_se": "MED_E_EUR"
+      },
+      "value": 6.23,
+      "flag": "",
+      "flatIndex": 204
+    },
+    {
+      "country": "PRT",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "PT",
+        "indic_se": "D9_E_EUR"
+      },
+      "value": 15.75,
+      "flag": "",
+      "flatIndex": 380
+    },
+    {
+      "country": "ROU",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "RO",
+        "indic_se": "D1_E_EUR"
+      },
+      "value": 3.24,
+      "flag": "",
+      "flatIndex": 293
+    },
+    {
+      "country": "ROU",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "RO",
+        "indic_se": "MED_E_EUR"
+      },
+      "value": 5.55,
+      "flag": "",
+      "flatIndex": 205
+    },
+    {
+      "country": "ROU",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "RO",
+        "indic_se": "D9_E_EUR"
+      },
+      "value": 13.18,
+      "flag": "",
+      "flatIndex": 381
+    },
+    {
+      "country": "SVK",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "SK",
+        "indic_se": "D1_E_EUR"
+      },
+      "value": 4.83,
+      "flag": "",
+      "flatIndex": 295
+    },
+    {
+      "country": "SVK",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "SK",
+        "indic_se": "MED_E_EUR"
+      },
+      "value": 7.72,
+      "flag": "",
+      "flatIndex": 207
+    },
+    {
+      "country": "SVK",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "SK",
+        "indic_se": "D9_E_EUR"
+      },
+      "value": 14.12,
+      "flag": "",
+      "flatIndex": 383
+    },
+    {
+      "country": "SVN",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "SI",
+        "indic_se": "D1_E_EUR"
+      },
+      "value": 7.03,
+      "flag": "",
+      "flatIndex": 294
+    },
+    {
+      "country": "SVN",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "SI",
+        "indic_se": "MED_E_EUR"
+      },
+      "value": 10.47,
+      "flag": "",
+      "flatIndex": 206
+    },
+    {
+      "country": "SVN",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "SI",
+        "indic_se": "D9_E_EUR"
+      },
+      "value": 19.84,
+      "flag": "",
+      "flatIndex": 382
+    },
+    {
+      "country": "ESP",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "ES",
+        "indic_se": "D1_E_EUR"
+      },
+      "value": 7.05,
+      "flag": "",
+      "flatIndex": 279
+    },
+    {
+      "country": "ESP",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "ES",
+        "indic_se": "MED_E_EUR"
+      },
+      "value": 11.01,
+      "flag": "",
+      "flatIndex": 191
+    },
+    {
+      "country": "ESP",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "ES",
+        "indic_se": "D9_E_EUR"
+      },
+      "value": 22.9,
+      "flag": "",
+      "flatIndex": 367
+    },
+    {
+      "country": "SWE",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "SE",
+        "indic_se": "D1_E_EUR"
+      },
+      "value": 14.17,
+      "flag": "",
+      "flatIndex": 297
+    },
+    {
+      "country": "SWE",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "SE",
+        "indic_se": "MED_E_EUR"
+      },
+      "value": 19.29,
+      "flag": "",
+      "flatIndex": 209
+    },
+    {
+      "country": "SWE",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "SE",
+        "indic_se": "D9_E_EUR"
+      },
+      "value": 30.71,
+      "flag": "",
+      "flatIndex": 385
+    },
+    {
+      "country": "EU27",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "EU27_2020",
+        "indic_se": "D1_E_EUR"
+      },
+      "value": null,
+      "flag": "",
+      "flatIndex": 264
+    },
+    {
+      "country": "EU27",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "EU27_2020",
+        "indic_se": "MED_E_EUR"
+      },
+      "value": null,
+      "flag": "",
+      "flatIndex": 176
+    },
+    {
+      "country": "EU27",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "EU27_2020",
+        "indic_se": "D9_E_EUR"
+      },
+      "value": null,
+      "flag": "",
+      "flatIndex": 352
+    },
+    {
+      "country": "USA",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "US",
+        "indic_se": "D1_E_EUR"
+      },
+      "value": null,
+      "flag": null,
+      "flatIndex": null
+    },
+    {
+      "country": "USA",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "US",
+        "indic_se": "MED_E_EUR"
+      },
+      "value": null,
+      "flag": null,
+      "flatIndex": null
+    },
+    {
+      "country": "USA",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "US",
+        "indic_se": "D9_E_EUR"
+      },
+      "value": null,
+      "flag": null,
+      "flatIndex": null
+    },
+    {
+      "country": "CHN",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "CN",
+        "indic_se": "D1_E_EUR"
+      },
+      "value": null,
+      "flag": null,
+      "flatIndex": null
+    },
+    {
+      "country": "CHN",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "CN",
+        "indic_se": "MED_E_EUR"
+      },
+      "value": null,
+      "flag": null,
+      "flatIndex": null
+    },
+    {
+      "country": "CHN",
+      "selection": {
+        "freq": "A",
+        "nace_r2": "B-S_X_O",
+        "isco08": "TOTAL",
+        "worktime": "TOTAL",
+        "age": "TOTAL",
+        "sex": "T",
+        "time": "2022",
+        "geo": "CN",
+        "indic_se": "D9_E_EUR"
+      },
+      "value": null,
+      "flag": null,
+      "flatIndex": null
+    }
+  ]
+}
